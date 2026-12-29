@@ -1,0 +1,175 @@
+{
+  "color": "#0e6b5c",
+  "tagline": "Advice only, never a loan",
+  "summary": "Evercore is an independent investment bank that advises on mergers, restructurings and capital raising. It does not lend.",
+  "business": "Fees for advising companies on mergers, usually paid when the deal closes.",
+  "website": "https://www.evercore.com",
+  "founded": 1995,
+  "origin": "Roger Altman, David Offensend and Austin Beutner",
+  "knownFor": [
+    "Independent Advice",
+    "Evercore ISI Research",
+    "No Lending"
+  ],
+  "rival": "lazard",
+  "careers": {
+    "jobs": "https://www.evercore.com/careers/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1995",
+      "title": "Founded by Roger Altman",
+      "text": "Roger Altman, who had been deputy Treasury secretary in 1993, starts the firm with David Offensend and Austin Beutner.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Evercore"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2006",
+      "title": "Goes Public",
+      "text": "It sells 3.95 million shares to the public at $21 each in August 2006 and lists on the New York Stock Exchange as EVR.",
+      "source": {
+        "name": "Evercore",
+        "url": "https://investors.evercore.com/node/10331"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2014",
+      "title": "Acquires ISI Research",
+      "text": "The purchase brings Ed Hyman, ranked the top economist on Wall Street for decades, along with a full research business.",
+      "source": {
+        "name": "Institutional Investor",
+        "url": "https://www.institutionalinvestor.com/article/2bsuqqb3yc6h8fc8d4hs0/research/the-2014-all-america-research-team-economics-no-1-ed-hyman"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2025",
+      "title": "Acquires Robey Warshaw",
+      "text": "It buys the London boutique known for a tiny staff and some of Britain’s largest deals.",
+      "source": {
+        "name": "The Daily Upside",
+        "url": "https://finance.yahoo.com/news/evercore-purchase-robey-warshaw-may-103000868.html"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Roger Altman",
+      "role": "Founder",
+      "text": "Served twice in the Treasury, as assistant secretary until 1981 and deputy secretary in 1993, and worked at Lehman Brothers and Blackstone.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Evercore"
+      }
+    },
+    {
+      "name": "Ed Hyman",
+      "role": "Economist",
+      "text": "Ranked first in economics a record 44 times in the Institutional Investor poll of investors, now called Extel. He joined Evercore in 2014 from ISI Group, which he founded.",
+      "source": {
+        "name": "Evercore",
+        "url": "https://www.evercore.com/team/ed-hyman/"
+      }
+    },
+    {
+      "name": "Ralph Schlosstein",
+      "role": "Chief Executive, 2009 to 2020",
+      "text": "Co-founded BlackRock in 1988 and was its president for almost 20 years. He joined Evercore as chief executive in 2009 and shared the job from July 2020.",
+      "source": {
+        "name": "Harvard Kennedy School",
+        "url": "https://www.hks.harvard.edu/about/ralph-schlosstein"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "M&A Advisory",
+      "text": "Success fees when deals close",
+      "kind": "advfee"
+    },
+    {
+      "name": "Restructuring",
+      "text": "Debt advice for companies and creditors",
+      "kind": "restruct"
+    },
+    {
+      "name": "Equity Research",
+      "text": "Commissions through Evercore ISI",
+      "kind": "research"
+    }
+  ],
+  "people": [
+    {
+      "name": "John Weinberg",
+      "role": "Chairman and chief executive",
+      "since": "2022",
+      "checked": "2026-12-29",
+      "source": "https://www.evercore.com/who-we-are/leadership/"
+    },
+    {
+      "name": "Tim LaLonde",
+      "role": "Finance chief",
+      "checked": "2026-12-29",
+      "source": "https://www.evercore.com/who-we-are/leadership/"
+    },
+    {
+      "name": "Naveen Nataraj",
+      "role": "Co-head of U.S. investment banking, co-president from January 2027",
+      "checked": "2026-12-29",
+      "source": "https://www.financialcontent.com/article/bizwire-2026-10-18-evercore-appoints-nigel-dawn-and-naveen-nataraj-as-co-presidents"
+    },
+    {
+      "name": "Nigel Dawn",
+      "role": "Head of private capital advisory, co-president from January 2027",
+      "checked": "2026-12-29",
+      "source": "https://www.financialcontent.com/article/bizwire-2026-10-18-evercore-appoints-nigel-dawn-and-naveen-nataraj-as-co-presidents"
+    },
+    {
+      "name": "Liz Lynch",
+      "role": "Chief of staff, overseeing people",
+      "checked": "2026-12-29",
+      "source": "https://www.evercore.com/who-we-are/leadership/"
+    },
+    {
+      "name": "Mike Paliotta",
+      "role": "Chief executive, equities",
+      "checked": "2026-12-29",
+      "source": "https://www.evercore.com/who-we-are/leadership/"
+    },
+    {
+      "name": "Roger Altman",
+      "role": "Founder and senior chairman",
+      "checked": "2026-12-29",
+      "source": "https://www.evercore.com/who-we-are/leadership/"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 1",
+      "text": "Nigel Dawn and Naveen Nataraj Become Co-Presidents",
+      "outlet": "Banking Dive",
+      "url": "https://www.bankingdive.com/news/evercore-names-2-co-presidents-dawn-nataraj-weinberg-3-years-altman/833369/",
+      "until": "2027-01-01"
+    },
+    {
+      "when": "Pending",
+      "text": "Closing Client Fetch’s $1.2 Billion Sale to Progressive",
+      "outlet": "Evercore",
+      "url": "https://www.evercore.com/our-transactions/",
+      "until": "2027-03-26"
+    },
+    {
+      "when": "Pending",
+      "text": "Closing Client Aras’s $2.25 Billion Sale to Renesas",
+      "outlet": "Evercore",
+      "url": "https://www.evercore.com/our-transactions/",
+      "until": "2027-03-27"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "color": "#b8923a",
+  "tagline": "Independent advisers, St. Petersburg roots",
+  "summary": "Raymond James provides wealth management, investment banking and banking services. Based in St. Petersburg, Florida, it is known for giving its advisers independence.",
+  "business": "Fees on clients’ investments, plus interest from its bank and deal advice.",
+  "website": "https://www.raymondjames.com",
+  "founded": 1962,
+  "origin": "Bob James",
+  "knownFor": [
+    "Raymond James Stadium",
+    "Adviser Independence",
+    "St. Petersburg"
+  ],
+  "rival": "stifel",
+  "inIndexSince": "2017",
+  "careers": {
+    "jobs": "https://www.raymondjames.com/careers",
+    "students": "https://www.raymondjames.com/careers/early-career-experience"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1962",
+      "title": "Founded in St. Petersburg",
+      "text": "Robert James, a broker in St. Petersburg, Florida, forms Robert A. James Investments, the firm that becomes Raymond James.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raymond_James"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "1970",
+      "title": "Tom James Takes Over",
+      "text": "Tom James takes over from his father. He runs the company for the next 40 years.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raymond_James"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "1983",
+      "title": "Goes Public",
+      "text": "The firm goes public, 14 years after market conditions put off its first plan to do so in 1969.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raymond_James"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2012",
+      "title": "Acquires Morgan Keegan",
+      "text": "It buys the Memphis broker, first priced at $930 million. Nearly all the advisers offered a package to stay say they will.",
+      "source": {
+        "name": "InvestmentNews",
+        "url": "https://www.investmentnews.com/its-official-raymond-james-closes-on-morgan-keegan-deal-43324"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2025",
+      "title": "Paul Shoukry Named Chief Executive",
+      "text": "Its finance chief becomes only the fourth chief executive in more than 60 years.",
+      "source": {
+        "name": "Financial Advisor",
+        "url": "https://www.fa-mag.com/news/paul-shoukry-takes-over-as-ceo-of-raymond-james-in-february-80557.html"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Bob James",
+      "role": "Founder",
+      "text": "Founded the firm that his son Tom later ran.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thomas_James_(businessman)"
+      }
+    },
+    {
+      "name": "Tom James",
+      "role": "Chief Executive, 1970 to 2010",
+      "text": "He and his wife Mary have collected American art since the 1960s and founded a museum of Western art in the Tampa Bay area.",
+      "source": {
+        "name": "The James Museum",
+        "url": "https://thejamesmuseum.org/news-stories/a-western-american-art-museum-in-florida/"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Private Client Group",
+      "text": "Asset-based fees and commissions",
+      "kind": "aum"
+    },
+    {
+      "name": "Raymond James Bank",
+      "text": "Net interest on securities-backed and corporate loans",
+      "kind": "nii"
+    },
+    {
+      "name": "Capital Markets",
+      "text": "Advisory and underwriting",
+      "kind": "underwrite"
+    }
+  ],
+  "people": [
+    {
+      "name": "Paul Shoukry",
+      "role": "Chief executive",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://www.raymondjames.com/about-us/leadership-team"
+    },
+    {
+      "name": "Butch Oorlog",
+      "role": "Finance chief",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://www.raymondjames.com/about-us/leadership-team"
+    },
+    {
+      "name": "Scott Curtis",
+      "role": "Operations chief",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://www.raymondjames.com/about-us/leadership-team"
+    },
+    {
+      "name": "Chris Aisenbrey",
+      "role": "Head of people",
+      "since": "2019",
+      "checked": "2026-12-27",
+      "source": "https://www.raymondjames.com/about-us/leadership-team"
+    },
+    {
+      "name": "Tash Elwyn",
+      "role": "President, private client group",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://www.raymondjames.com/about-us/leadership-team"
+    },
+    {
+      "name": "Vin Campagnoli",
+      "role": "Head of technology and operations",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://www.raymondjames.com/about-us/leadership-team"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 1",
+      "text": "Scott Curtis Takes Over the Bank Segment",
+      "outlet": "GlobeNewswire via Nasdaq",
+      "url": "https://www.nasdaq.com/press-release/raymond-james-financial-announces-key-executive-leadership-appointments-2026-09-15",
+      "until": "2027-01-01"
+    },
+    {
+      "when": "Fiscal 2027",
+      "text": "Buybacks Return to About $400 Million a Quarter",
+      "outlet": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/raymond-james-financial-q4-earnings-090430703.html",
+      "until": "2027-09-30"
+    }
+  ]
+}

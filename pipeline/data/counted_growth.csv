@@ -1,0 +1,42 @@
+team_id,quarter_end,kind,left_out,growth_percent,basis,moved_quarter,source_url
+global-payments,2026-03-31,deal,Worldpay,5.5,company,0,https://www.sec.gov/Archives/edgar/data/0001123360/000112336026000070/exhibit99120260331.htm
+global-payments,2026-06-30,deal,Worldpay,4,company,0,https://www.sec.gov/Archives/edgar/data/0001123360/000112336026000082/exhibit99120260630.htm
+global-payments,2026-09-30,deal,Worldpay,4,company,0,https://www.sec.gov/Archives/edgar/data/0001123360/000112336026000091/exhibit99120260930.htm
+fis,2026-03-31,deal,Total Issuing Solutions,6.5,company,0,https://www.sec.gov/Archives/edgar/data/0001136893/000113689326000038/q12026ex991.htm
+fis,2026-06-30,deal,Total Issuing Solutions,5.3,company,0,https://www.sec.gov/Archives/edgar/data/0001136893/000113689326000046/q22026ex991.htm
+fis,2026-09-30,deal,Total Issuing Solutions,3.7,company,0,https://www.sec.gov/Archives/edgar/data/0001136893/000113689326000061/q32026ex991.htm
+transunion,2026-03-31,deal,Trans Union de Mexico,11,company,0,https://www.sec.gov/Archives/edgar/data/0001552033/000155203326000025/exhibit99103312026.htm
+transunion,2026-06-30,deal,Trans Union de Mexico,10.1,company,0,https://www.sec.gov/Archives/edgar/data/0001552033/000155203326000043/exhibit99106302026.htm
+transunion,2026-09-30,deal,Trans Union de Mexico,8,company,0,https://www.sec.gov/Archives/edgar/data/0001552033/000155203326000056/exhibit99109302026.htm
+morningstar,2026-03-31,deal,CRSP,7.6,company,0,https://www.sec.gov/Archives/edgar/data/0001289419/000128941926000026/exhibit991-pressrelease_03.htm
+morningstar,2026-06-30,deal,CRSP,6.8,company,0,https://www.sec.gov/Archives/edgar/data/0001289419/000128941926000042/exhibit991-pressrelease_06.htm
+morningstar,2026-09-30,deal,CRSP,6.8,company,0,https://www.sec.gov/Archives/edgar/data/0001289419/000128941926000056/exhibit991-pressrelease_09.htm
+sei,2026-03-31,deal,Stratos,9.4,calculated,0,https://www.sec.gov/Archives/edgar/data/0000350894/000035089426000030/seic-20260331.htm
+sei,2026-06-30,deal,Stratos,10.9,calculated,0,https://www.sec.gov/Archives/edgar/data/0000350894/000035089426000048/seic-20260630.htm
+sei,2026-09-30,deal,Stratos,10.4,calculated,0,https://www.sec.gov/Archives/edgar/data/0000350894/000035089426000051/seic-earningsreleaseex9911.htm
+lpl,2026-03-31,deal,Commonwealth,21.1,calculated,0,https://www.sec.gov/Archives/edgar/data/1397911/000162828026029530/lpla-20260331.htm
+metlife,2026-09-30,investment,Investment and Derivative Gains and Losses,8.8,calculated,1,https://www.sec.gov/Archives/edgar/data/0001099219/000109921926000058/ex991earningsreleasetables.htm
+aig,2026-09-30,investment,Realized Investment Losses,10.4,calculated,1,https://www.sec.gov/Archives/edgar/data/5272/000000527226000101/q32026earningsrelease.htm
+prudential,2026-09-30,investment,Realized Investment Gains and Losses,-22.2,calculated,1,https://www.sec.gov/Archives/edgar/data/0001137774/000113777426000221/pru-20260930.htm
+jpmorgan,2026-06-30,one-time,Visa Share Gain,15,company,1,https://www.sec.gov/Archives/edgar/data/19617/000162828026048078/a2q26erfexhibit991narrative.htm
+truist,2026-09-30,one-time,Bond Sale Loss,-0.8,calculated,1,https://www.sec.gov/Archives/edgar/data/0000092230/000009223026000129/tfc-20260930.htm
+northern-trust,2026-06-30,one-time,Visa Share Gain,8.8,calculated,1,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NTRS&type=8-K
+ares,2026-06-30,investment,Investment Gains and Losses,13,calculated,1,https://www.sec.gov/Archives/edgar/data/0001176948/000162828026054538/ares-20260630.htm
+ares,2026-09-30,investment,Investment Gains and Losses,8.8,calculated,1,https://www.sec.gov/Archives/edgar/data/0001176948/000162828026071628/ares-20260930.htm
+blackstone,2026-09-30,investment,Investment Gains and Losses,5.9,calculated,1,https://www.sec.gov/Archives/edgar/data/0001393818/000119312526428297/d160590dex991.htm
+carlyle,2026-09-30,investment,Investment Gains and Losses,-4.8,calculated,1,https://www.sec.gov/Archives/edgar/data/0001527166/000152716626000049/cg202609308-kexx992edgar.htm
+tpg,2026-09-30,investment,Investment Gains and Losses,21.7,calculated,1,https://www.sec.gov/Archives/edgar/data/0001880661/000188066126000059/tpg-20260930.htm
+blackstone,2026-03-31,investment,Investment Gains and Losses,12.8,calculated,1,https://www.sec.gov/Archives/edgar/data/0001393818/000119312526313250/d153439dex991.htm
+blackstone,2026-06-30,investment,Investment Gains and Losses,11.3,calculated,1,https://www.sec.gov/Archives/edgar/data/0001393818/000119312526313250/d153439dex991.htm
+brookfield,2026-03-31,investment,Investment Gains and Losses,12.4,calculated,1,https://www.sec.gov/Archives/edgar/data/1937926/000110465926111209/tm2626124d1_ex99-1.htm
+brookfield,2026-06-30,investment,Investment Gains and Losses,17.5,calculated,1,https://www.sec.gov/Archives/edgar/data/1937926/000110465926111209/tm2626124d1_ex99-1.htm
+brookfield,2026-09-30,deal,Oaktree,11.3,calculated,1,https://bam.brookfield.com/sites/brookfield-bam-v2/files/BAM-IR-Master/Supplemental-Information/2026/2026-q3-supplemental-bam.pdf
+carlyle,2026-03-31,investment,Investment Gains and Losses,-0.4,calculated,1,https://www.sec.gov/Archives/edgar/data/1527166/000152716626000036/cg202606308-kexx992edgar.htm
+carlyle,2026-06-30,investment,Investment Gains and Losses,5.9,calculated,1,https://www.sec.gov/Archives/edgar/data/1527166/000152716626000036/cg202606308-kexx992edgar.htm
+kkr,2026-03-31,investment,Investment Gains and Losses,30,calculated,1,https://www.sec.gov/Archives/edgar/data/0001404912/000140491226000017/kkr-20260331.htm
+lpl,2026-09-30,deal,Commonwealth,11.2,calculated,0,https://www.sec.gov/Archives/edgar/data/0001397911/000162828026068226/lpla-20260930.htm
+lpl,2026-06-30,deal,Commonwealth,7.7,calculated,0,https://investor.lpl.com/static-files/522ead4b-b553-4f74-9ada-856bbce5f8e7
+capital-one,2026-03-31,deal,Discover,6.5,calculated,0,https://www.sec.gov/Archives/edgar/data/927628/000092762825000247/cof-20250630.htm
+capital-one,2026-06-30,deal,Discover,6.4,calculated,0,https://www.sec.gov/Archives/edgar/data/927628/000092762825000247/cof-20250630.htm
+kkr,2026-06-30,investment,Investment Gains and Losses,25.5,calculated,1,https://mms.businesswire.com/media/20260730664080/en/2863959/1/KKR_Q2%2726_Earnings_Release.pdf
+kkr,2026-09-30,investment,Investment Gains and Losses,12.9,calculated,1,https://ir.kkr.com/media/document/39297093-8255-4c8f-aae0-597950d1d2e8/assets/KKR_Q326_Earnings_Release.pdf?disposition=inline

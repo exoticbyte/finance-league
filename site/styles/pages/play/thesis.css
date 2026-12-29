@@ -1,0 +1,53 @@
+/* Writing down the reason for a call. */
+
+.thesis {
+  color: var(--ink-soft);
+  font-size: var(--text-md);
+  line-height: 1.45;
+
+  b {
+    display: inline-block;
+    margin-right: 7px;
+    color: var(--gold);
+    font-weight: 650;
+  }
+}
+
+.add-thesis {
+  justify-self: start;
+  text-align: left;
+}
+
+#thesis-dialog textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--surface-1);
+  color: inherit;
+  font: inherit;
+  font-size: var(--text-lg);
+  line-height: 1.45;
+  resize: vertical;
+}
+
+.driver-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+
+  button {
+    height: 36px;
+    padding: 0 12px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    font-weight: 650;
+    font-size: var(--text-md);
+  }
+
+  [aria-pressed="true"] {
+    background: var(--ink);
+    color: var(--bg);
+    border-color: var(--ink);
+  }
+}

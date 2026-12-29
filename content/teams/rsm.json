@@ -1,0 +1,154 @@
+{
+  "color": "#009cde",
+  "tagline": "Iowa roots, middle-market clients",
+  "summary": "RSM provides audit, tax and consulting services to middle-market companies.",
+  "business": "Audit, tax and consulting, sold by member firms around the world.",
+  "website": "https://rsm.global",
+  "founded": 1964,
+  "origin": "A group of national accounting firms",
+  "knownFor": [
+    "The Middle Market",
+    "McGladrey Roots",
+    "The RSM Classic"
+  ],
+  "rival": "bdo",
+  "code": "RSM",
+  "annualRevenue": {
+    "revenue": 7700,
+    "growth": 4,
+    "yearTo": "December 2025",
+    "source": "https://listopedia.io/largest-accounting-firms/"
+  },
+  "careers": {
+    "jobs": "https://www.rsmus.com/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1926",
+      "title": "Ira McGladrey Opens in Iowa",
+      "text": "He buys the Cedar Rapids, Iowa, office where he is partner in charge, plus a one-person branch in Davenport, and forms the I.B. McGladrey Company.",
+      "source": {
+        "name": "RSM",
+        "url": "https://100years.rsmus.com/section-one/our-founder.html"
+      }
+    },
+    {
+      "kind": "founding",
+      "year": "1964",
+      "title": "Forms an International Network",
+      "text": "Firms from the United States, Britain and elsewhere begin working together. The initials come from three members: Robson Rhodes, Salustro Reydel and McGladrey.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/RSM_International"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2015",
+      "title": "Unites Under the RSM Name",
+      "text": "McGladrey and more than 100 others all become RSM, in a bid to be recognized as one firm.",
+      "isDefining": true,
+      "source": {
+        "name": "Accountancy Age",
+        "url": "https://www.accountancyage.com/2015/06/15/mcgladreyrsm-international-chiefs-global-perception-drove-name-change"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2024",
+      "title": "E.J. Nedder Named Global CEO",
+      "text": "He takes over as global chief executive.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/RSM_International"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2025",
+      "title": "U.S. and U.K. Firms Agree to Combine",
+      "text": "The U.S. and British firms agree to join their partnerships.",
+      "source": {
+        "name": "RSM",
+        "url": "https://www.rsmus.com/newsroom/2025/rsm-us-and-rsm-uk-decisively-approve-transatlantic-partnership"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Ira McGladrey",
+      "role": "Founder of the U.S. Firm",
+      "text": "Founded the firm in Cedar Rapids, Iowa, in 1926 and served as president of the state’s society of certified public accountants.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/RSM_US"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Assurance",
+      "text": "Audits and reporting",
+      "kind": "audit"
+    },
+    {
+      "name": "Tax",
+      "text": "Compliance and planning",
+      "kind": "tax"
+    },
+    {
+      "name": "Consulting",
+      "text": "Technology, risk and transactions",
+      "kind": "consult"
+    }
+  ],
+  "people": [
+    {
+      "name": "E.J. Nedder",
+      "role": "Global chief executive",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://www.rsm.global/people/ej-nedder"
+    },
+    {
+      "name": "William Cheng",
+      "role": "Finance chief",
+      "checked": "2026-12-27",
+      "source": "https://www.rsm.global/people"
+    },
+    {
+      "name": "Bob Dohrer",
+      "role": "Operations chief",
+      "checked": "2026-12-27",
+      "source": "https://www.rsm.global/people"
+    },
+    {
+      "name": "Nina Nathan",
+      "role": "Head of people",
+      "checked": "2026-12-27",
+      "source": "https://www.rsm.global/people"
+    },
+    {
+      "name": "Rudolf Winkenius",
+      "role": "Global head of tax",
+      "checked": "2026-12-27",
+      "source": "https://www.rsm.global/people"
+    },
+    {
+      "name": "Brian Becker",
+      "role": "Chairman",
+      "checked": "2026-12-27",
+      "source": "https://www.rsm.global/people"
+    }
+  ],
+  "plans": [
+    {
+      "when": "No Decision Yet",
+      "text": "Weighing a Stock Market Listing",
+      "outlet": "Bloomberg Tax",
+      "url": "https://news.bloombergtax.com/financial-accounting/accounting-firm-rsm-mulls-ipo-to-avoid-private-equity-offers-ft",
+      "until": "2027-03-24"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "color": "#1f8a70",
+  "tagline": "Shareholder votes run through its systems",
+  "summary": "Broadridge processes shareholder voting, investor communications and securities trades for banks, brokers and public companies.",
+  "business": "Fees for sending investors their votes and statements, and for processing trades.",
+  "website": "https://www.broadridge.com",
+  "founded": 2007,
+  "origin": "Spun out of ADP",
+  "knownFor": [
+    "Proxy Voting",
+    "Shareholder Mail",
+    "Trade Processing"
+  ],
+  "rival": "sei",
+  "inIndexSince": "2018",
+  "careers": {
+    "jobs": "https://www.broadridge.com/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1962",
+      "title": "Starts as Part of ADP",
+      "text": "The brokerage arm of the payroll company ADP opens with a single customer, processing a few hundred trades a night.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Broadridge_Financial_Solutions"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2007",
+      "title": "Spun Off as Broadridge",
+      "text": "At the end of March 2007, ADP spins it off as an independent public company.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Broadridge_Financial_Solutions"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2019",
+      "title": "Tim Gokey Named Chief Executive",
+      "text": "He takes over from Rich Daly, who had started the proxy business three decades earlier.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1383312/000114036119017750/nc10002154x1_def14a.htm"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2021",
+      "title": "Acquires Itiviti",
+      "text": "The $2.5 billion purchase of a Swedish trading software company extends it from paperwork to the trade itself.",
+      "source": {
+        "name": "Finance Magnates",
+        "url": "https://www.financemagnates.com/institutional-forex/broadridge-to-buy-trading-technology-provider-itiviti-for-2-5-billion/"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Rich Daly",
+      "role": "Built the Proxy Business",
+      "text": "Founded a proxy services business that ADP bought in 1989, and was Broadridge’s chief executive from its 2007 spinoff until 2019.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1383312/000114036119017750/nc10002154x1_def14a.htm"
+      }
+    },
+    {
+      "name": "Tim Gokey",
+      "role": "Chief Executive",
+      "text": "A former McKinsey partner who became chief executive in 2019.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1383312/000114036122034791/ny20005026x1_def14a.pdf"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Investor Communications",
+      "text": "Proxy voting, reports and statements",
+      "kind": "perunit"
+    },
+    {
+      "name": "Capital Markets",
+      "text": "Trade processing for banks and dealers",
+      "kind": "contract"
+    },
+    {
+      "name": "Wealth",
+      "text": "Platform contracts with brokerages",
+      "kind": "contract"
+    }
+  ],
+  "people": [
+    {
+      "name": "Tim Gokey",
+      "role": "Chief executive",
+      "since": "2019",
+      "checked": "2026-12-29",
+      "source": "https://www.broadridge.com/our-leadership-team"
+    },
+    {
+      "name": "Ashima Ghei",
+      "role": "Finance chief",
+      "since": "2024",
+      "checked": "2026-12-29",
+      "source": "https://www.broadridge.com/our-leadership-team"
+    },
+    {
+      "name": "Chris Perry",
+      "role": "President",
+      "since": "2020",
+      "checked": "2026-12-29",
+      "source": "https://www.broadridge.com/our-leadership-team"
+    },
+    {
+      "name": "Rich Stingi",
+      "role": "Head of people",
+      "checked": "2026-12-29",
+      "source": "https://www.broadridge.com/our-leadership-team"
+    },
+    {
+      "name": "Germán Soto Sanchez",
+      "role": "Product chief",
+      "checked": "2026-12-29",
+      "source": "https://www.broadridge.com/our-leadership-team"
+    },
+    {
+      "name": "Tyler Derr",
+      "role": "Head of technology",
+      "checked": "2026-12-29",
+      "source": "https://www.broadridge.com/our-leadership-team"
+    }
+  ],
+  "plans": [
+    {
+      "when": "First Half of 2027",
+      "text": "Onchain Shareholder Voting With DTCC, Pending Review",
+      "outlet": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/07/dtcc-s-tokenized-stocks-are-getting-shareholder-voting-with-broadridge-s-help",
+      "until": "2027-06-30"
+    },
+    {
+      "when": "Fiscal 2029",
+      "text": "Target: 9% to 13% Adjusted Earnings Growth a Year",
+      "outlet": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001383312/000114036126047409/ef20087354_ex99-1.htm",
+      "until": "2029-06-30"
+    }
+  ]
+}

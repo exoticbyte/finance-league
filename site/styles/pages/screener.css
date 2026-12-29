@@ -1,0 +1,81 @@
+/* The filters above Standings. */
+
+#filter-summary {
+  font-size: var(--text-md);
+  color: var(--ink-soft);
+  white-space: nowrap;
+
+  @media (max-width: 760px) {
+    order: -1;
+  }
+
+  > b:first-child {
+    color: var(--ink);
+    font-size: var(--text-xl);
+  }
+}
+
+.filters {
+  margin: 4px 0 18px;
+
+  @media (max-width: 760px) {
+    margin: 0 0 10px;
+  }
+}
+
+.filter-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+
+  @media (max-width: 760px) {
+    -webkit-overflow-scrolling: touch;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin: 0 -16px;
+    padding: 0 16px 2px;
+  }
+
+  button {
+    flex: none;
+    height: 40px;
+    padding: 0 14px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    font-weight: 650;
+    font-size: var(--text-md);
+    color: var(--ink-soft);
+  }
+
+  button:not([aria-pressed="true"]):hover {
+    color: var(--ink);
+    border-color: var(--ink-faint);
+  }
+
+  [aria-pressed="true"] {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--bg);
+  }
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  margin-top: 14px;
+
+  .tags {
+    margin: 0;
+  }
+
+  a,
+  .text-button {
+    color: var(--brand);
+    font-weight: 650;
+    font-size: var(--text-md);
+  }
+}

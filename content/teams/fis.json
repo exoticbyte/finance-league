@@ -1,0 +1,205 @@
+{
+  "color": "#4bbf3e",
+  "tagline": "Paid $43 billion for Worldpay, then gave it up",
+  "summary": "FIS provides core banking, card processing and capital markets software to financial institutions. It acquired Worldpay in 2019 and later sold it.",
+  "business": "Long contracts to run the software behind banks, card issuers and trading firms.",
+  "website": "https://www.fisglobal.com",
+  "founded": 1968,
+  "origin": "Walter Smiley, as Systematics",
+  "knownFor": [
+    "Core Banking",
+    "Trading Systems",
+    "Jacksonville"
+  ],
+  "rival": "fiserv",
+  "inIndexSince": "2006",
+  "revenueNote": "FIS took over Global Payments’ card issuer business in January 2026, which drives most of its 2026 growth.",
+  "careers": {
+    "jobs": "https://careers.fisglobal.com/us/en/search-results"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1968",
+      "title": "Founded as Systematics",
+      "text": "Walter Smiley starts it in Little Rock, Arkansas, to run computers for banks that cannot afford their own.",
+      "source": {
+        "name": "University of Central Arkansas",
+        "url": "https://honors.uca.edu/wiki/index.php/Systematics"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2003",
+      "title": "Acquired by Fidelity National Financial",
+      "text": "Fidelity National Financial, a title insurer, buys the business from Alltel and gives it a new name.",
+      "source": {
+        "name": "FIS",
+        "url": "https://www.fisglobal.com/about-us/company-history"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2006",
+      "title": "Merges With Certegy and Goes Public",
+      "text": "A merger with the check and card company puts it on the New York Stock Exchange.",
+      "source": {
+        "name": "FIS",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001136893/000089256907000185/a27617e10vk.htm"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2015",
+      "title": "Acquires SunGard",
+      "text": "The $9 billion deal adds the software that trading desks and fund managers run on.",
+      "source": {
+        "name": "FIS",
+        "url": "https://www.fisglobal.com/company"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2019",
+      "title": "Acquires Worldpay",
+      "text": "It pays about $43 billion for a merchant processor. The fit is poor, and in 2023 it writes down billions and agrees to sell control.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fidelity_National_Information_Services"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2026",
+      "title": "Trades Worldpay for a Card-Issuing Business",
+      "text": "It hands Global Payments its remaining share of Worldpay and takes the card-issuing business in return.",
+      "source": {
+        "name": "Business Wire",
+        "url": "https://www.businesswire.com/news/home/20260112048891/en/FIS-Completes-Strategic-Acquisition-of-Global-Payments-Issuer-Solutions-Business-and-Sale-of-Worldpay-Stake"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Bill Foley",
+      "role": "Former Chairman",
+      "text": "A West Point graduate who built several public companies, and owns the Vegas Golden Knights.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bill_Foley_(businessman)"
+      }
+    },
+    {
+      "name": "Walter Smiley",
+      "role": "Founder of Systematics",
+      "text": "Started the company in 1968 after seeing how small banks struggled with the cost of data processing software.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Systematics,_Inc."
+      }
+    },
+    {
+      "name": "Stephanie Ferris",
+      "role": "Chief Executive Since 2022",
+      "text": "Was Worldpay’s finance chief before FIS bought it in 2019. She became chief executive in 2022 and stayed with FIS as it sold Worldpay off.",
+      "source": {
+        "name": "American Banker",
+        "url": "https://www.americanbanker.com/news/guiding-a-large-fintech-stephanie-ferris"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Banking Solutions",
+      "text": "Multi-year contracts for core systems",
+      "kind": "contract"
+    },
+    {
+      "name": "Card Issuing",
+      "text": "Credit and debit processing for lenders",
+      "kind": "processing"
+    },
+    {
+      "name": "Capital Markets",
+      "text": "Software for trading, treasury and lending desks",
+      "kind": "contract"
+    }
+  ],
+  "people": [
+    {
+      "name": "Stephanie Ferris",
+      "role": "President and chief executive",
+      "since": "2022",
+      "checked": "2026-12-28",
+      "source": "https://www.fisglobal.com/about-us/executive-team"
+    },
+    {
+      "name": "Alexandra Brooks",
+      "role": "Interim finance chief",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.fisglobal.com/about-us/executive-team"
+    },
+    {
+      "name": "Bob Toohey",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://www.fisglobal.com/about-us/executive-team"
+    },
+    {
+      "name": "Don Duet",
+      "role": "Head of technology",
+      "checked": "2026-12-28",
+      "source": "https://www.fisglobal.com/about-us/executive-team"
+    },
+    {
+      "name": "Jim Johnson",
+      "role": "Co-president, banking",
+      "checked": "2026-12-28",
+      "source": "https://www.fisglobal.com/about-us/executive-team"
+    },
+    {
+      "name": "Gaylon Jowers",
+      "role": "President, card issuing",
+      "checked": "2026-12-28",
+      "source": "https://www.fisglobal.com/about-us/executive-team"
+    }
+  ],
+  "moves": [
+    {
+      "date": "2026-11-04",
+      "kind": "out",
+      "name": "James Kehoe",
+      "role": "Finance chief",
+      "detail": "Stepped down November 5",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001136893/000113689326000063/fis-20260930.htm",
+      "to": "Left"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "in",
+      "name": "Peter Walker",
+      "role": "Finance chief",
+      "detail": "Joins from Corpay. Alexandra Brooks fills in until he starts",
+      "source": "https://www.investing.com/news/company-news/fis-names-peter-walker-as-cfo-effective-january-18-93CH-5098029",
+      "starts": "2027-01-18",
+      "from": "Corpay"
+    }
+  ],
+  "sources": [
+    {
+      "name": "FIS",
+      "url": "https://www.fisglobal.com/about-us/company-history"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 18",
+      "text": "Peter Walker Starts as Finance Chief",
+      "outlet": "FIS",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001136893/000113689326000066/newcfopeterwalker.htm",
+      "until": "2027-01-18"
+    }
+  ]
+}

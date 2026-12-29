@@ -1,0 +1,169 @@
+/* Share prices: quotes, the 52-week range, gainers and losers. */
+
+.price {
+  white-space: nowrap;
+}
+
+[data-quote] {
+  border-radius: var(--radius);
+}
+
+.live-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--up);
+  margin-right: 7px;
+  animation: blink 2s infinite;
+}
+
+.banner-price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin-top: 16px;
+  font-size: var(--text-md);
+  font-weight: 650;
+
+  b {
+    font-size: var(--text-3xl);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  small {
+    font-size: var(--text-sm);
+    font-weight: 650;
+  }
+}
+
+.price-box {
+  .note {
+    display: block;
+    margin: 6px 0 12px;
+  }
+
+  .change {
+    vertical-align: 6px;
+  }
+
+  .display {
+    margin: 8px 10px 6px 0;
+    display: inline-block;
+    font-size: var(--text-8xl);
+  }
+}
+
+.year-range {
+  display: grid;
+  grid-template-columns: auto minmax(60px, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  min-width: 0;
+
+  small {
+    color: var(--ink-soft);
+    font-size: var(--text-xs);
+    white-space: nowrap;
+  }
+
+  i {
+    position: relative;
+    height: 6px;
+    border-radius: var(--radius-sm);
+    background: var(--surface-3);
+  }
+
+  b {
+    position: absolute;
+    top: 50%;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--ink);
+    transform: translate(-50%, -50%);
+  }
+}
+
+.market-list {
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 40px;
+  margin-top: 10px;
+
+  @media (max-width: 900px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  h3 {
+    font-weight: 700;
+  }
+
+  li a {
+    display: grid;
+    align-items: center;
+    padding: 9px 8px;
+    border-radius: var(--radius);
+  }
+
+  li a:hover {
+    background: var(--surface-2);
+  }
+
+  li b {
+    display: block;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+
+  li small {
+    color: var(--ink-soft);
+    font-size: var(--text-sm);
+  }
+
+  .price {
+    font-weight: 700;
+  }
+
+  .change {
+    justify-self: end;
+  }
+}
+
+.price-message {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 14px;
+  padding: 16px 18px;
+  border-radius: var(--radius-lg);
+  background: var(--surface-2);
+
+  p {
+    flex: 1 1 280px;
+  }
+}
+
+.price-status {
+  margin: 6px 0 12px;
+}
+
+.phone-figure {
+  display: none;
+
+  @media (max-width: 760px) {
+    display: inline;
+  }
+}
+
+.outside-chart {
+  min-height: 120px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.no-outside-chart section:has(.outside-chart) {
+  display: none;
+}

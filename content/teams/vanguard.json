@@ -1,0 +1,173 @@
+{
+  "color": "#c20029",
+  "tagline": "Owned by its own funds",
+  "summary": "Vanguard is one of the world’s largest asset managers and a pioneer of index funds. It is owned by its own funds, which allows it to operate at low cost.",
+  "business": "Low fees on the index and active funds that it runs for savers.",
+  "website": "https://www.vanguard.com",
+  "founded": 1975,
+  "origin": "Jack Bogle",
+  "knownFor": [
+    "Index Funds",
+    "Low Fees",
+    "The Bogleheads"
+  ],
+  "rival": "fidelity",
+  "code": "VAN",
+  "careers": {
+    "jobs": "https://www.vanguardjobs.com/home-us/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1975",
+      "title": "Founded by Jack Bogle",
+      "text": "Jack Bogle loses his job at Wellington Management after a bad merger. He persuades the funds’ directors to let him start a company the funds themselves will own, with no outside shareholder to pay.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Vanguard_Group"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1976",
+      "title": "Launches the First Index Fund for Individuals",
+      "text": "His index fund sets out to raise $150 million and raises $11 million. Rivals call it un-American to settle for average.",
+      "source": {
+        "name": "Jason Zweig",
+        "url": "https://jasonzweig.com/?p=5486"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2001",
+      "title": "Launches Its First ETF",
+      "text": "It launches its first after years of opposition from Bogle, who had stepped down as chief executive in 1996.",
+      "source": {
+        "name": "ETF Stream",
+        "url": "https://www.etfstream.com/news/retail-investor-frenzy-drives-new-vanguard-etf-past-usd1bn-in-record-time"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2010",
+      "title": "Becomes the Largest Mutual Fund Company",
+      "text": "It becomes the largest mutual fund company in the country, as investors begin moving trillions from stock pickers to index funds.",
+      "source": {
+        "name": "Fortune",
+        "url": "https://fortune.com/2010/09/30/vanguard-dethrones-fidelity/"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2024",
+      "title": "Salim Ramji Named Chief Executive",
+      "text": "Salim Ramji, who had run iShares at BlackRock, becomes chief executive.",
+      "source": {
+        "name": "Morningstar",
+        "url": "https://www.morningstar.com/funds/vanguard-chooses-an-outsider-its-new-ceo"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Jack Bogle",
+      "role": "Founder",
+      "text": "Founded Vanguard in 1974. He had a heart transplant in 1996 and lived for 23 years after it, until 2019.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_C._Bogle"
+      }
+    },
+    {
+      "name": "Burton Malkiel",
+      "role": "Economist and Director",
+      "text": "A Princeton professor who wrote A Random Walk Down Wall Street, favors index funds and spent 28 years as a Vanguard director.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burton_Malkiel"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Fund Expenses",
+      "text": "Among the lowest expense ratios anywhere",
+      "kind": "aum"
+    },
+    {
+      "name": "Advice",
+      "text": "A small annual charge on advised assets",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Salim Ramji",
+      "role": "Chief executive",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://investor.vanguard.com/about/board-of-directors"
+    },
+    {
+      "name": "John Bendl",
+      "role": "Finance chief",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/sets-us-apart/our-management-team.html"
+    },
+    {
+      "name": "Greg Davis",
+      "role": "President, and chief investment officer until January 2027",
+      "checked": "2026-12-27",
+      "source": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-vanguard-names-sara-devereux-cio-120326.html"
+    },
+    {
+      "name": "Jon Couture",
+      "role": "Head of people",
+      "checked": "2026-12-27",
+      "source": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/sets-us-apart/our-management-team.html"
+    },
+    {
+      "name": "Sara Devereux",
+      "role": "Global head of fixed income, next chief investment officer",
+      "checked": "2026-12-27",
+      "source": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-vanguard-names-sara-devereux-cio-120326.html"
+    },
+    {
+      "name": "Joanna Rotenberg",
+      "role": "Head of personal wealth",
+      "checked": "2026-12-27",
+      "source": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/sets-us-apart/our-management-team.html"
+    },
+    {
+      "name": "Nitin Tandon",
+      "role": "Chief information officer",
+      "checked": "2026-12-27",
+      "source": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/sets-us-apart/our-management-team.html"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 1",
+      "text": "Sara Devereux Becomes Chief Investment Officer",
+      "outlet": "Vanguard",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-vanguard-names-sara-devereux-cio-120326.html",
+      "until": "2027-01-01"
+    },
+    {
+      "when": "January 1",
+      "text": "Paul Jakubowski Takes Over Fixed Income",
+      "outlet": "Morningstar",
+      "url": "https://www.morningstar.com/funds/vanguard-names-new-cio-heres-what-know-about-leadership-change",
+      "until": "2027-01-01"
+    },
+    {
+      "when": "Early 2027",
+      "text": "Proxy Voting Choice Reaches All U.S. Stock Index Funds",
+      "outlet": "Structured Retail Products",
+      "url": "https://www.structuredretailproducts.com/insights/85312/vanguard-extends-proxy-voting-choice-to-all-us-equity-index-funds",
+      "until": "2027-04-30"
+    }
+  ]
+}

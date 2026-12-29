@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Finance League</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="96 finance companies in 12 conferences, ranked by revenue growth against their own competitors."
+    />
+    <meta property="og:title" content="Finance League" />
+    <meta
+      property="og:description"
+      content="96 finance companies in 12 conferences, ranked by revenue growth against their own competitors."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://exoticbyte.github.io/finance-league/" />
+    <meta property="og:image" content="https://exoticbyte.github.io/finance-league/social.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0a0b0d" />
+    <link rel="icon" href="{{icon}}" />
+    <!-- head -->
+  </head>
+  <body>
+    <svg hidden>
+      <symbol id="mark" viewBox="0 0 100 116">
+        <path d="M50 0L100 17V58C100 88 79 107 50 116C21 107 0 88 0 58V17Z" fill="#2fe48b" />
+        <path d="M25 38L85 22L77 36L85 45L39 57V65L68 57.5L61 69L68 77L39 84V97L25 88Z" fill="#07130d" />
+      </symbol>
+      <symbol id="icon-close" viewBox="0 0 20 20">
+        <path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="2" />
+      </symbol>
+      <symbol id="icon-star" viewBox="0 0 24 24">
+        <path
+          d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linejoin="round"
+        />
+      </symbol>
+    </svg>
+
+    <a class="visually-hidden skip-link" href="#main">Skip to content</a>
+    <div class="visually-hidden" id="announcer" role="status"></div>
+
+    <header id="site-header">
+      <div class="header-bar">
+        <a class="logo" href="#home" aria-label="Finance League home">
+          <svg aria-hidden="true"><use href="#mark" /></svg>
+          <span class="display">Finance <span>League</span></span>
+        </a>
+        <button class="conference-button" id="conference-button" aria-haspopup="dialog">
+          <span id="conference-button-icon"></span>
+          <span id="conference-button-name"
+            ><span class="full">All Conferences</span><span class="brief">Conferences</span></span
+          >
+          <svg class="chevron" viewBox="0 0 12 12" aria-hidden="true">
+            <path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" />
+          </svg>
+        </button>
+        <nav id="nav" aria-label="Main">
+          <a href="#home" data-nav="home"
+            ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z" /></svg
+            >Home</a
+          >
+          <a href="#standings" data-nav="league"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M7 4h10v5a5 5 0 01-10 0zM7 6H3.5a4 4 0 004 4M17 6h3.5a4 4 0 01-4 4M12 14v4M8 20h8"
+              /></svg
+            >League</a
+          >
+          <a href="#wire" data-nav="wire"
+            ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z" /></svg>The
+            Wire</a
+          >
+          <a href="#play" data-nav="play"
+            ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5l12 7.5-12 7.5z" /></svg>Play</a
+          >
+          <a href="#play-profile" data-nav="profile"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 4a4 4 0 100 8 4 4 0 000-8zM4 20c1-5 4-6 8-6s7 1 8 6" /></svg
+            >Profile</a
+          >
+        </nav>
+        <span class="season-pill" id="season"><i></i>Season</span>
+        <a class="coin-balance" id="coins" href="#play"></a>
+        <span class="account" id="account"></span>
+        <a class="following-link" href="#following" data-nav="following"
+          ><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-star" /></svg
+          ><span class="visually-hidden">Following</span><span id="following-count"></span
+        ></a>
+        <button class="search-button" id="search-open" aria-label="Search" aria-keyshortcuts="Control+K">
+          <svg viewBox="0 0 20 20" aria-hidden="true">
+            <circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2" />
+            <path d="M13.5 13.5L18 18" stroke="currentColor" stroke-width="2" />
+          </svg>
+          <span>Search</span><kbd id="search-shortcut" aria-hidden="true">Ctrl K</kbd>
+        </button>
+      </div>
+      <div class="ticker" id="ticker" role="navigation" aria-label="Latest results"></div>
+    </header>
+
+    <div class="shell">
+      <aside class="sidebar" id="sidebar" aria-label="Teams">
+        <div class="sidebar-header">
+          <b><span id="sidebar-name">All Teams</span> · <span id="sidebar-count"></span></b>
+          <button id="sidebar-followed" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-star" /></svg>Following
+          </button>
+        </div>
+        <label class="visually-hidden" for="sidebar-search">Search Teams</label>
+        <input id="sidebar-search" type="search" placeholder="Search team or ticker" autocomplete="off" />
+        <h2 class="display sidebar-title" id="movers-title">Top Movers</h2>
+        <div class="movers" id="movers"></div>
+        <div class="list-header">
+          <h2 class="display">Teams</h2>
+          <div class="segmented" role="group" aria-label="Sort teams">
+            <button data-order="growth" aria-pressed="true">Rank</button>
+            <button data-order="revenue" aria-pressed="false">Revenue</button>
+            <button data-order="name" aria-pressed="false">A–Z</button>
+          </div>
+        </div>
+        <ol class="team-list" id="team-list"></ol>
+      </aside>
+      <main id="main" tabindex="-1">
+        <noscript>
+          <p class="page">Finance League needs JavaScript to draw its standings, charts and team pages.</p>
+        </noscript>
+      </main>
+    </div>
+
+    <footer>
+      <div class="footer-row">
+        <div class="footer-brand">
+          <svg aria-hidden="true"><use href="#mark" /></svg>
+          <p class="display">Finance League</p>
+        </div>
+        <p>For information only. Not investment advice.</p>
+        <span class="footer-links">
+          <a href="#home" data-open-intro>Help</a> <a href="#about">Sources</a> <a href="#terms">Terms</a>
+          <a href="#privacy">Privacy</a>
+        </span>
+      </div>
+    </footer>
+
+    <dialog id="search" aria-label="Search">
+      <label class="visually-hidden" for="search-input">Search companies, people and comparisons</label>
+      <input
+        id="search-input"
+        type="text"
+        role="combobox"
+        aria-expanded="true"
+        aria-controls="search-results"
+        aria-autocomplete="list"
+        placeholder="Search companies, people and comparisons"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <div class="search-columns">
+        <ul id="search-results" role="listbox" aria-label="Results"></ul>
+        <div id="search-preview" aria-hidden="true"></div>
+      </div>
+      <div class="search-keys" aria-hidden="true">
+        <span><kbd>↑</kbd><kbd>↓</kbd>Move</span><span><kbd>Enter</kbd>Open</span
+        ><span><kbd>Esc</kbd>Close</span>
+      </div>
+    </dialog>
+
+    <dialog id="conferences" aria-label="Choose a conference">
+      <header>
+        <b class="display">Select a Conference</b>
+        <button id="conferences-close" aria-label="Close">
+          <svg width="20" height="20" aria-hidden="true"><use href="#icon-close" /></svg>
+        </button>
+      </header>
+      <div id="conference-list"></div>
+    </dialog>
+
+    <dialog id="picker" aria-labelledby="picker-title">
+      <header>
+        <h2 class="display" id="picker-title">Select a Team</h2>
+        <button id="picker-close" aria-label="Close">
+          <svg width="20" height="20" aria-hidden="true"><use href="#icon-close" /></svg>
+        </button>
+      </header>
+      <label class="visually-hidden" for="picker-search">Search Teams</label>
+      <input id="picker-search" type="search" placeholder="Search by name or ticker" autocomplete="off" />
+      <div id="picker-list"></div>
+    </dialog>
+
+    <dialog id="intro" aria-labelledby="intro-title">
+      <p class="visually-hidden" id="intro-status" aria-live="polite"></p>
+      <div class="intro-body" id="intro-body"></div>
+      <div class="intro-footer">
+        <span class="intro-dots" id="intro-dots" aria-hidden="true"></span>
+        <button class="text-button" data-intro-skip>Skip</button>
+        <button class="button" data-intro-back>Back</button>
+        <button class="button primary" data-intro-next>Next</button>
+      </div>
+    </dialog>
+
+    <dialog id="club" aria-labelledby="club-title">
+      <div class="dialog-header">
+        <h2 class="display" id="club-title">Account</h2>
+        <div id="club-modes"></div>
+        <button class="icon-button" data-close aria-label="Close">
+          <svg width="18" height="18" aria-hidden="true"><use href="#icon-close" /></svg>
+        </button>
+      </div>
+      <div class="club-scroll">
+        <div class="form-stack" id="club-login"></div>
+        <div class="form-stack" id="club-form">
+          <div class="club-preview">
+            <span id="club-preview"></span>
+            <div>
+              <label for="club-name">Display Name</label>
+              <input
+                id="club-name"
+                type="text"
+                maxlength="22"
+                autocomplete="off"
+                placeholder="Display name"
+                aria-describedby="club-name-error"
+              />
+              <p id="club-name-error" class="field-error" role="alert"></p>
+            </div>
+          </div>
+          <div>
+            <label for="club-role">Target Role</label>
+            <input
+              id="club-role"
+              type="text"
+              maxlength="40"
+              autocomplete="organization-title"
+              placeholder="Investment Banking Analyst"
+            />
+          </div>
+          <div>
+            <label id="club-color-label">Color</label>
+            <div class="swatches" id="club-colors" role="group" aria-labelledby="club-color-label"></div>
+          </div>
+          <div>
+            <label id="club-pattern-label">Pattern</label>
+            <div class="segmented" id="club-patterns" role="group" aria-labelledby="club-pattern-label"></div>
+          </div>
+          <div>
+            <label id="club-emblem-label">Emblem</label>
+            <div
+              class="segmented emblems"
+              id="club-emblems"
+              role="group"
+              aria-labelledby="club-emblem-label"
+            ></div>
+          </div>
+          <p class="tags club-notes">
+            <span id="club-saved"></span><span id="club-public">Name, Crest and Record Are Public</span>
+          </p>
+        </div>
+        <div id="club-extra"></div>
+      </div>
+      <div class="club-footer" id="club-footer"></div>
+    </dialog>
+
+    <dialog id="spot-picker" aria-labelledby="spot-title">
+      <div class="dialog-header">
+        <h2 class="display" id="spot-title">Select a Team</h2>
+        <button class="icon-button" data-close aria-label="Close">
+          <svg width="18" height="18" aria-hidden="true"><use href="#icon-close" /></svg>
+        </button>
+      </div>
+      <div id="spot-list"></div>
+    </dialog>
+
+    <dialog id="thesis-dialog" aria-labelledby="thesis-title">
+      <div class="dialog-header">
+        <h2 class="display" id="thesis-title"></h2>
+        <button class="icon-button" data-close aria-label="Close">
+          <svg width="18" height="18" aria-hidden="true"><use href="#icon-close" /></svg>
+        </button>
+      </div>
+      <div class="form-stack">
+        <div>
+          <label id="thesis-driver-label">Driver</label>
+          <div
+            class="driver-tags"
+            id="thesis-drivers"
+            role="group"
+            aria-labelledby="thesis-driver-label"
+          ></div>
+        </div>
+        <div>
+          <label for="thesis-text">Thesis</label>
+          <textarea id="thesis-text" maxlength="280" rows="4"></textarea>
+        </div>
+        <button class="button primary" data-save-thesis>Save</button>
+      </div>
+    </dialog>
+
+    <dialog id="promo" aria-labelledby="promo-title"><div class="promotion" id="promo-body"></div></dialog>
+    <div id="toast" role="status" hidden></div>
+
+    <script type="application/json" id="data">
+      {{data}}
+    </script>
+    <!-- script -->
+  </body>
+</html>

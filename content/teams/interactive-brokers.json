@@ -1,0 +1,163 @@
+{
+  "color": "#d81f26",
+  "tagline": "Put handheld computers on the trading floor in 1983",
+  "summary": "Interactive Brokers provides low-cost electronic trading in markets worldwide. Founder Thomas Peterffy was among the first to bring computers to the trading floor.",
+  "business": "Interest on money it lends to traders, plus commissions on trades.",
+  "website": "https://www.interactivebrokers.com",
+  "founded": 1977,
+  "origin": "Thomas Peterffy",
+  "knownFor": [
+    "Handheld Trading Computers",
+    "Low Margin Rates",
+    "Markets Worldwide"
+  ],
+  "rival": "schwab",
+  "inIndexSince": "2025",
+  "careers": {
+    "jobs": "https://www.interactivebrokers.com/en/general/about/careers-splash.php"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1977",
+      "title": "Thomas Peterffy Begins Trading Options",
+      "text": "Thomas Peterffy, a Hungarian immigrant who had volunteered to program the new computer at his engineering firm, buys a seat on the American Stock Exchange to trade options.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Peterffy"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1983",
+      "title": "Brings Handheld Computers to the Floor",
+      "text": "He sends traders in with handheld tablets he designed himself, years before other firms have anything like them.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Interactive_Brokers"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1987",
+      "title": "Builds an Automated Trading Machine",
+      "text": "Nasdaq says orders must be typed by hand. His team builds a machine with rubber fingers that types them.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Interactive_Brokers"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1993",
+      "title": "Opens to Outside Customers",
+      "text": "Interactive Brokers starts to sell its own technology to outside customers.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Interactive_Brokers"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2007",
+      "title": "Goes Public",
+      "text": "It sells shares to the public by auction.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/OpenIPO"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2025",
+      "title": "Joins the S&P 500",
+      "text": "It joins the index in August.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Thomas Peterffy",
+      "role": "Founder and Chairman",
+      "text": "Arrived in New York in 1965 speaking no English. Now among the wealthiest people in the world.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Peterffy"
+      }
+    },
+    {
+      "name": "Milan Galik",
+      "role": "Chief Executive Since 2019",
+      "text": "Joined as a programmer in 1990.",
+      "source": {
+        "name": "Interactive Brokers",
+        "url": "https://www.interactivebrokers.com/en/general/about/IR-ExeProfiles.php"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Net Interest Income",
+      "text": "Margin loans and customer cash",
+      "kind": "margin"
+    },
+    {
+      "name": "Commissions",
+      "text": "Low fees on very high volume",
+      "kind": "commission"
+    },
+    {
+      "name": "Securities Lending",
+      "text": "Stock lent to short sellers",
+      "kind": "seclend"
+    }
+  ],
+  "people": [
+    {
+      "name": "Milan Galik",
+      "role": "President and chief executive",
+      "since": "2019",
+      "checked": "2026-12-28",
+      "source": "https://www.interactivebrokers.com/en/general/about/IR-ExeProfiles.php"
+    },
+    {
+      "name": "Paul Brody",
+      "role": "Finance chief",
+      "since": "2003",
+      "checked": "2026-12-28",
+      "source": "https://www.interactivebrokers.com/en/general/about/IR-ExeProfiles.php"
+    },
+    {
+      "name": "Thomas Peterffy",
+      "role": "Founder and chairman",
+      "checked": "2026-12-28",
+      "source": "https://www.interactivebrokers.com/en/general/about/IR-ExeProfiles.php"
+    },
+    {
+      "name": "Earl Nemser",
+      "role": "Vice chairman",
+      "since": "2006",
+      "checked": "2026-12-28",
+      "source": "https://www.interactivebrokers.com/en/general/about/IR-ExeProfiles.php"
+    },
+    {
+      "name": "Thomas Frank",
+      "role": "Executive vice president",
+      "checked": "2026-12-28",
+      "source": "https://www.interactivebrokers.com/en/general/about/IR-ExeProfiles.php"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Date Not Set",
+      "text": "Weekend Stock Trading on All Its Platforms",
+      "outlet": "Interactive Brokers",
+      "url": "https://www.interactivebrokers.com/en/general/about/mediaRelations/12-17-26.php",
+      "until": "2027-03-29"
+    }
+  ]
+}

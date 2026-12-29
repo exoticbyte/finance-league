@@ -1,0 +1,180 @@
+{
+  "color": "#25272b",
+  "tagline": "Square for the seller, Cash App for everyone else",
+  "summary": "Block operates Square, which provides payments and software to merchants, and Cash App, which provides financial services to consumers.",
+  "business": "Fees from Square sellers and Cash App users. Bitcoin sales swell its revenue but add little profit.",
+  "website": "https://block.xyz",
+  "founded": 2009,
+  "origin": "Jack Dorsey and Jim McKelvey",
+  "knownFor": [
+    "The White Card Reader",
+    "Cash App",
+    "Bitcoin"
+  ],
+  "rival": "paypal",
+  "inIndexSince": "2025",
+  "careers": {
+    "jobs": "https://block.xyz/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "2009",
+      "title": "Founded as Square",
+      "text": "Jim McKelvey loses a $2,000 sale of his glass faucets because he can’t accept credit cards. He and Jack Dorsey start Square, with a small card reader for taking payments on a mobile device.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Block,_Inc."
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2013",
+      "title": "Launches Cash App",
+      "text": "What starts as a way to email money becomes one of the most-used finance apps in the country.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cash_App"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2015",
+      "title": "Goes Public",
+      "text": "It lists in November at $9 a share. That values it at $2.9 billion, less than half the $6 billion of its last private round.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Block,_Inc."
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2021",
+      "title": "Renamed Block",
+      "text": "The company takes a new name to cover Square, Cash App, music service Tidal and its work on bitcoin.",
+      "source": {
+        "name": "Block",
+        "url": "https://block.xyz/inside/press-release-block"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2022",
+      "title": "Acquires Afterpay",
+      "text": "The Australian pioneer of pay-over-time joins in an all-stock deal announced at $29 billion.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Block,_Inc."
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2025",
+      "title": "Joins the S&P 500",
+      "text": "It joins the index in July.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Jack Dorsey",
+      "role": "Co-Founder",
+      "text": "Started Twitter first, and ran both companies at once from 2015 to 2021.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jack_Dorsey"
+      }
+    },
+    {
+      "name": "Jim McKelvey",
+      "role": "Co-Founder",
+      "text": "A glassblower with a degree in economics and computer science, later named chair of the Federal Reserve Bank of St. Louis.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jim_McKelvey"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Square",
+      "text": "Take rate on merchant payments, plus software",
+      "kind": "takerate"
+    },
+    {
+      "name": "Cash App",
+      "text": "Instant transfers, debit interchange and lending",
+      "kind": "cashapp"
+    },
+    {
+      "name": "Bitcoin",
+      "text": "A thin margin on customer purchases",
+      "kind": "crypto"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jack Dorsey",
+      "role": "Block Head, chairman and co-founder",
+      "checked": "2026-12-29",
+      "source": "https://investors.block.xyz/governance/leadership/default.aspx"
+    },
+    {
+      "name": "Amrita Ahuja",
+      "role": "Finance and operations chief, and head of people",
+      "checked": "2026-12-29",
+      "source": "https://investors.block.xyz/governance/leadership/default.aspx"
+    },
+    {
+      "name": "Owen Jennings",
+      "role": "Business lead",
+      "checked": "2026-12-29",
+      "source": "https://investors.block.xyz/governance/leadership/default.aspx"
+    },
+    {
+      "name": "Brian Grassadonia",
+      "role": "Ecosystem lead",
+      "checked": "2026-12-29",
+      "source": "https://investors.block.xyz/governance/leadership/default.aspx"
+    },
+    {
+      "name": "Nick Molnar",
+      "role": "Sales and marketing lead",
+      "checked": "2026-12-29",
+      "source": "https://investors.block.xyz/governance/leadership/default.aspx"
+    },
+    {
+      "name": "Chrysty Esperanza",
+      "role": "Counsel lead",
+      "checked": "2026-12-29",
+      "source": "https://investors.block.xyz/governance/leadership/default.aspx"
+    }
+  ],
+  "plans": [
+    {
+      "when": "February 24",
+      "text": "Final Hearing on $150 Million Shareholder Settlement",
+      "outlet": "Block",
+      "url": "https://investors.block.xyz/investor-news/news-details/2026/Block-Inc--Announces-Preliminary-Court-Approval-of-a-Previously-Disclosed-Proposed-Settlement-of-Shareholder-Derivative-Litigation/default.aspx",
+      "until": "2027-02-24"
+    },
+    {
+      "when": "2027",
+      "text": "Gross Profit Growth of at Least 15%",
+      "outlet": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001512673/000162828026069513/q32026shareholderletter.htm",
+      "until": "2027-12-31"
+    },
+    {
+      "when": "Through 2029",
+      "text": "Justice Department Agreement on Money Laundering Controls",
+      "outlet": "Justice Department",
+      "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
+      "until": "2029-12-17"
+    }
+  ]
+}

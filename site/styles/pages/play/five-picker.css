@@ -1,0 +1,74 @@
+/* Choosing a team for a spot in Fantasy Five. */
+
+#spot-picker {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  width: min(620px, calc(100vw - 24px));
+  margin: auto;
+  background: var(--surface-1);
+}
+
+#spot-list {
+  max-height: 62vh;
+  overflow: auto;
+  padding: 6px 14px 18px;
+
+  h3 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: var(--text-md);
+    margin: 16px 8px 6px;
+  }
+
+  h3 svg {
+    width: 19px;
+    height: 19px;
+    fill: none;
+    stroke: var(--division);
+    stroke-width: 1.8;
+  }
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+
+    @media (max-width: 600px) {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  button {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr) auto;
+    gap: 10px;
+    align-items: center;
+    width: 100%;
+    min-height: 46px;
+    padding: 4px 10px;
+    border-radius: var(--radius);
+    text-align: left;
+  }
+
+  button:hover {
+    background: var(--surface-3);
+  }
+
+  button[aria-current] {
+    background: var(--surface-2);
+    box-shadow: inset 3px 0 0 var(--brand);
+  }
+
+  b {
+    font-weight: 650;
+    font-size: var(--text-md);
+    line-height: 1.2;
+  }
+
+  em {
+    font-style: normal;
+    font-weight: 650;
+    font-size: var(--text-sm);
+  }
+}

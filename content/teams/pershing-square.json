@@ -1,0 +1,141 @@
+{
+  "color": "#1c4587",
+  "tagline": "Bill Ackman’s dozen or so big positions",
+  "summary": "Pershing Square, led by Bill Ackman, holds large stakes in about a dozen companies and has campaigned publicly for change at some of them.",
+  "business": "Yearly fees on long-lasting funds, plus a share of profits in good years.",
+  "website": "https://www.pershingsquareholdings.com",
+  "founded": 2004,
+  "origin": "Bill Ackman",
+  "knownFor": [
+    "Concentrated Bets",
+    "Public Campaigns",
+    "The 2020 Covid Hedge"
+  ],
+  "rival": "point72",
+  "revenueNote": "Pershing Square went public in 2026. Most of its performance fees arrive in the December quarter, which is why that quarter towers over the rest.",
+  "story": [
+    {
+      "kind": "founding",
+      "year": "2004",
+      "title": "Founded by Bill Ackman",
+      "text": "Bill Ackman starts the firm with his own money and backing from the investment firm Leucadia National. He had earlier co-founded Gotham Partners.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pershing_Square_Capital_Management"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2009",
+      "title": "Invests in General Growth",
+      "text": "He invests $60 million in a mall owner heading into bankruptcy and turns it into more than $1.5 billion.",
+      "source": {
+        "name": "Barchart",
+        "url": "https://www.barchart.com/story/news/17957738/billionaire-bill-ackman-has-made-a-fortune-on-these-3-investments-over-the-last-14-years"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2013",
+      "title": "Bets Against Herbalife",
+      "text": "A public billion-dollar bet that the company is a fraud becomes a fight with Carl Icahn, live on television. Ackman gives up five years later.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bill_Ackman"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2020",
+      "title": "Earns $2.6 Billion on a Pandemic Hedge",
+      "text": "He buys protection against a market collapse in February. A month later it is worth $2.6 billion, and he puts the money into stocks near the bottom.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bill_Ackman"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2026",
+      "title": "Goes Public",
+      "text": "The firm lists in New York.",
+      "source": {
+        "name": "Simpson Thacher",
+        "url": "https://www.stblaw.com/pershing-square-completes-5-billion-combined-ipo-of-pershing-square-usa-ltd-and-pershing-square-inc/"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Bill Ackman",
+      "role": "Founder",
+      "text": "Pushes for change in public, at Chipotle, Canadian Pacific Railway and beyond.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bill_Ackman"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Management Fees",
+      "text": "A percentage of client assets",
+      "kind": "aum"
+    },
+    {
+      "name": "Performance Fees",
+      "text": "A share of gains",
+      "kind": "perf"
+    },
+    {
+      "name": "Principal Stakes",
+      "text": "Returns on its own holdings",
+      "kind": "principal"
+    }
+  ],
+  "people": [
+    {
+      "name": "Bill Ackman",
+      "role": "Founder, chairman and chief executive",
+      "since": "2004",
+      "checked": "2026-12-28",
+      "source": "https://pershingsquareinc.com/about-us/"
+    },
+    {
+      "name": "Michael Gonnella",
+      "role": "Finance chief",
+      "checked": "2026-12-28",
+      "source": "https://pershingsquareinc.com/about-us/"
+    },
+    {
+      "name": "Ben Hakim",
+      "role": "President",
+      "since": "2024",
+      "checked": "2026-12-28",
+      "source": "https://pershingsquareinc.com/about-us/"
+    },
+    {
+      "name": "Ryan Israel",
+      "role": "Chief investment officer",
+      "since": "2022",
+      "checked": "2026-12-28",
+      "source": "https://pershingsquareinc.com/about-us/"
+    },
+    {
+      "name": "Halit Coussin",
+      "role": "Chief legal and compliance officer",
+      "checked": "2026-12-28",
+      "source": "https://pershingsquareinc.com/about-us/"
+    }
+  ],
+  "plans": [
+    {
+      "when": "First Quarter of 2027",
+      "text": "Listing Pershing Square Ventures, a Private Company Fund",
+      "outlet": "The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/pershing-square-ps-q3-2026-earnings-call-transcript/",
+      "until": "2027-03-31"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "color": "#5f259f",
+  "tagline": "Three Bear Stearns bankers, $120,000 and the leveraged buyout",
+  "summary": "KKR invests in private equity, credit, infrastructure and insurance. It pioneered the leveraged buyout, including the 1989 takeover of RJR Nabisco.",
+  "business": "Fees and a share of profits from its funds, plus income from its insurance business.",
+  "website": "https://www.kkr.com",
+  "founded": 1976,
+  "origin": "Jerome Kohlberg, Henry Kravis and George Roberts",
+  "knownFor": [
+    "The Leveraged Buyout",
+    "Barbarians at the Gate",
+    "Employee Ownership"
+  ],
+  "rival": "blackstone",
+  "inIndexSince": "2024",
+  "careers": {
+    "jobs": "https://www.kkr.com/careers",
+    "students": "https://www.kkr.com/careers/student-careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1976",
+      "title": "Founded by Three Bear Stearns Bankers",
+      "text": "Jerome Kohlberg and the cousins Henry Kravis and George Roberts, who had worked together at Bear Stearns, start a firm of their own.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/KKR_%26_Co."
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1989",
+      "title": "Acquires RJR Nabisco",
+      "text": "A six-week bidding war for the maker of Oreos and Camels ends at about $31 billion including debt, a record that stands for 17 years. The book about it, Barbarians at the Gate, defines an era.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Private_equity_in_the_1980s"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2007",
+      "title": "Leads the Buyout of TXU",
+      "text": "With TPG and Goldman Sachs, it buys a Texas power company for $45 billion, the largest buyout ever at the time. It ends in bankruptcy seven years later.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Energy_Future_Holdings"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2010",
+      "title": "Moves Its Listing to New York",
+      "text": "Its shares begin trading on the New York Stock Exchange on July 15, 2010, after a listing on Euronext the year before.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/KKR_%26_Co."
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2021",
+      "title": "Acquires Global Atlantic",
+      "text": "The insurer brings a steady pool of money to lend.",
+      "source": {
+        "name": "KKR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491222000004/kkr-20211231.htm"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2024",
+      "title": "Joins the S&P 500",
+      "text": "It joins the index in June.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Henry Kravis",
+      "role": "Co-Founder",
+      "text": "Roberts’s cousin. He led the 1988 purchase of RJR Nabisco and ran the firm with Roberts until 2021.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/KKR_%26_Co."
+      }
+    },
+    {
+      "name": "George Roberts",
+      "role": "Co-Founder",
+      "text": "Worked with Kravis, his cousin, at Bear Stearns before they started the firm, and led it with him until 2021.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/KKR_%26_Co."
+      }
+    },
+    {
+      "name": "Jerome Kohlberg",
+      "role": "Co-Founder",
+      "text": "Resigned in 1987 after growing differences in strategy with Kravis and Roberts, and later founded Kohlberg & Co.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/KKR_%26_Co."
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Management Fees",
+      "text": "A percentage of fee-earning assets",
+      "kind": "aum"
+    },
+    {
+      "name": "Carried Interest",
+      "text": "A share of profits when investments are sold",
+      "kind": "carry"
+    },
+    {
+      "name": "Insurance",
+      "text": "The investment spread at Global Atlantic",
+      "kind": "annuity"
+    }
+  ],
+  "people": [
+    {
+      "name": "Joe Bae",
+      "role": "Co-chief executive",
+      "since": "2021",
+      "checked": "2026-12-27",
+      "source": "https://www.kkr.com/about/our-people"
+    },
+    {
+      "name": "Scott Nuttall",
+      "role": "Co-chief executive",
+      "since": "2021",
+      "checked": "2026-12-27",
+      "source": "https://www.kkr.com/about/our-people"
+    },
+    {
+      "name": "Rob Lewin",
+      "role": "Finance chief",
+      "since": "2020",
+      "checked": "2026-12-27",
+      "source": "https://www.kkr.com/about/our-people"
+    },
+    {
+      "name": "Grace Koo",
+      "role": "Head of people",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://www.kkr.com/about/our-people/grace-koo"
+    },
+    {
+      "name": "Ellen Hoch",
+      "role": "Head of recruiting",
+      "checked": "2026-12-27",
+      "source": "https://www.kkr.com/about/our-people/ellen-hoch"
+    },
+    {
+      "name": "Henry Kravis",
+      "role": "Co-executive chairman and co-founder",
+      "checked": "2026-12-27",
+      "source": "https://www.kkr.com/about/our-people"
+    },
+    {
+      "name": "George Roberts",
+      "role": "Co-executive chairman and co-founder",
+      "checked": "2026-12-27",
+      "source": "https://www.kkr.com/about/our-people"
+    }
+  ],
+  "plans": [
+    {
+      "when": "By December 31",
+      "text": "Founders’ Voting Control Ends, One Vote per Share",
+      "outlet": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001404912/000140491226000034/kkr-20260930.htm",
+      "until": "2027-01-01"
+    },
+    {
+      "when": "2027",
+      "text": "Court Fight Over the Perpetual Break Fee",
+      "outlet": "Investing.com",
+      "url": "https://www.investing.com/news/forex-news/australias-perpetual-faces-kkr-court-action-over-scrapped-a218-billion-deal-5101973",
+      "until": "2027-05-31"
+    },
+    {
+      "when": "In Talks",
+      "text": "Leading Tepco Power Assets Race With Blackstone",
+      "outlet": "Reuters via The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/companies/tepco-foreign-ownership-deal/",
+      "until": "2027-03-24"
+    }
+  ]
+}

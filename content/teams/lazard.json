@@ -1,0 +1,182 @@
+{
+  "color": "#26282c",
+  "tagline": "Three French brothers and a New Orleans dry goods store",
+  "summary": "Lazard advises companies and governments on mergers and restructuring, and manages assets for institutions. Three French brothers founded it in New Orleans as a dry goods store.",
+  "business": "Fees for advising on deals and restructurings, plus fees for managing funds.",
+  "website": "https://www.lazard.com",
+  "founded": 1848,
+  "origin": "The Lazard brothers: Alexandre, Lazare and Simon",
+  "knownFor": [
+    "New York, Paris, London",
+    "Advising Governments",
+    "Asset Management"
+  ],
+  "rival": "evercore",
+  "careers": {
+    "jobs": "https://www.lazard.com/careers/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1848",
+      "title": "Founded as a Store in New Orleans",
+      "text": "Three brothers from Lorraine, Alexandre, Lazare and Simon Lazard, open a dry goods store.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lazard"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1851",
+      "title": "Moves to San Francisco",
+      "text": "The family moves west to San Francisco, and shipping gold to Europe soon earns more than selling cloth.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lazard"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1854",
+      "title": "Opens in Paris",
+      "text": "The brothers open in Paris, then in London in 1870. For more than a century three partnerships run under one name.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lazard"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "1975",
+      "title": "Helps Rescue New York City",
+      "text": "With the city days from bankruptcy, Lazard’s Felix Rohatyn helps design the plan that refinances its debt, and spends years negotiating it with unions and bankers.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Felix_Rohatyn"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2005",
+      "title": "Goes Public",
+      "text": "Bruce Wasserstein buys out the old family interests and lists the firm.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lazard"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "André Meyer",
+      "role": "Senior Partner",
+      "text": "A French financier who led the firm’s American growth after World War II. He is credited with helping invent the modern merger business.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lazard"
+      }
+    },
+    {
+      "name": "Felix Rohatyn",
+      "role": "Banker",
+      "text": "Fixer of the city’s finances, later U.S. ambassador to France.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Felix_Rohatyn"
+      }
+    },
+    {
+      "name": "Bruce Wasserstein",
+      "role": "Chief Executive, 2002 to 2009",
+      "text": "Co-headed mergers at First Boston and co-founded Wasserstein Perella in 1988. He became head of Lazard in 2002 and took it public in 2005.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bruce_Wasserstein"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Financial Advisory",
+      "text": "Merger and restructuring fees",
+      "kind": "advfee"
+    },
+    {
+      "name": "Asset Management",
+      "text": "Fees on client assets",
+      "kind": "aum"
+    },
+    {
+      "name": "Sovereign Advisory",
+      "text": "Debt advice for governments",
+      "kind": "restruct"
+    }
+  ],
+  "people": [
+    {
+      "name": "Peter Orszag",
+      "role": "Chairman and chief executive",
+      "since": "2023",
+      "checked": "2026-12-29",
+      "source": "https://lazard.com/our-people/leadership-board/"
+    },
+    {
+      "name": "Tracy Farr",
+      "role": "Finance chief",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://lazard.com/global-newsroom/lazard-managing-director-tracy-farr-appointed-chief-financial-officer/"
+    },
+    {
+      "name": "Ray McGuire",
+      "role": "President and co-head of North American deal advice",
+      "checked": "2026-12-29",
+      "source": "https://lazard.com/our-people/leadership-board/"
+    },
+    {
+      "name": "Alexandra Soto",
+      "role": "Operations chief, also in charge of people",
+      "since": "2023",
+      "checked": "2026-12-29",
+      "source": "https://www.investmentnews.com/companies/lazard/263570?page=1"
+    },
+    {
+      "name": "Chris Hogbin",
+      "role": "Chief executive, asset management",
+      "since": "2025",
+      "checked": "2026-12-29",
+      "source": "https://lazard.com/our-people/leadership-board/"
+    },
+    {
+      "name": "Chris Weideman",
+      "role": "General counsel",
+      "checked": "2026-12-29",
+      "source": "https://lazard.com/our-people/leadership-board/"
+    }
+  ],
+  "plans": [
+    {
+      "when": "2027",
+      "text": "Private Markets Advisory Aims for $500 Million Revenue",
+      "outlet": "PitchBook",
+      "url": "https://pitchbook.com/news/articles/lazards-acquisition-of-campbell-lutyens-highlights-growing-complexity-of-private-markets",
+      "until": "2027-12-31"
+    },
+    {
+      "when": "2027",
+      "text": "Lease on Additional Offices Begins",
+      "outlet": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001311370/000131137026000027/laz-20260930.htm",
+      "until": "2027-12-31"
+    },
+    {
+      "when": "2027",
+      "text": "Asset Management Aims for Positive Net Flows",
+      "outlet": "Investing.com",
+      "url": "https://www.investing.com/news/transcripts/lazard-at-goldman-sachs-2026-us-financial-services-conference-growth-push-93CH-5074363",
+      "until": "2027-12-31"
+    }
+  ]
+}

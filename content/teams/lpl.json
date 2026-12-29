@@ -1,0 +1,184 @@
+{
+  "color": "#0059a8",
+  "tagline": "For advisers who own their own practice",
+  "summary": "LPL provides technology, trading and compliance services to independent financial advisers, who own and operate their own practices.",
+  "business": "A share of what the independent advisers on its platform earn from clients.",
+  "website": "https://www.lpl.com",
+  "founded": 1989,
+  "origin": "Todd Robinson and David Butterfield, joining two older firms",
+  "knownFor": [
+    "Independent Advisers",
+    "No In-House Funds",
+    "San Diego"
+  ],
+  "rival": "raymond-james",
+  "revenueNote": "LPL bought Commonwealth Financial Network in August 2025, so part of its growth comes from that deal.",
+  "careers": {
+    "jobs": "https://career.lpl.com/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1968",
+      "title": "Linsco Founded in Boston",
+      "text": "Seven insurers start a brokerage in Boston.",
+      "source": {
+        "name": "LPL",
+        "url": "https://www.lpl.com/about-us/what-we-do/our-history.html"
+      }
+    },
+    {
+      "kind": "founding",
+      "year": "1973",
+      "title": "Private Ledger Founded",
+      "text": "Bob Ritzman and Al Monahan start a brokerage firm of their own.",
+      "source": {
+        "name": "LPL",
+        "url": "https://www.lpl.com/about-us/what-we-do/our-history.html"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1989",
+      "title": "Merges Into LPL",
+      "text": "Todd Robinson and Dave Butterfield complete the merger of the two firms, creating LPL.",
+      "isDefining": true,
+      "source": {
+        "name": "LPL",
+        "url": "https://www.lpl.com/about-us/what-we-do/our-history.html"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2010",
+      "title": "Goes Public",
+      "text": "It sells shares to the public at $30 each and lists on the Nasdaq.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/LPL_Financial"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2024",
+      "title": "Rich Steinmeier Named Chief Executive",
+      "text": "The board removes Dan Arnold over his conduct with employees. Rich Steinmeier takes over.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1397911/000119312524230215/d844936dex991.htm"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2025",
+      "title": "Acquires Commonwealth",
+      "text": "The $2.7 billion deal brings in a long-standing rival with about 2,900 advisers.",
+      "source": {
+        "name": "InvestmentNews",
+        "url": "https://www.investmentnews.com/independent-broker-dealers/lpl-to-buy-rival-commonwealth-financial-network-for-27-billion-in-all-cash-deal/259903"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Todd Robinson",
+      "role": "Joined the Two Firms",
+      "text": "Bought Linsco at 28 and merged it with Private Ledger in 1989.",
+      "source": {
+        "name": "LPL Financial",
+        "url": "https://www.lpl.com/about-us/what-we-do/our-history.html"
+      }
+    },
+    {
+      "name": "Mark Casady",
+      "role": "Former Chief Executive",
+      "text": "Expanded LPL and led it through its move to the stock market. He retired as chief executive in January 2017.",
+      "source": {
+        "name": "Financial Advisor",
+        "url": "https://www.fa-mag.com/news/lpl-s-casady-news-is-no-surprise-30301.html"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Advisory and Commissions",
+      "text": "A slice of what its advisers bring in",
+      "kind": "affiliate"
+    },
+    {
+      "name": "Client Cash",
+      "text": "Sweep income on uninvested balances",
+      "kind": "margin"
+    },
+    {
+      "name": "Service Fees",
+      "text": "Technology, compliance and custody for advisers",
+      "kind": "service"
+    }
+  ],
+  "people": [
+    {
+      "name": "Rich Steinmeier",
+      "role": "Chief executive",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://www.lpl.com/about-us/our-financial-strength/leadership.html"
+    },
+    {
+      "name": "Matt Audette",
+      "role": "President and finance chief",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://www.lpl.com/about-us/our-financial-strength/leadership.html"
+    },
+    {
+      "name": "Emily Field",
+      "role": "Head of people",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://www.lpl.com/news-media/press-releases/lpl-financial-welcomes-chief-people-officer-emily-field.html"
+    },
+    {
+      "name": "Greg Gates",
+      "role": "Head of product and technology",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://www.lpl.com/news-media/press-releases/lpl-financial-appoints-jonathan-lewis-as-managing-director-chief-technology-and-information-officer.html"
+    },
+    {
+      "name": "Jonathan Lewis",
+      "role": "Technology and information chief",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://www.lpl.com/news-media/press-releases/lpl-financial-appoints-jonathan-lewis-as-managing-director-chief-technology-and-information-officer.html"
+    },
+    {
+      "name": "Marc Cohen",
+      "role": "Growth chief",
+      "checked": "2026-12-27",
+      "source": "https://www.lpl.com/about-us/our-financial-strength/leadership.html"
+    }
+  ],
+  "sources": [
+    {
+      "name": "LPL",
+      "url": "https://www.lpl.com/about-us/what-we-do/our-history.html"
+    }
+  ],
+  "plans": [
+    {
+      "when": "February 12",
+      "text": "Commonwealth Begins Cutting 297 Jobs",
+      "outlet": "AltsWire",
+      "url": "https://altswire.com/lpl-commonwealth-297-job-cuts-warn/",
+      "until": "2027-05-13"
+    },
+    {
+      "when": "First Half of 2027",
+      "text": "Results of Its Cash and Platform Fee Review",
+      "outlet": "Investing.com",
+      "url": "https://ng.investing.com/news/stock-market-news/lpl-financial-at-goldman-sachs-conference-growth-reset-in-focus-93CH-2852510",
+      "until": "2027-06-30"
+    }
+  ]
+}

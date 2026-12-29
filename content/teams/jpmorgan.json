@@ -1,0 +1,228 @@
+{
+  "color": "#1f5fae",
+  "tagline": "Aaron Burr’s water company, now America’s largest bank",
+  "summary": "JPMorgan Chase is the largest U.S. bank. Chase serves consumers and small businesses, while J.P. Morgan provides investment banking, trading, payments and wealth management.",
+  "business": "Interest on loans and cards, plus fees from advising companies, trading and managing money.",
+  "website": "https://www.jpmorganchase.com",
+  "founded": 1799,
+  "origin": "Aaron Burr and partners, as the Manhattan Company",
+  "knownFor": [
+    "Fortress Balance Sheet",
+    "270 Park Avenue",
+    "Chase Sapphire"
+  ],
+  "rival": "bank-of-america",
+  "inIndexSince": "1975",
+  "careers": {
+    "jobs": "https://www.jpmorganchase.com/careers/explore-opportunities",
+    "students": "https://www.jpmorganchase.com/careers/explore-opportunities/students-and-graduates"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1799",
+      "title": "Founded as the Manhattan Company",
+      "text": "Aaron Burr wins a charter to supply New York with clean water, then uses a clause buried in it to open a bank on Wall Street and break Alexander Hamilton’s hold on the city’s credit.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/JPMorgan_Chase"
+      }
+    },
+    {
+      "kind": "founding",
+      "year": "1871",
+      "title": "Drexel, Morgan & Co. Formed",
+      "text": "J. Pierpont Morgan goes into partnership with Anthony Drexel of Philadelphia. The firm finances the railroads and takes Morgan’s name in 1895.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/JPMorgan_Chase"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "1907",
+      "title": "J.P. Morgan Halts the Panic of 1907",
+      "text": "The country has no central bank. As trust companies fail, Morgan gathers New York’s bankers in his library and raises the money to hold the line. The scare leads to the Federal Reserve.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Panic_of_1907"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2000",
+      "title": "Chase Merges With J.P. Morgan",
+      "text": "The two merge and put both names on the door: a branch bank with millions of customers, and the most storied investment bank on Wall Street.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/JPMorgan_Chase"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2008",
+      "title": "Acquires Bear Stearns and Washington Mutual",
+      "text": "Bear Stearns comes over in March, days from collapse. Washington Mutual follows in September after the largest bank failure in U.S. history. The company comes out of the crisis bigger than it went in.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/JPMorgan_Chase"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "J. P. Morgan",
+      "role": "Founder",
+      "text": "Financed and reorganized the railroads, put together U.S. Steel in 1901, and led the bankers who stepped in during the Panic of 1907.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/J._P._Morgan"
+      }
+    },
+    {
+      "name": "Jamie Dimon",
+      "role": "Chief Executive Since 2006",
+      "text": "Ran Bank One from 2000 until it merged with JPMorgan Chase in 2004.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jamie_Dimon"
+      }
+    },
+    {
+      "name": "David Rockefeller",
+      "role": "Head of Chase Manhattan",
+      "text": "Spread Chase abroad as its chief executive. In 1973 it opened the first branch of an American bank in Moscow.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/David_Rockefeller"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Net Interest Income",
+      "text": "The spread between what loans earn and what deposits cost",
+      "kind": "nii"
+    },
+    {
+      "name": "Consumer Banking",
+      "text": "Card, account and merchant fees at Chase",
+      "kind": "interch"
+    },
+    {
+      "name": "Investment Banking and Markets",
+      "text": "Advisory fees, underwriting and trading",
+      "kind": "trading"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jamie Dimon",
+      "role": "Chairman and chief executive",
+      "since": "2006",
+      "checked": "2026-12-29",
+      "source": "https://www.jpmorganchase.com/about/leadership"
+    },
+    {
+      "name": "Jeremy Barnum",
+      "role": "Finance chief, until April 2027",
+      "since": "2021",
+      "checked": "2026-12-29",
+      "source": "https://www.jpmorganchase.com/newsroom/press-releases/2026/jpmorganchase-announces-bregje-de-best-will-succeed-jeremy-barnum-as-cfo"
+    },
+    {
+      "name": "Bregje de Best",
+      "role": "Next finance chief, from April 2027",
+      "checked": "2026-12-29",
+      "source": "https://www.jpmorganchase.com/newsroom/press-releases/2026/jpmorganchase-announces-bregje-de-best-will-succeed-jeremy-barnum-as-cfo"
+    },
+    {
+      "name": "Jennifer Piepszak",
+      "role": "Operations chief",
+      "since": "2025",
+      "checked": "2026-12-29",
+      "source": "https://www.jpmorganchase.com/about/leadership"
+    },
+    {
+      "name": "Robin Leopold",
+      "role": "Head of people",
+      "checked": "2026-12-29",
+      "source": "https://www.jpmorganchase.com/about/leadership"
+    },
+    {
+      "name": "Doug Petno",
+      "role": "Co-president, commercial and investment bank",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://www.jpmorganchase.com/about/leadership"
+    },
+    {
+      "name": "Troy Rohrbaugh",
+      "role": "Co-president, consumer banking",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://www.jpmorganchase.com/about/leadership"
+    }
+  ],
+  "moves": [
+    {
+      "date": "2026-06-25",
+      "kind": "up",
+      "name": "Doug Petno",
+      "role": "Co-president",
+      "detail": "Named alongside Troy Rohrbaugh, and now runs the commercial and investment bank",
+      "source": "https://money.usnews.com/investing/news/articles/2026-06-25/jpmorgan-names-doug-petno-troy-rohrbaugh-as-co-presidents"
+    },
+    {
+      "date": "2026-06-25",
+      "kind": "up",
+      "name": "Troy Rohrbaugh",
+      "role": "Co-president",
+      "detail": "Named alongside Doug Petno, and takes over consumer and community banking",
+      "source": "https://money.usnews.com/investing/news/articles/2026-06-25/jpmorgan-names-doug-petno-troy-rohrbaugh-as-co-presidents"
+    },
+    {
+      "date": "2026-06-25",
+      "kind": "out",
+      "name": "Marianne Lake",
+      "role": "Head of consumer banking",
+      "detail": "Retiring after more than 25 years at the bank",
+      "source": "https://money.usnews.com/investing/news/articles/2026-06-25/jpmorgan-names-doug-petno-troy-rohrbaugh-as-co-presidents",
+      "to": "Retiring"
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "out",
+      "name": "Jeremy Barnum",
+      "role": "Finance chief",
+      "detail": "Stepping down after first-quarter 2027 results. He has held the job since 2021",
+      "source": "https://www.digitaltoday.co.kr/en/view/133393/ecb-jpmorgan-paypal-among-five-key-executive-moves-that-shook-global-finance-in-november",
+      "isMonthOnly": 1,
+      "to": "Stepping down"
+    }
+  ],
+  "plans": [
+    {
+      "when": "February",
+      "text": "Investor Day",
+      "outlet": "MarketScreener",
+      "url": "https://www.marketscreener.com/news/jpmorgan-chase-co-announces-change-of-chief-financial-officer-ce785ed2dd8aff2d",
+      "until": "2027-02-28"
+    },
+    {
+      "when": "April 2027",
+      "text": "Bregje de Best Becomes Finance Chief",
+      "outlet": "JPMorgan Chase",
+      "url": "https://www.jpmorganchase.com/newsroom/press-releases/2026/jpmorganchase-announces-bregje-de-best-will-succeed-jeremy-barnum-as-cfo",
+      "until": "2027-04-30"
+    },
+    {
+      "when": "July 1, 2027",
+      "text": "Target Date for Quantum-Safe Encryption",
+      "outlet": "The Next Web",
+      "url": "https://thenextweb.com/news/encryption-deadline-six-months-ai-security-leaders-axios",
+      "until": "2027-07-01"
+    }
+  ]
+}

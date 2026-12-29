@@ -1,0 +1,164 @@
+{
+  "color": "#4f2d7f",
+  "tagline": "Mid-sized clients, private equity owners",
+  "summary": "Grant Thornton provides audit, tax and advisory services, mainly to mid-sized private companies. It was among the first large accounting firms to accept private equity investment.",
+  "business": "Audit, tax and advice, sold by member firms in many countries.",
+  "website": "https://grantthornton.global",
+  "founded": 1924,
+  "origin": "Alexander Grant",
+  "knownFor": [
+    "Private Equity Backing",
+    "Mid-Sized Companies",
+    "CBIZ"
+  ],
+  "rival": "bdo",
+  "code": "GT",
+  "annualRevenue": {
+    "revenue": 9400,
+    "growth": 10.9,
+    "yearTo": "September 2026",
+    "source": "https://www.grantthornton.global/en/press-releases/press-releases-2026/global-revenues-2026/"
+  },
+  "careers": {
+    "jobs": "https://www.grantthornton.com/careers",
+    "students": "https://grantthornton.com/careers/early-career.aspx"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1924",
+      "title": "Founded in Chicago",
+      "text": "He opens in Chicago to serve companies the largest firms overlook.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grant_Thornton_LLP"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1980",
+      "title": "Joins With Thornton Baker of Britain",
+      "text": "Alexander Grant joins with Thornton Baker of Britain. The two combine their names as Grant Thornton.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grant_Thornton_LLP"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2002",
+      "title": "Hires Arthur Andersen Teams",
+      "text": "When Enron’s auditor collapses, it picks up 43 partners, 396 employees and seven offices.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grant_Thornton_LLP"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2024",
+      "title": "Sells a Majority Stake to New Mountain Capital",
+      "text": "New Mountain Capital buys a majority of the U.S. business, the largest deal of its kind in the profession so far.",
+      "source": {
+        "name": "Accounting Today",
+        "url": "https://accountingtoday.com/news/grant-thornton-gets-major-pe-stake"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2025",
+      "title": "Combines With Its Irish Counterpart",
+      "text": "The U.S. firm combines with its Irish counterpart’s tax and advisory business, its first deal with another country’s member firm.",
+      "source": {
+        "name": "The Irish Times",
+        "url": "https://www.irishtimes.com/business/2025/01/03/grant-thornton-ireland-and-us-firm-complete-merger-of-non-audit-businesses"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Alexander Grant",
+      "role": "Founder",
+      "text": "Left an established accounting firm to start his own in Chicago in 1924 with William O’Brien. He died in 1938.",
+      "source": {
+        "name": "Encyclopedia.com",
+        "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/grant-thornton-international"
+      }
+    },
+    {
+      "name": "Greg Keith",
+      "role": "Global Chief Executive",
+      "text": "Led Grant Thornton Australia for 10 years. He is the network’s first chief executive from the Asia-Pacific region.",
+      "source": {
+        "name": "Grant Thornton",
+        "url": "https://www.grantthornton.global/en/press-releases/press-releases-2025/Greg-Keith-named-CEO-elect-of-Grant-Thornton-International/"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Audit",
+      "text": "Mid-market opinions and reporting",
+      "kind": "audit"
+    },
+    {
+      "name": "Tax",
+      "text": "Compliance and planning",
+      "kind": "tax"
+    },
+    {
+      "name": "Advisory",
+      "text": "Deals, risk and technology",
+      "kind": "consult"
+    }
+  ],
+  "people": [
+    {
+      "name": "Greg Keith",
+      "role": "Global chief executive",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.grantthornton.global/en/press-releases/press-releases-2025/Greg-Keith-named-CEO-elect-of-Grant-Thornton-International"
+    },
+    {
+      "name": "Michael Pittendrigh",
+      "role": "Operations chief",
+      "checked": "2026-12-28",
+      "source": "https://www.grantthornton.global/en/meet-our-people/"
+    },
+    {
+      "name": "Hilary Haynes",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://www.grantthornton.global/en/meet-our-people/"
+    },
+    {
+      "name": "Robert Hannah",
+      "role": "Chief growth officer",
+      "checked": "2026-12-28",
+      "source": "https://www.grantthornton.global/en/meet-our-people/"
+    },
+    {
+      "name": "Trent Gazzaway",
+      "role": "Chief quality officer",
+      "checked": "2026-12-28",
+      "source": "https://www.grantthornton.global/en/meet-our-people/"
+    },
+    {
+      "name": "Zoë Harris",
+      "role": "Marketing chief",
+      "checked": "2026-12-28",
+      "source": "https://www.grantthornton.global/en/meet-our-people/"
+    }
+  ],
+  "plans": [
+    {
+      "when": "After a Transition",
+      "text": "CBIZ’s Audit Firm Folds Into Grant Thornton",
+      "outlet": "Grant Thornton",
+      "url": "https://www.grantthornton.com/insights/press-releases/2026/november/grant-thornton-llp-acquires-cbiz-cpas-pc",
+      "until": "2027-03-27"
+    }
+  ]
+}

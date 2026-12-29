@@ -1,0 +1,246 @@
+{
+  "color": "#0b5fd8",
+  "tagline": "Its alumni started YouTube, LinkedIn, Yelp and Affirm",
+  "summary": "PayPal operates online checkout, peer-to-peer payments through Venmo, and merchant services. Former employees went on to found YouTube, LinkedIn, Yelp and Affirm.",
+  "business": "A cut of each payment made through PayPal, Venmo and its checkout tools.",
+  "website": "https://www.paypal.com",
+  "founded": 1998,
+  "origin": "Max Levchin, Peter Thiel and Luke Nosek",
+  "knownFor": [
+    "The PayPal Mafia",
+    "Venmo",
+    "Checkout"
+  ],
+  "rival": "block",
+  "inIndexSince": "2015",
+  "careers": {
+    "jobs": "https://careers.pypl.com/",
+    "students": "https://careers.pypl.com/university-hiring/university-overview/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1998",
+      "title": "Founded as Confinity",
+      "text": "Max Levchin, Peter Thiel and Luke Nosek start a company called Confinity. Email payments, added as an afterthought, turn out to be the product.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PayPal"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2000",
+      "title": "Merges With X.com",
+      "text": "It joins forces with Elon Musk’s online bank. The two had been spending millions paying the same customers to sign up.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PayPal"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2002",
+      "title": "Goes Public and Is Sold to eBay",
+      "text": "It lists on Nasdaq and eBay buys it for $1.5 billion months later. The team scatters and starts or funds YouTube, LinkedIn, Yelp, Tesla and Palantir.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PayPal"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2013",
+      "title": "Acquires Braintree and Venmo",
+      "text": "An $800 million purchase brings the payment system behind Uber, and an app that turns a company name into a verb.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PayPal"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2015",
+      "title": "Spun Off From eBay",
+      "text": "eBay spins it off after pressure from the investor Carl Icahn.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PayPal"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2026",
+      "title": "Enrique Lores Named Chief Executive",
+      "text": "The former head of HP takes over as chief executive.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PayPal"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Peter Thiel",
+      "role": "Co-Founder",
+      "text": "Ran the company until eBay bought it in 2002, and later became the first outside investor in Facebook.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peter_Thiel"
+      }
+    },
+    {
+      "name": "Max Levchin",
+      "role": "Co-Founder",
+      "text": "Worked on the systems that caught fraud at the company, which he co-founded as Confinity in 1998. Later co-founded Affirm.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Max_Levchin"
+      }
+    },
+    {
+      "name": "Elon Musk",
+      "role": "Founder of X.com",
+      "text": "PayPal’s largest shareholder, with 11.7%, when eBay bought it in 2002. He received about $176 million.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elon_Musk"
+      }
+    },
+    {
+      "name": "Dan Schulman",
+      "role": "Chief Executive, 2015 to 2023",
+      "text": "Led it after its split from eBay in 2015, and announced in 2023 that he would step down.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dan_Schulman"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Transaction Revenue",
+      "text": "Take rate on checkout and merchant processing",
+      "kind": "takerate"
+    },
+    {
+      "name": "Venmo",
+      "text": "Instant transfers, debit cards and Pay with Venmo",
+      "kind": "takerate"
+    },
+    {
+      "name": "Interest and Credit",
+      "text": "Yield on customer balances and loans",
+      "kind": "cardint"
+    }
+  ],
+  "people": [
+    {
+      "name": "Enrique Lores",
+      "role": "President and chief executive",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://about.pypl.com/who-we-are/executive-leadership/default.aspx"
+    },
+    {
+      "name": "Jamie Miller",
+      "role": "Finance and operations chief, until February 2, 2027",
+      "since": "2023",
+      "checked": "2026-12-27",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001633917/000119312526469335/d196713d8k.htm"
+    },
+    {
+      "name": "Claire Bramley",
+      "role": "Next finance chief, from February 3, 2027",
+      "checked": "2026-12-27",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001633917/000119312526469335/d196713d8k.htm"
+    },
+    {
+      "name": "Isabel Cruz",
+      "role": "Head of people",
+      "since": "2023",
+      "checked": "2026-12-27",
+      "source": "https://about.pypl.com/who-we-are/executive-leadership/default.aspx"
+    },
+    {
+      "name": "Meron Colbeci",
+      "role": "Next product chief, from January 2027",
+      "checked": "2026-12-27",
+      "source": "https://newsroom.paypal-corp.com/2026-12-15-PayPal-Appoints-Meron-Colbeci-as-Chief-Product-Officer"
+    },
+    {
+      "name": "Srini Venkatesan",
+      "role": "Head of technology",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://about.pypl.com/who-we-are/executive-leadership/default.aspx"
+    },
+    {
+      "name": "Juan Rio",
+      "role": "Head of artificial intelligence and operations",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://about.pypl.com/who-we-are/executive-leadership/default.aspx"
+    },
+    {
+      "name": "Frank Keller",
+      "role": "Head of checkout",
+      "checked": "2026-12-27",
+      "source": "https://newsroom.paypal-corp.com/2026-11-20-PayPal-Announces-Executive-Leadership-Appointments-to-Advance-Three-Year-Strategy"
+    }
+  ],
+  "moves": [
+    {
+      "date": "2026-02-03",
+      "kind": "out",
+      "name": "Alex Chriss",
+      "role": "Chief executive",
+      "detail": "Replaced by the board after about two and a half years",
+      "source": "https://www.paymentsdive.com/news/paypal-appoints-new-ceo/811189/",
+      "to": "Replaced"
+    },
+    {
+      "date": "2026-02-03",
+      "kind": "in",
+      "name": "Enrique Lores",
+      "role": "Chief executive",
+      "detail": "Came from HP, where he was chief executive. He was already on PayPal’s board",
+      "source": "https://www.paymentsdive.com/news/paypal-appoints-new-ceo/811189/",
+      "from": "HP"
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "in",
+      "name": "Claire Bramley",
+      "role": "Finance chief",
+      "detail": "Takes over from Jamie Miller",
+      "source": "https://www.digitaltoday.co.kr/en/view/133393/ecb-jpmorgan-paypal-among-five-key-executive-moves-that-shook-global-finance-in-november",
+      "starts": "2027-02-01",
+      "isMonthOnly": 1
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 2027",
+      "text": "Meron Colbeci Starts as Product Chief",
+      "outlet": "Banking Dive",
+      "url": "https://www.bankingdive.com/news/fis-paypal-make-c-suite-hires/886753/",
+      "until": "2027-01-31"
+    },
+    {
+      "when": "February 3",
+      "text": "Claire Bramley Takes Over as Finance Chief",
+      "outlet": "PayPal",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001633917/000119312526469335/d196713d8k.htm",
+      "until": "2027-02-03"
+    },
+    {
+      "when": "Under Review",
+      "text": "Weighing Options for Zettle, Including a Sale",
+      "outlet": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/paypal-turned-down-60-50-122144198.html",
+      "until": "2027-03-26"
+    }
+  ]
+}

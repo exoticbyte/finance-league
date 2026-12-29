@@ -1,0 +1,163 @@
+{
+  "color": "#0a3a66",
+  "tagline": "A borrowed $30,000 and a way around the trading floor",
+  "summary": "Jefferies is the largest independent full-service investment bank in the U.S. Its businesses include advisory, underwriting, trading and research.",
+  "business": "Fees for advising on mergers and selling shares and bonds, plus trading.",
+  "website": "https://www.jefferies.com",
+  "founded": 1962,
+  "origin": "Boyd Jefferies",
+  "knownFor": [
+    "Block Trading",
+    "Leveraged Finance",
+    "Independent Bank"
+  ],
+  "rival": "evercore",
+  "careers": {
+    "jobs": "https://www.jefferies.com/careers/",
+    "students": "https://www.jefferies.com/careers/students-and-graduates/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1962",
+      "title": "Founded With a Borrowed $30,000",
+      "text": "Boyd Jefferies borrows $30,000 and starts trading big blocks of shares away from the New York Stock Exchange floor, so large investors can move without moving the price.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jefferies_Group"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "1987",
+      "title": "Boyd Jefferies Resigns",
+      "text": "Boyd Jefferies resigns and pleads guilty to securities violations in the insider trading investigations of the 1980s. The firm carries on without him.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jefferies_Group"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2001",
+      "title": "Rich Handler Named Chief Executive",
+      "text": "A bond trader who had come from Drexel becomes chief executive, and builds a full investment bank.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jefferies_Group"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2013",
+      "title": "Merges With Leucadia",
+      "text": "It merges with its largest shareholder, an investment company nicknamed a baby Berkshire. In 2018 the whole company takes the Jefferies name.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jefferies_Financial_Group"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2023",
+      "title": "Expands Its Alliance With Sumitomo Mitsui",
+      "text": "Sumitomo Mitsui expands the alliance it began in 2021 and plans to raise its stake in the firm to as much as 15%.",
+      "source": {
+        "name": "Business Wire",
+        "url": "https://www.businesswire.com/news/home/20230426006030/en"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Boyd Jefferies",
+      "role": "Founder",
+      "text": "Started the firm in 1962 with $30,000 in borrowed money, which bought a seat on the Pacific Coast Stock Exchange.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jefferies_Group"
+      }
+    },
+    {
+      "name": "Rich Handler",
+      "role": "Chief Executive Since 2001",
+      "text": "Came from Drexel Burnham Lambert, where he worked for Michael Milken, and became chief executive on January 1, 2001.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rich_Handler"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Investment Banking",
+      "text": "Merger advice and underwriting",
+      "kind": "advfee"
+    },
+    {
+      "name": "Equities and Fixed Income",
+      "text": "Sales, trading and research",
+      "kind": "trading"
+    },
+    {
+      "name": "Asset Management",
+      "text": "Fees and returns on its funds",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Rich Handler",
+      "role": "Chief executive",
+      "since": "2001",
+      "checked": "2026-12-27",
+      "source": "https://www.investmentnews.com/companies/jefferies-group/263463"
+    },
+    {
+      "name": "Matt Larson",
+      "role": "Finance chief",
+      "checked": "2026-12-27",
+      "source": "https://s204.q4cdn.com/176394273/files/doc_downloads/2026/10/JEF-Investor-Mtg-Pres_2026_Final_10-16-2026.pdf"
+    },
+    {
+      "name": "Brian Friedman",
+      "role": "President",
+      "checked": "2026-12-27",
+      "source": "https://s204.q4cdn.com/176394273/files/doc_downloads/2026/10/JEF-Investor-Mtg-Pres_2026_Final_10-16-2026.pdf"
+    },
+    {
+      "name": "Cary Friedman",
+      "role": "Head of people",
+      "checked": "2026-12-27",
+      "source": "https://business.cornell.edu/profiles/cary-friedman/"
+    },
+    {
+      "name": "Raphael Bejarano",
+      "role": "Global head of investment banking",
+      "checked": "2026-12-27",
+      "source": "https://s204.q4cdn.com/176394273/files/doc_downloads/2026/10/JEF-Investor-Mtg-Pres_2026_Final_10-16-2026.pdf"
+    },
+    {
+      "name": "Peter Forlenza",
+      "role": "Global head of equities",
+      "checked": "2026-12-27",
+      "source": "https://s204.q4cdn.com/176394273/files/doc_downloads/2026/10/JEF-Investor-Mtg-Pres_2026_Final_10-16-2026.pdf"
+    },
+    {
+      "name": "Frederic Jallot",
+      "role": "Global head of fixed income",
+      "checked": "2026-12-27",
+      "source": "https://s204.q4cdn.com/176394273/files/doc_downloads/2026/10/JEF-Investor-Mtg-Pres_2026_Final_10-16-2026.pdf"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 2027",
+      "text": "Japan Stock Trading Venture With SMBC Opens",
+      "outlet": "Banking Dive",
+      "url": "https://www.bankingdive.com/news/smbc-jefferies-20-percent-stake-japan-joint-venture-mufg-morgan-stanley-mizuho-greenhill/760658/",
+      "until": "2027-01-31"
+    }
+  ]
+}

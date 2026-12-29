@@ -1,0 +1,36 @@
+/* The tabs under the header on League and Play pages. */
+
+.league-tabs {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin: 0 0 22px;
+  border-bottom: 1px solid var(--line);
+  -webkit-overflow-scrolling: touch;
+
+  a {
+    flex: none;
+    padding: 12px 14px;
+    color: var(--ink-soft);
+    font-weight: 650;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -1px;
+  }
+
+  a:hover {
+    color: var(--ink);
+  }
+
+  [aria-current] {
+    color: var(--ink);
+    border-color: var(--brand);
+  }
+}
+
+.page > .league-tabs + .page-header {
+  @media (max-width: 760px) {
+    margin: 0 0 10px;
+    padding: 0;
+  }
+}

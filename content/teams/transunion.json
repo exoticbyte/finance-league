@@ -1,0 +1,181 @@
+{
+  "color": "#00a6ca",
+  "tagline": "A railcar company got it into credit reports",
+  "summary": "TransUnion is one of the three national credit bureaus. It sells credit reports, identity data and fraud prevention tools to lenders and insurers.",
+  "business": "Sells credit reports and fraud checks to lenders, insurers and landlords.",
+  "website": "https://www.transunion.com",
+  "founded": 1968,
+  "origin": "A railcar company, Union Tank Car",
+  "knownFor": [
+    "Credit Reports",
+    "Identity Data",
+    "Chicago"
+  ],
+  "rival": "equifax",
+  "careers": {
+    "jobs": "https://www.transunion.com/about-us/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1968",
+      "title": "Founded by a Railcar Company",
+      "text": "Union Tank Car, which leases railroad tank cars, sets up a holding company called TransUnion.",
+      "source": {
+        "name": "Money Crashers",
+        "url": "https://www.moneycrashers.com/credit-rating-agencies-history/"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1969",
+      "title": "Enters Credit Reporting",
+      "text": "It enters credit reporting by buying the Credit Bureau of Cook County, which keeps 3.6 million records in 400 filing cabinets.",
+      "isDefining": true,
+      "source": {
+        "name": "WalletHub",
+        "url": "https://wallethub.com/edu/credit-reporting-agencies/25518/"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1981",
+      "title": "Acquired by the Pritzkers’ Marmon Group",
+      "text": "Chicago’s Marmon Group, owned by the Pritzker family, takes over.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001513514/000119312511225438/ds1a.htm"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2015",
+      "title": "Goes Public",
+      "text": "Its shares begin trading on the New York Stock Exchange on June 25, 2015, under the symbol TRU.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/TransUnion"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2021",
+      "title": "Acquires Neustar",
+      "text": "A $3.1 billion purchase helps companies tell real customers from fake ones.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1552033/000155203321000070/exhibit991-neustarpressrel.htm"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Jay Pritzker",
+      "role": "Owner",
+      "text": "Controlled the Marmon Group, which bought the company at $55 a share after its chief executive proposed the deal to him in 1980.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jerome_W._Van_Gorkom"
+      }
+    },
+    {
+      "name": "Chris Cartwright",
+      "role": "Chief Executive Since 2019",
+      "text": "Joined in August 2013 and took over as chief executive in May 2019. Earlier he spent almost 14 years at the information company Wolters Kluwer.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001552033/000155203320000014/transunion-20191231x10k.htm"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Credit Data",
+      "text": "Files and scores for lenders",
+      "kind": "perunit"
+    },
+    {
+      "name": "Fraud and Identity",
+      "text": "Verification for online accounts",
+      "kind": "perunit"
+    },
+    {
+      "name": "Marketing",
+      "text": "Audience data and measurement",
+      "kind": "data"
+    }
+  ],
+  "people": [
+    {
+      "name": "Chris Cartwright",
+      "role": "President and chief executive",
+      "since": "2019",
+      "checked": "2026-12-28",
+      "source": "https://investors.transunion.com/leadership"
+    },
+    {
+      "name": "Todd Cello",
+      "role": "Finance chief, until December 31, 2026",
+      "since": "2017",
+      "checked": "2026-12-28",
+      "source": "https://investors.transunion.com/leadership"
+    },
+    {
+      "name": "David Gilbert",
+      "role": "Interim finance chief from January 1, 2027",
+      "checked": "2026-12-28",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001552033/000155203326000061/exhibit991interimcfopressr.htm"
+    },
+    {
+      "name": "Tiffani Chambers",
+      "role": "Operations chief",
+      "since": "2025",
+      "checked": "2026-12-28",
+      "source": "https://investors.transunion.com/leadership"
+    },
+    {
+      "name": "Alicia Zuiker",
+      "role": "Head of people",
+      "since": "2025",
+      "checked": "2026-12-28",
+      "source": "https://investors.transunion.com/leadership"
+    },
+    {
+      "name": "Venkat Achanta",
+      "role": "Head of technology and data",
+      "since": "2023",
+      "checked": "2026-12-28",
+      "source": "https://investors.transunion.com/leadership"
+    },
+    {
+      "name": "Steve Chaouki",
+      "role": "President, U.S. markets",
+      "since": "2019",
+      "checked": "2026-12-28",
+      "source": "https://investors.transunion.com/leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 1",
+      "text": "David Gilbert Becomes Interim Finance Chief",
+      "outlet": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001552033/000155203326000061/exhibit991interimcfopressr.htm",
+      "until": "2027-01-01"
+    },
+    {
+      "when": "March 1",
+      "text": "Former Finance Chief Todd Cello Ends Advisory Role",
+      "outlet": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001552033/000119312526399606/d117869dex991.htm",
+      "until": "2027-03-01"
+    },
+    {
+      "when": "2027",
+      "text": "Mortgage Credit Data Costs More",
+      "outlet": "HousingWire",
+      "url": "https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/",
+      "until": "2027-05-31"
+    }
+  ]
+}

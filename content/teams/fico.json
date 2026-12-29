@@ -1,0 +1,186 @@
+{
+  "color": "#0b5cab",
+  "tagline": "Three digits most U.S. lenders ask for",
+  "summary": "FICO produces the credit score used by most U.S. lenders and earns a fee each time a score is purchased. It also sells fraud detection and decision software.",
+  "business": "A fee each time a lender pulls a score, plus software for lending decisions.",
+  "website": "https://www.fico.com",
+  "founded": 1956,
+  "origin": "Bill Fair and Earl Isaac",
+  "knownFor": [
+    "The FICO Score",
+    "Fraud Detection",
+    "Mortgage Scoring"
+  ],
+  "rival": "equifax",
+  "inIndexSince": "2023",
+  "careers": {
+    "jobs": "https://www.fico.com/en/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1956",
+      "title": "Founded With $800",
+      "text": "Bill Fair, an engineer, and Earl Isaac, a mathematician, who met at the Stanford Research Institute, start the company with $400 each on the idea that data can improve business decisions.",
+      "source": {
+        "name": "Credit.com",
+        "url": "https://credit.com/blog/?p=80745"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1958",
+      "title": "Offers the First Credit Scoring System",
+      "text": "They write to 50 lenders to offer the first credit scoring system. One replies.",
+      "source": {
+        "name": "Marketplace",
+        "url": "https://www.marketplace.org/story/2014/04/22/brief-history-credit-score"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "1987",
+      "title": "Goes Public",
+      "text": "The company goes public in July 1987.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/FICO"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1989",
+      "title": "Launches the FICO Score",
+      "text": "The first general-purpose FICO Score arrives, built with the credit bureaus. It runs from 300 to 850.",
+      "isDefining": true,
+      "source": {
+        "name": "CNBC Select",
+        "url": "https://www.cnbc.com/select/when-did-credit-scores-start/"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1995",
+      "title": "Becomes the Mortgage Standard",
+      "text": "Fannie Mae and Freddie Mac tell lenders to use it, and the score becomes part of buying a home.",
+      "source": {
+        "name": "Marketplace",
+        "url": "https://www.marketplace.org/episode/2022/07/05/the-history-of-credit-score-algorithms-and-how-they-became-the-lender-standard"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2025",
+      "title": "VantageScore Allowed for Mortgages",
+      "text": "The housing regulator allows lenders to use VantageScore, owned by the credit bureaus. FICO answers by selling its scores directly to the firms that compile mortgage credit reports.",
+      "source": {
+        "name": "HousingWire",
+        "url": "https://www.housingwire.com/articles/fhfa-credit-models-mortgage-lending/"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Bill Fair",
+      "role": "Co-Founder",
+      "text": "An engineer who asked Earl Isaac to join his operations research team at the Stanford Research Institute, then started the company with him.",
+      "source": {
+        "name": "Credit.com",
+        "url": "https://credit.com/blog/?p=80745"
+      }
+    },
+    {
+      "name": "Earl Isaac",
+      "role": "Co-Founder",
+      "text": "A mathematician who worked with Fair at the Stanford Research Institute and put up $400, as Fair did, to start the company in 1956.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earl_Isaac"
+      }
+    },
+    {
+      "name": "Will Lansing",
+      "role": "Chief Executive Since 2012",
+      "text": "Became chief executive in 2012. The company moved its headquarters to San Jose the year after.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/FICO"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Scores",
+      "text": "A royalty on every FICO Score pulled",
+      "kind": "perunit"
+    },
+    {
+      "name": "Software",
+      "text": "Fraud, origination and decisioning platforms",
+      "kind": "software"
+    }
+  ],
+  "people": [
+    {
+      "name": "Will Lansing",
+      "role": "Chief executive",
+      "since": "2012",
+      "checked": "2026-12-27",
+      "source": "https://www.fico.com/de/leadership"
+    },
+    {
+      "name": "Steve Weber",
+      "role": "Finance chief",
+      "since": "2023",
+      "checked": "2026-12-27",
+      "source": "https://www.fico.com/de/leadership"
+    },
+    {
+      "name": "Rich Deal",
+      "role": "Head of people",
+      "checked": "2026-12-27",
+      "source": "https://www.fico.com/de/leadership"
+    },
+    {
+      "name": "Nikhil Behl",
+      "role": "President, software",
+      "checked": "2026-12-27",
+      "source": "https://www.fico.com/de/leadership"
+    },
+    {
+      "name": "Julie May",
+      "role": "President, B2B scores",
+      "checked": "2026-12-27",
+      "source": "https://www.fico.com/de/leadership"
+    },
+    {
+      "name": "Mark Scadina",
+      "role": "General counsel",
+      "checked": "2026-12-27",
+      "source": "https://www.fico.com/de/leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 1",
+      "text": "Federal Housing Administration Starts Accepting FICO Score 10T",
+      "outlet": "HUD",
+      "url": "https://www.hud.gov/sites/default/files/hudclips/documents/2026-11hsgml.pdf",
+      "until": "2027-01-01"
+    },
+    {
+      "when": "January 1",
+      "text": "Factual Data Offers Lenders the FICO Preferred Program",
+      "outlet": "StockTitan",
+      "url": "https://www.stocktitan.net/news/FICO/factual-data-adds-the-fico-preferred-program-to-its-mortgage-credit-w3h7s8d9ezeu.html",
+      "until": "2027-01-01"
+    },
+    {
+      "when": "2027",
+      "text": "Informative Research Offers Lenders the FICO Preferred Program",
+      "outlet": "StockTitan",
+      "url": "https://www.stocktitan.net/news/FICO/fico-expands-fico-preferred-program-availability-with-informative-tl710wtnhrcq.html",
+      "until": "2027-05-31"
+    }
+  ]
+}

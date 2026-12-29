@@ -1,0 +1,176 @@
+{
+  "color": "#d94a7a",
+  "tagline": "A Wharton student’s startup that now runs trust accounting",
+  "summary": "SEI provides technology, operations and asset management services to banks, fund managers and advisers.",
+  "business": "Fees from banks and fund managers that hand it their technology and back office.",
+  "website": "https://www.seic.com",
+  "founded": 1968,
+  "origin": "Alfred West Jr.",
+  "knownFor": [
+    "Wharton Roots",
+    "Back Office Technology",
+    "Fund Administration"
+  ],
+  "rival": "northern-trust",
+  "careers": {
+    "jobs": "https://careers.seic.com/global/en/us"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1968",
+      "title": "Founded by a Wharton Student",
+      "text": "Alfred West Jr., a graduate student at Wharton, starts a company with a classmate to sell computerized case studies that train bank loan officers.",
+      "source": {
+        "name": "American Banker",
+        "url": "https://www.americanbanker.com/news/sei-who-ceo-west-aims-to-own-outsourcing"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1972",
+      "title": "Moves Into Bank Trust Accounting",
+      "text": "The software grows up and starts running the accounting for bank trust departments. It still does.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000350894/000093066102000926/d10k.txt"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "1981",
+      "title": "Goes Public",
+      "text": "It lists on Nasdaq.",
+      "source": {
+        "name": "SEI",
+        "url": "https://seic.com/node/1080"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2022",
+      "title": "Ryan Hicke Succeeds the Founder",
+      "text": "West hands over to Ryan Hicke, who had joined in 1998. Few founders of public companies have run one longer.",
+      "isDefining": true,
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/350894/000035089422000014/seic992hickepressrelease.htm"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Alfred West Jr.",
+      "role": "Founder",
+      "text": "Was chief executive for 54 years, until 2022. The company’s buildings have open interiors so that workspaces can be rearranged.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/SEI_Investments_Company"
+      }
+    },
+    {
+      "name": "Ryan Hicke",
+      "role": "Chief Executive Since 2022",
+      "text": "Was the company’s chief information officer until he succeeded founder Al West in June 2022.",
+      "source": {
+        "name": "SEI",
+        "url": "https://www.seic.com/about-sei/newsroom/sei-announces-appointment-ryan-hicke-next-ceo"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Investment Managers",
+      "text": "Fund administration and accounting",
+      "kind": "processing"
+    },
+    {
+      "name": "Private Banks",
+      "text": "Trust and wealth software on contract",
+      "kind": "contract"
+    },
+    {
+      "name": "Asset Management",
+      "text": "Fees on advised assets",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ryan Hicke",
+      "role": "Chief executive",
+      "checked": "2026-12-28",
+      "source": "https://ir.seic.com/leadership"
+    },
+    {
+      "name": "Sean Denham",
+      "role": "Finance chief and chief operating officer",
+      "checked": "2026-12-28",
+      "source": "https://ir.seic.com/leadership"
+    },
+    {
+      "name": "Amy Sliwinski",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://ir.seic.com/leadership"
+    },
+    {
+      "name": "Phil McCabe",
+      "role": "Head of investment managers",
+      "checked": "2026-12-28",
+      "source": "https://ir.seic.com/leadership"
+    },
+    {
+      "name": "Sanjay Sharma",
+      "role": "Chief executive, SEI International",
+      "checked": "2026-12-28",
+      "source": "https://ir.seic.com/leadership"
+    },
+    {
+      "name": "Kristie Edling-Day",
+      "role": "Chief information officer",
+      "checked": "2026-12-28",
+      "source": "https://ir.seic.com/leadership"
+    }
+  ],
+  "moves": [
+    {
+      "date": "2026-12-21",
+      "kind": "up",
+      "name": "Zach Womack",
+      "role": "Head of private banking, North America",
+      "detail": "Moves over from technology chief",
+      "source": "https://www.prnewswire.com/news-releases/sei-names-zach-womack-head-of-private-banking-north-america-302971964.html"
+    }
+  ],
+  "sources": [
+    {
+      "name": "SEI",
+      "url": "https://seic.com/node/352"
+    },
+    {
+      "name": "Philadelphia Inquirer",
+      "url": "https://www.inquirer.com/business/sei-tech-financial-services-20220407.html"
+    },
+    {
+      "name": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/350894/000035089422000014/seic992hickepressrelease.htm"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Early 2027",
+      "text": "Revenue From Two Large New Clients",
+      "outlet": "Investing.com",
+      "url": "https://m.uk.investing.com/news/transcripts/earnings-call-transcript-sei-investments-tops-q2-2026-estimates-as-profit-jumps-93CH-4783787?ampMode=1",
+      "until": "2027-04-30"
+    },
+    {
+      "when": "Into 2027",
+      "text": "Buybacks From a New $800 Million Authorization",
+      "outlet": "Stock Analysis",
+      "url": "https://stockanalysis.com/stocks/seic/transcripts/712905-q3-2026/",
+      "until": "2027-12-31"
+    }
+  ]
+}

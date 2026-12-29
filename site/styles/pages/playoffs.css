@@ -1,0 +1,430 @@
+/* The bracket and the game shown under it. */
+
+.playoffs-page {
+  max-width: 1320px;
+}
+
+.round-picker {
+  display: none;
+
+  @media (max-width: 900px) {
+    display: block;
+    margin-bottom: 14px;
+
+    /* All four rounds stay in view on a phone. */
+    .segmented {
+      width: 100%;
+    }
+
+    .segmented button {
+      flex: 1 0 auto;
+    }
+  }
+}
+
+.bracket {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.45fr) minmax(0, 0.95fr) minmax(0, 0.95fr) minmax(0, 1.6fr) minmax(0, 0.95fr)
+    minmax(0, 0.95fr) minmax(0, 1.45fr);
+  gap: 0 22px;
+
+  @media (max-width: 1120px) {
+    gap: 0 14px;
+  }
+
+  @media (max-width: 900px) {
+    display: block;
+  }
+}
+
+.round-names {
+  grid-column: 1/-1;
+  display: grid;
+  grid-template-columns: subgrid;
+  margin-bottom: 10px;
+  color: var(--ink-faint);
+  font-size: var(--text-sm);
+  font-weight: 650;
+  text-align: center;
+
+  @media (max-width: 900px) {
+    display: none;
+  }
+}
+
+.bracket-round {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap: 10px;
+  min-width: 0;
+  min-height: 372px;
+
+  @media (max-width: 900px) {
+    display: none;
+  }
+
+  &.left .bracket-game::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 22px;
+    height: 1px;
+    background: var(--line-strong);
+    left: 100%;
+
+    @media (max-width: 1120px) {
+      width: 14px;
+    }
+  }
+
+  &.right .bracket-game::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 22px;
+    height: 1px;
+    background: var(--line-strong);
+    right: 100%;
+
+    @media (max-width: 1120px) {
+      width: 14px;
+    }
+  }
+
+  &.on {
+    @media (max-width: 900px) {
+      display: grid;
+      justify-content: stretch;
+      min-height: 0;
+      gap: 10px;
+    }
+  }
+
+  &.on + .bracket-round.on,
+  &.on ~ .bracket-round.on {
+    @media (max-width: 900px) {
+      margin-top: 10px;
+    }
+  }
+}
+
+.bracket-game {
+  position: relative;
+  display: grid;
+  width: 100%;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--surface-1);
+  text-align: left;
+
+  &:hover {
+    border-color: var(--ink-faint);
+  }
+
+  &[aria-pressed="true"] {
+    border-color: var(--ink);
+    box-shadow: 0 0 0 1px var(--ink);
+  }
+
+  &::after {
+    @media (max-width: 900px) {
+      display: none;
+    }
+  }
+}
+
+.bracket-team {
+  display: grid;
+  grid-template-columns: 17px 24px minmax(0, 1fr) 12px;
+  gap: 8px;
+  align-items: center;
+  height: 38px;
+  padding: 0 10px;
+  color: var(--ink-faint);
+  font-size: var(--text-md);
+
+  @media (max-width: 1120px) {
+    padding: 0 7px;
+    gap: 5px;
+    font-size: var(--text-sm);
+  }
+
+  @media (max-width: 900px) {
+    height: 44px;
+    font-size: var(--text-lg);
+  }
+
+  + .bracket-team {
+    border-top: 1px solid var(--line);
+  }
+
+  .crest {
+    width: 24px;
+    height: 24px;
+    opacity: 0.5;
+  }
+
+  i,
+  em {
+    font-style: normal;
+    font-size: var(--text-xs);
+    font-variant-numeric: tabular-nums;
+  }
+
+  b {
+    font-weight: 650;
+    line-height: 1.1;
+  }
+
+  .brief {
+    display: none;
+  }
+
+  /* Full names need room that two first-round columns don't have on a small laptop. */
+  @media (min-width: 901px) and (max-width: 1399px) {
+    .full {
+      display: none;
+    }
+
+    .brief {
+      display: inline;
+    }
+  }
+
+  &.winner {
+    color: var(--ink);
+  }
+
+  &.winner b {
+    font-weight: 700;
+  }
+
+  &.winner .crest {
+    opacity: 1;
+  }
+
+  &.winner em {
+    color: var(--up);
+    font-weight: 700;
+  }
+}
+
+.round3 {
+  justify-content: center;
+  gap: 16px;
+}
+
+.champion {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 5px;
+  min-height: 232px;
+  padding: 20px 12px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--team);
+  color: var(--team-ink);
+  text-align: center;
+  isolation: isolate;
+
+  @media (max-width: 900px) {
+    min-height: 190px;
+  }
+
+  .crest {
+    width: 92px;
+    height: 92px;
+    box-shadow: 0 0 0 3px #ffffff30;
+  }
+
+  .display {
+    font-size: clamp(28px, 2.6vw, 38px);
+    line-height: 1;
+    margin-top: 10px;
+  }
+
+  small {
+    font-weight: 650;
+    font-size: var(--text-md);
+  }
+}
+
+.bracket-details {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1fr 1fr;
+  gap: 0 34px;
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+
+  @media (max-width: 1120px) {
+    grid-template-columns: 1fr 1fr;
+    gap: 26px 30px;
+  }
+
+  @media (max-width: 760px) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  > section + section {
+    border-left: 1px solid var(--line);
+    padding-left: 26px;
+
+    @media (max-width: 760px) {
+      border-left: 0;
+      padding-left: 0;
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+    }
+  }
+
+  .heading span {
+    color: var(--ink-soft);
+    font-weight: 650;
+  }
+
+  > section:nth-child(3) {
+    @media (max-width: 1120px) {
+      border-left: 0;
+      padding-left: 0;
+    }
+  }
+}
+
+.game-sides {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.game-team {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-width: 0;
+
+  + .game-team {
+    flex-direction: row-reverse;
+    text-align: right;
+  }
+
+  b {
+    display: block;
+    font-weight: 650;
+    font-size: var(--text-lg);
+    line-height: 1.2;
+  }
+
+  small {
+    color: var(--ink-soft);
+    font-size: var(--text-sm);
+  }
+}
+
+.game-category {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 7px 0;
+  border-top: 1px solid var(--line);
+  font-size: var(--text-md);
+
+  span {
+    color: var(--ink-soft);
+    font-size: var(--text-sm);
+  }
+
+  b {
+    font-weight: 650;
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+  }
+
+  b:last-child {
+    text-align: right;
+  }
+
+  .winner {
+    color: var(--up);
+    font-weight: 700;
+  }
+}
+
+.game-detail .button {
+  margin-top: 10px;
+}
+
+.bubble-list {
+  li {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr) auto;
+    gap: 10px;
+    align-items: center;
+    padding: 6px 0;
+  }
+
+  b {
+    display: block;
+    font-weight: 650;
+    font-size: var(--text-md);
+    line-height: 1.2;
+  }
+
+  small {
+    color: var(--ink-soft);
+    font-size: var(--text-sm);
+  }
+
+  em {
+    font-style: normal;
+    font-size: var(--text-sm);
+    color: var(--ink-soft);
+    font-variant-numeric: tabular-nums;
+  }
+
+  em.up {
+    color: var(--up);
+  }
+
+  em.down {
+    color: var(--down);
+  }
+}
+
+.round1 .bracket-team {
+  grid-template-columns: 24px minmax(0, 1fr) 12px;
+
+  @media (max-width: 900px) {
+    grid-template-columns: 17px 24px minmax(0, 1fr) 12px;
+  }
+}
+
+.round2 .bracket-team {
+  grid-template-columns: 24px minmax(0, 1fr) 12px;
+
+  @media (max-width: 900px) {
+    grid-template-columns: 17px 24px minmax(0, 1fr) 12px;
+  }
+}
+
+.round1 .bracket-team i {
+  display: none;
+
+  @media (max-width: 900px) {
+    display: block;
+  }
+}
+
+.round2 .bracket-team i {
+  display: none;
+
+  @media (max-width: 900px) {
+    display: block;
+  }
+}

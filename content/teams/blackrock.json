@@ -1,0 +1,191 @@
+{
+  "color": "#202226",
+  "tagline": "Eight founders, now the world’s largest asset manager",
+  "summary": "BlackRock is the world’s largest asset manager. It owns iShares, one of the largest families of exchange-traded funds, and the Aladdin risk management platform.",
+  "business": "A small yearly percentage of the money in its funds, plus software fees.",
+  "website": "https://www.blackrock.com",
+  "founded": 1988,
+  "origin": "Larry Fink and seven partners",
+  "knownFor": [
+    "Aladdin",
+    "iShares",
+    "The Annual Letter"
+  ],
+  "rival": "vanguard",
+  "inIndexSince": "2011",
+  "careers": {
+    "jobs": "https://careers.blackrock.com/search-jobs",
+    "students": "https://careers.blackrock.com/students-and-graduates"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1988",
+      "title": "Founded Inside Blackstone",
+      "text": "Larry Fink, who had lost $90 million at First Boston, starts over with seven partners. Blackstone puts up a $5 million credit line in return for half of the new bond business.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/BlackRock"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1994",
+      "title": "Splits From Blackstone",
+      "text": "A dispute over sharing ownership ends with the bond business sold to PNC. Blackstone’s founder later calls it a heroic mistake.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/BlackRock"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "1999",
+      "title": "Goes Public",
+      "text": "It lists on the New York Stock Exchange in October at $14 a share.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/BlackRock"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2006",
+      "title": "Acquires Merrill Lynch’s Fund Business",
+      "text": "The merger brings stocks to a bond house and doubles the firm to about $1 trillion.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1060021/000134100406000431/v035878_ex99-1.htm"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2009",
+      "title": "Acquires iShares",
+      "text": "It pays $13.5 billion for Barclays Global Investors, including iShares and its exchange-traded funds. Barclays takes a stake of almost 20 percent.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/BlackRock"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2024",
+      "title": "Expands Into Private Markets",
+      "text": "Deals for Global Infrastructure Partners, Preqin and HPS put roads, data and private loans beside the index funds.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/BlackRock"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Larry Fink",
+      "role": "Co-Founder and Chief Executive",
+      "text": "The son of a shoe store owner, he grew up in Van Nuys, California. He writes an open letter to chief executives every year.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Larry_Fink"
+      }
+    },
+    {
+      "name": "Rob Kapito",
+      "role": "Co-Founder and President",
+      "text": "With Fink since First Boston.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/BlackRock"
+      }
+    },
+    {
+      "name": "Susan Wagner",
+      "role": "Co-Founder",
+      "text": "Helped start the firm and served as vice chairman and operations chief. She sits on its board.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Susan_Wagner"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Base Fees",
+      "text": "Basis points on assets under management",
+      "kind": "aum"
+    },
+    {
+      "name": "Private Markets",
+      "text": "Higher fees on infrastructure and private credit",
+      "kind": "aum"
+    },
+    {
+      "name": "Technology",
+      "text": "Aladdin subscriptions from other institutions",
+      "kind": "contract"
+    }
+  ],
+  "people": [
+    {
+      "name": "Larry Fink",
+      "role": "Chairman, chief executive and co-founder",
+      "checked": "2026-12-29",
+      "source": "https://www.blackrock.com/corporate/about-us/who-we-are/leadership"
+    },
+    {
+      "name": "Martin Small",
+      "role": "Finance chief",
+      "since": "2023",
+      "checked": "2026-12-29",
+      "source": "https://www.blackrock.com/corporate/about-us/who-we-are/leadership"
+    },
+    {
+      "name": "Rob Kapito",
+      "role": "President",
+      "checked": "2026-12-29",
+      "source": "https://www.blackrock.com/corporate/about-us/who-we-are/leadership"
+    },
+    {
+      "name": "Rob Goldstein",
+      "role": "Operations chief",
+      "checked": "2026-12-29",
+      "source": "https://www.blackrock.com/corporate/about-us/who-we-are/leadership"
+    },
+    {
+      "name": "Caroline Heller",
+      "role": "Head of people",
+      "checked": "2026-12-29",
+      "source": "https://www.blackrock.com/corporate/about-us/who-we-are/leadership"
+    },
+    {
+      "name": "Derek Stein",
+      "role": "Head of technology and operations",
+      "checked": "2026-12-29",
+      "source": "https://www.blackrock.com/corporate/about-us/who-we-are/leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "February 2027",
+      "text": "Votes on Merging Its UK Income Trust Into Invesco’s",
+      "outlet": "Trustnet",
+      "url": "https://www.trustnet.com/news/13490173/invesco-and-blackrock-income-trusts-set-to-merge",
+      "until": "2027-02-28"
+    },
+    {
+      "when": "Awaiting Approval",
+      "text": "Exchange-Traded Funds Built to Hold More Private Assets",
+      "outlet": "Financial Advisor",
+      "url": "https://www.fa-mag.com/news/blackrock-files-first-funds-under-novel-private-market-structure-89403.html?section=144",
+      "until": "2027-03-26"
+    },
+    {
+      "when": "2027",
+      "text": "Closing the Purchase of Brazil’s SulAmérica Investimentos",
+      "outlet": "Zacks",
+      "url": "https://www.zacks.com/stock/news/3048790/blackrock-vs-blackstone-who-will-lead-private-markets-in-2027",
+      "until": "2027-12-31"
+    }
+  ]
+}

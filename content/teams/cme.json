@@ -1,0 +1,207 @@
+{
+  "color": "#0b7e47",
+  "tagline": "From butter and eggs to interest rate futures",
+  "summary": "CME Group operates futures exchanges covering interest rates, stock indexes, energy, metals and agriculture. It began as the Chicago Butter and Egg Board.",
+  "business": "A fee on every futures and options contract traded on its markets.",
+  "website": "https://www.cmegroup.com",
+  "founded": 1898,
+  "origin": "Founded as the Chicago Butter and Egg Board",
+  "knownFor": [
+    "Interest Rate Futures",
+    "The Trading Pits",
+    "Currency Futures"
+  ],
+  "rival": "cboe",
+  "inIndexSince": "2006",
+  "careers": {
+    "jobs": "https://www.cmegroup.com/careers.html"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1898",
+      "title": "Founded as the Butter and Egg Board",
+      "text": "Members of the Chicago Produce Exchange form a market of their own for butter and eggs.",
+      "source": {
+        "name": "CME Group",
+        "url": "https://cmegroup.com/education/courses/introduction-to-futures/midwest-grain-trade-history-of-futures-exchanges.html"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1919",
+      "title": "Renamed the Chicago Mercantile Exchange",
+      "text": "It takes a grander name and begins to trade futures.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chicago_Butter_and_Egg_Board"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1972",
+      "title": "Launches Currency Futures",
+      "text": "Leo Melamed, backed by a study from the economist Milton Friedman, opens trading in futures on several currencies, taking the exchange beyond farm goods.",
+      "isDefining": true,
+      "source": {
+        "name": "CME Group",
+        "url": "https://www.cmegroup.com/en/education/articles-and-reports/the-genesis-of-currency-futures.html"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2002",
+      "title": "Goes Public",
+      "text": "Its shares begin trading in December 2002.",
+      "source": {
+        "name": "CME Group",
+        "url": "https://investor.cmegroup.com/node/17561"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2007",
+      "title": "Merges With the Chicago Board of Trade",
+      "text": "It merges with its older rival, open since 1848, to form CME Group.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chicago_Board_of_Trade"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2027",
+      "title": "Lynne Fitzpatrick Due to Become Chief Executive",
+      "text": "Lynne Fitzpatrick is due to take over from Terry Duffy, chairman since 2002.",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/06/17/cme-groups-terry-duffy-to-step-down-in-2027-cfo-lynne-fitzpatrick-to-become-ceo.html"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Leo Melamed",
+      "role": "Father of Financial Futures",
+      "text": "Left Poland as a child, crossed Siberia to Japan and settled in Chicago in 1941. He began as a runner on the exchange floor while in law school.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leo_Melamed"
+      }
+    },
+    {
+      "name": "Terry Duffy",
+      "role": "Chairman and Chief Executive",
+      "text": "Began as a runner at the exchange in 1980 and has been chairman since 2002. He hands over the chief executive job in March 2027.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Terrence_A._Duffy"
+      }
+    },
+    {
+      "name": "Milton Friedman",
+      "role": "Economist",
+      "text": "Wrote the paper, for a fee of $7,500, that argued currency futures were needed.",
+      "source": {
+        "name": "CME Group",
+        "url": "https://www.cmegroup.com/company/files/the-birth-of-fx-futures.pdf"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Transaction Fees",
+      "text": "A charge per contract, with clearing built in",
+      "kind": "txnfee"
+    },
+    {
+      "name": "Market Data",
+      "text": "Subscriptions to real-time prices",
+      "kind": "data"
+    },
+    {
+      "name": "Collateral",
+      "text": "Income on margin held at the clearinghouse",
+      "kind": "float"
+    }
+  ],
+  "people": [
+    {
+      "name": "Terry Duffy",
+      "role": "Chairman and chief executive, until March 2027",
+      "since": "2016",
+      "checked": "2026-12-29",
+      "source": "https://www.morningstar.com/news/dow-jones/202606173900/cme-groups-terry-duffy-to-step-down-as-ceo-lynne-fitzpatrick-to-take-helm"
+    },
+    {
+      "name": "Lynne Fitzpatrick",
+      "role": "President and finance chief, next chief executive",
+      "since": "2024",
+      "checked": "2026-12-29",
+      "source": "https://www.morningstar.com/news/dow-jones/202606173900/cme-groups-terry-duffy-to-step-down-as-ceo-lynne-fitzpatrick-to-take-helm"
+    },
+    {
+      "name": "Suzanne Sprague",
+      "role": "Operations chief",
+      "since": "2024",
+      "checked": "2026-12-29",
+      "source": "https://www.cmegroup.com/investor-relations/management-team.html"
+    },
+    {
+      "name": "Sunil Cutinho",
+      "role": "Chief information officer",
+      "since": "2022",
+      "checked": "2026-12-29",
+      "source": "https://www.cmegroup.com/investor-relations/management-team.html"
+    },
+    {
+      "name": "Julie Winkler",
+      "role": "Chief commercial officer",
+      "since": "2016",
+      "checked": "2026-12-29",
+      "source": "https://www.cmegroup.com/investor-relations/management-team.html"
+    },
+    {
+      "name": "John Marchese",
+      "role": "General counsel",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://www.cmegroup.com/investor-relations/management-team.html"
+    }
+  ],
+  "moves": [
+    {
+      "date": "2026-06-17",
+      "kind": "up",
+      "name": "Lynne Fitzpatrick",
+      "role": "Next chief executive",
+      "detail": "Takes over from Terry Duffy, who becomes executive chairman. March is the earliest date",
+      "source": "https://www.stocktitan.net/articles/ceo-departures-2026-big-companies-list",
+      "starts": "2027-03-01",
+      "isEarliest": true
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 11",
+      "text": "China Sulfur and Ammonium Sulphate Futures, Pending Review",
+      "outlet": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/cme-group-to-launch-china-sulfur-and-ammonium-sulphate-futures-as-fertilizer-demand-grows-302961652.html",
+      "until": "2027-01-11"
+    },
+    {
+      "when": "January 25",
+      "text": "Two Aviation Carbon Offset Futures, Pending Review",
+      "outlet": "LeapRate",
+      "url": "https://www.leaprate.com/institutional/cme-group-plans-two-aviation-carbon-offset-futures",
+      "until": "2027-01-25"
+    },
+    {
+      "when": "March 1",
+      "text": "Lynne Fitzpatrick Becomes Chief Executive",
+      "outlet": "CME Group",
+      "url": "https://www.cmegroup.com/media-room/press-releases/2026/6/17/cme_group_terry_duffywillstepdownaschiefexecutiveofficerandtrans.html",
+      "until": "2027-03-01"
+    }
+  ]
+}

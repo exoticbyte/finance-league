@@ -1,0 +1,67 @@
+/* Every shared color, size and font. Change one here and the whole site follows. */
+
+@font-face {
+  font-family: "Special Gothic Variable";
+  font-display: swap;
+  font-weight: 400 700;
+  font-stretch: 75% 125%;
+  src: url("@fontsource-variable/special-gothic/files/special-gothic-latin-wdth-normal.woff2")
+    format("woff2-variations");
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #0a0b0d;
+  --surface-1: #111317;
+  --surface-2: #171a1f;
+  --surface-3: #1f2329;
+  --line: #23272e;
+  --line-strong: #323841;
+  --ink: #f3f4f6;
+  --ink-soft: #a3a9b3;
+  --ink-faint: #8d95a1;
+  --white: #fff;
+  --ink-mild: #d4d8de;
+  --gold: #f4bd45;
+  --on-brand: #06140c;
+  --veil: #0a0b0de0;
+  --up: #2fe48b;
+  --up-tint: #2fe48b1f;
+  --down: #ff5a6e;
+  --down-tint: #ff5a6e1f;
+  --brand: #2fe48b;
+  --header-height: 100px;
+  --sidebar-width: 376px;
+  --font: "Special Gothic Variable", "Helvetica Neue", Arial, sans-serif;
+  --text-2xs: 12px;
+  --text-xs: 13px;
+  --text-sm: 14px;
+  --text-md: 15px;
+  --text-lg: 16px;
+  --text-xl: 18px;
+  --text-2xl: 20px;
+  --text-3xl: 22px;
+  --text-4xl: 24px;
+  --text-5xl: 27px;
+  --text-6xl: 30px;
+  --text-7xl: 34px;
+  --text-8xl: 42px;
+  --radius-sm: 3px;
+  --radius: 6px;
+  --radius-lg: 10px;
+
+  @media (min-width: 761px) and (max-width: 1000px) {
+    --header-height: 100px;
+  }
+
+  @media (max-width: 760px) {
+    --header-height: 96px;
+  }
+
+  @media (prefers-contrast: more) {
+    --ink-soft: #d5d9df;
+    --ink-faint: #c3c9d1;
+    --line: #59616d;
+    --line-strong: #8b94a1;
+  }
+}

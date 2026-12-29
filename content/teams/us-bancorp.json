@@ -1,0 +1,160 @@
+{
+  "color": "#7d1d2b",
+  "tagline": "Charter No. 24, open since 1863",
+  "summary": "U.S. Bancorp is the parent of U.S. Bank, a national consumer and commercial bank based in Minneapolis with a large payments business.",
+  "business": "Interest on loans, plus fees from processing payments for businesses.",
+  "website": "https://www.usbank.com",
+  "founded": 1863,
+  "origin": "Founded in Cincinnati as the First National Bank",
+  "knownFor": [
+    "Charter No. 24",
+    "Elavon Payments",
+    "Minneapolis"
+  ],
+  "rival": "pnc",
+  "inIndexSince": "1999",
+  "careers": {
+    "jobs": "https://careers.usbank.com/global/en",
+    "students": "https://careers.usbank.com/global/en/c/students-jobs"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1863",
+      "title": "Founded Under Charter No. 24",
+      "text": "First National Bank of Cincinnati opens under the new National Bank Act, one of the first banks in the country with a national charter. U.S. Bank still uses the number.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/U.S._Bancorp"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1997",
+      "title": "First Bank System Acquires U.S. Bancorp",
+      "text": "First Bank System of Minneapolis buys Portland’s U.S. Bancorp and adopts its name.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/U.S._Bancorp"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2001",
+      "title": "Merges With Firstar",
+      "text": "Firstar of Milwaukee buys U.S. Bancorp, keeps the name and the Minneapolis headquarters, and sets the bank up in the form it has today.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_bank_mergers_in_the_United_States"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2022",
+      "title": "Acquires Union Bank",
+      "text": "The purchase from Japan’s MUFG adds more than a million customers, most of them in California.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_bank_mergers_in_the_United_States"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Jerry Grundhofer",
+      "role": "Ran the Merged Bank",
+      "text": "Led Star Banc’s takeover of Firstar in 1998 and Firstar’s purchase of U.S. Bancorp in 2001, then ran the bank until December 2006.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/U.S._Bancorp"
+      }
+    },
+    {
+      "name": "Richard Davis",
+      "role": "Chief Executive, 2006 to 2017",
+      "text": "Joined Star Banc in 1993 and oversaw the mergers that built the bank, including the purchase of U.S. Bancorp in 2001.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Richard_K._Davis"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Net Interest Income",
+      "text": "The spread on consumer and commercial loans",
+      "kind": "nii"
+    },
+    {
+      "name": "Payment Services",
+      "text": "Merchant acquiring and corporate cards",
+      "kind": "interch"
+    },
+    {
+      "name": "Trust and Fund Services",
+      "text": "Fees for administering funds and bond issues",
+      "kind": "custody"
+    }
+  ],
+  "people": [
+    {
+      "name": "Gunjan Kedia",
+      "role": "Chairman and chief executive",
+      "since": "2025",
+      "checked": "2026-12-28",
+      "source": "https://www.usbank.com/about-us-bank/news-and-stories/article-library/us-bancorp-appoints-gunjan-kedia-chairman-of-the-board-of-directors.html"
+    },
+    {
+      "name": "John Stern",
+      "role": "Finance chief",
+      "since": "2023",
+      "checked": "2026-12-28",
+      "source": "https://www.usbank.com/about-us-bank/company-blog/article-library/us-bancorp-shares-planned-leadership-structural-changes-for-payments-business.html"
+    },
+    {
+      "name": "Toby Clements",
+      "role": "Operations chief",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://ir.usbank.com/news-events/news/news-details/2026/U-S--Bancorp-Announces-Leadership-Changes-in-Its-Operations-Function-2e81ed5aa/default.aspx"
+    },
+    {
+      "name": "Elcio Barcelos",
+      "role": "Head of people",
+      "since": "2020",
+      "checked": "2026-12-28",
+      "source": "https://ir.usbank.com/governance/managing-committee/default.aspx"
+    },
+    {
+      "name": "Shankar Arumugavelu",
+      "role": "Head of technology",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://ir.usbank.com/news-events/news/news-details/2026/U-S--Bank-names-new-Chief-Information-and-Technology-Officer/default.aspx"
+    },
+    {
+      "name": "Troy Remington",
+      "role": "Interim risk chief",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://finance.yahoo.com/markets/stocks/articles/u-bank-risk-chief-departs-141359044.html"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 15",
+      "text": "Quarterly Dividend of 54 Cents Is Paid",
+      "outlet": "MarketScreener",
+      "url": "https://www.marketscreener.com/news/u-s-bancorp-announces-quarterly-dividends-ce7850dadc8ff425",
+      "until": "2027-01-15"
+    },
+    {
+      "when": "2027",
+      "text": "Bigger Share Buybacks Planned",
+      "outlet": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-bancorp-sees-strong-fourth-171233484.html",
+      "until": "2027-12-31"
+    }
+  ]
+}

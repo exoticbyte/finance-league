@@ -1,0 +1,180 @@
+{
+  "color": "#d61f3a",
+  "tagline": "Binder, Dijker and Otte, next in line after the Big Four",
+  "summary": "BDO is the largest accounting network after the Big Four. It is named for three European founding firms: Binder, Dijker and Otte.",
+  "business": "Audit, tax and advice for mid-sized companies, sold by member firms.",
+  "website": "https://bdo.global",
+  "founded": 1963,
+  "origin": "Binder, Dijker, Otte and partners",
+  "knownFor": [
+    "Seidman & Seidman",
+    "Mid-Sized Companies",
+    "Employee Ownership"
+  ],
+  "rival": "rsm",
+  "code": "BDO",
+  "annualRevenue": {
+    "revenue": 12000,
+    "growth": 10,
+    "yearTo": "September 2026",
+    "source": "https://www.cpapracticeadvisor.com/2026/12/10/bdo-reports-10-global-revenue-growth-in-2026/195604/"
+  },
+  "careers": {
+    "jobs": "https://www.bdo.com/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1910",
+      "title": "Seidman & Seidman Opens in New York",
+      "text": "Maximillian Seidman opens in New York and his brothers join him. One starts a Grand Rapids branch in 1919 after furniture makers there urge him to stay.",
+      "source": {
+        "name": "CORE Research Archive",
+        "url": "https://core.ac.uk/download/288025757.pdf"
+      }
+    },
+    {
+      "kind": "founding",
+      "year": "1963",
+      "title": "Forms a Five-Country Network",
+      "text": "Firms in Canada, Germany, the Netherlands, Britain and the United States agree to serve each other’s clients.",
+      "isDefining": true,
+      "source": {
+        "name": "BDO",
+        "url": "https://www.bdo.global/en-gb/about/the-bdo-story/background"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1973",
+      "title": "Adopts the BDO Name",
+      "text": "The European members provide the initials.",
+      "source": {
+        "name": "BDO",
+        "url": "https://www.bdo.global/en-gb/about/global-network/background"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2023",
+      "title": "U.S. Firm Becomes Employee Owned",
+      "text": "The U.S. firm sets up an employee ownership plan, the first large accounting firm in the country to do it.",
+      "source": {
+        "name": "BDO",
+        "url": "https://www.bdo.com/insights/press-releases/bdo-usa-to-establish-esop"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2026",
+      "title": "Trond-Morten Lindberg Named Global CEO",
+      "text": "He becomes global chief executive.",
+      "source": {
+        "name": "BDO",
+        "url": "https://www.bdo.global/en-gb/news/2026/trond-morten-lindberg-marks-new-chapter-for-bdo-as-global-ceo"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Maximillian Seidman",
+      "role": "Founder of the U.S. Firm",
+      "text": "Saw early that accountants could offer tax services to individuals, then extended them to businesses.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/BDO_USA"
+      }
+    },
+    {
+      "name": "L. William Seidman",
+      "role": "Former Managing Partner",
+      "text": "Joined the firm in 1950 and became managing partner. He later chaired the Federal Deposit Insurance Corporation.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/BDO_USA"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Assurance",
+      "text": "Audits and reporting",
+      "kind": "audit"
+    },
+    {
+      "name": "Tax",
+      "text": "Compliance and planning",
+      "kind": "tax"
+    },
+    {
+      "name": "Advisory",
+      "text": "Deals, risk and technology",
+      "kind": "consult"
+    }
+  ],
+  "people": [
+    {
+      "name": "Trond-Morten Lindberg",
+      "role": "Global chief executive",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.bdo.co.uk/en-gb/news/2026/trond-morten-lindberg-marks-new-chapter-for-bdo-as-global-ceo"
+    },
+    {
+      "name": "Alicia DeFreitas",
+      "role": "Global head of people",
+      "checked": "2026-12-28",
+      "source": "https://www.bdo.global/en-gb/news/2026/bdo-global-strengthens-leadership-team"
+    },
+    {
+      "name": "Eskander Yavar",
+      "role": "Global head of advisory",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.bdo.global/en-gb/news/2026/bdo-global-strengthens-leadership-team"
+    },
+    {
+      "name": "Belinda Thompson",
+      "role": "Global head of transformation",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.bdo.global/en-gb/news/2026/bdo-global-strengthens-leadership-team"
+    },
+    {
+      "name": "Daphna Smuckler",
+      "role": "Global head of risk and quality",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.bdo.global/en-gb/news/2026/bdo-global-strengthens-leadership-team"
+    },
+    {
+      "name": "Niek de Haan",
+      "role": "Global head of tax",
+      "checked": "2026-12-28",
+      "source": "https://www.bdo.global/en-gb/news/2026/bdo-global-strengthens-leadership-team"
+    }
+  ],
+  "plans": [
+    {
+      "when": "2027",
+      "text": "Hub Group Audit, Taking Over From EY",
+      "outlet": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/940942/000119312526506924/d191954d8k.htm",
+      "until": "2027-05-31"
+    },
+    {
+      "when": "Under Investigation",
+      "text": "UK Regulator Examines Its Manchester City Audits",
+      "outlet": "Financial Reporting Council",
+      "url": "https://www.frc.org.uk/library/enforcement/enforcement-cases/",
+      "until": "2027-03-24"
+    },
+    {
+      "when": "Under Investigation",
+      "text": "UK Regulator Examines Its Home REIT Audit",
+      "outlet": "Financial Reporting Council",
+      "url": "https://www.frc.org.uk/library/enforcement/enforcement-cases/",
+      "until": "2027-03-26"
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "color": "#0052ff",
+  "tagline": "America’s largest crypto exchange, remote first",
+  "summary": "Coinbase operates the largest U.S. crypto exchange, along with stablecoin, custody and subscription services. It has been remote first since 2020.",
+  "business": "Fees when people trade crypto, plus income from stablecoins and storage.",
+  "website": "https://www.coinbase.com",
+  "founded": 2012,
+  "origin": "Brian Armstrong and Fred Ehrsam",
+  "knownFor": [
+    "The QR Code Super Bowl Ad",
+    "USDC",
+    "Remote First"
+  ],
+  "rival": "robinhood",
+  "inIndexSince": "2025",
+  "careers": {
+    "jobs": "https://www.coinbase.com/careers",
+    "students": "https://www.coinbase.com/careers/internships"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "2012",
+      "title": "Founded in San Francisco",
+      "text": "Brian Armstrong, a former Airbnb engineer, goes through the start-up program Y Combinator with $150,000 in backing. Fred Ehrsam, a former Goldman Sachs trader, joins him as co-founder.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coinbase"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2018",
+      "title": "Launches USDC With Circle",
+      "text": "With Circle, it launches USD Coin, now USDC, a token meant to always be worth one dollar and backed by reserves.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/USDC_(cryptocurrency)"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2021",
+      "title": "Goes Public",
+      "text": "It lists on Nasdaq in April and ends its first day worth $85.8 billion, counting all shares.",
+      "isDefining": true,
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/amp/2021/04/14/coinbase-to-debut-on-nasdaq-in-direct-listing.html"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2023",
+      "title": "Sued by the SEC",
+      "text": "The Securities and Exchange Commission accuses it of running an unregistered exchange. The case is dropped in February 2025.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coinbase"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2025",
+      "title": "Joins the S&P 500 and Acquires Deribit",
+      "text": "It becomes the first crypto company in the index, and buys Deribit, the largest crypto options exchange, for $2.9 billion.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Brian Armstrong",
+      "role": "Co-Founder and Chief Executive",
+      "text": "Came across the bitcoin paper in 2010 and spent nights and weekends writing code to buy and store digital coins.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)"
+      }
+    },
+    {
+      "name": "Fred Ehrsam",
+      "role": "Co-Founder",
+      "text": "Also co-founded the crypto investment firm Paradigm, and runs Nudge, a brain technology start-up.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fred_Ehrsam"
+      }
+    },
+    {
+      "name": "Emilie Choi",
+      "role": "President",
+      "text": "A former LinkedIn executive who joined in 2018 to run corporate and business development, and became president and operations chief in 2019.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coinbase"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Transaction Revenue",
+      "text": "Fees and spread on retail and institutional trades",
+      "kind": "crypto"
+    },
+    {
+      "name": "Stablecoin Revenue",
+      "text": "A share of the interest on USDC reserves",
+      "kind": "stablecoin"
+    },
+    {
+      "name": "Subscriptions and Services",
+      "text": "Coinbase One, staking and custody",
+      "kind": "software"
+    }
+  ],
+  "people": [
+    {
+      "name": "Brian Armstrong",
+      "role": "Chairman, chief executive and co-founder",
+      "since": "2012",
+      "checked": "2026-12-29",
+      "source": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm"
+    },
+    {
+      "name": "Alesia Haas",
+      "role": "Finance chief",
+      "since": "2018",
+      "checked": "2026-12-29",
+      "source": "https://www.bankingdive.com/news/coinbase-swipes-peloton-cao-baig-accounting-chief-compensation-crypto/876182/"
+    },
+    {
+      "name": "Emilie Choi",
+      "role": "President and operations chief",
+      "since": "2019",
+      "checked": "2026-12-29",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001679788/000167978826000045/coin-20260424.htm"
+    },
+    {
+      "name": "Dominique Baillet",
+      "role": "Head of people",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://investor.coinbase.com/governance/management/default.aspx"
+    },
+    {
+      "name": "Molly Abraham",
+      "role": "General counsel",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://news.bloomberglaw.com/in-house-counsel/new-coinbase-general-counsel-charts-ai-engineered-legal-path"
+    },
+    {
+      "name": "Saqib Baig",
+      "role": "Chief accounting officer",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://www.bankingdive.com/news/coinbase-swipes-peloton-cao-baig-accounting-chief-compensation-crypto/876182/"
+    }
+  ],
+  "moves": [
+    {
+      "date": "2026-11-30",
+      "kind": "in",
+      "name": "Saqib Baig",
+      "role": "Accounting chief",
+      "detail": "Joined from Peloton, where he held the same role",
+      "source": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/coin-20261130.htm",
+      "from": "Peloton"
+    },
+    {
+      "date": "2026-09-29",
+      "kind": "out",
+      "name": "Jennifer Jones",
+      "role": "Accounting chief",
+      "detail": "Announced her retirement and stayed on until a successor was found",
+      "source": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000113/coin-20260929.htm",
+      "to": "Retired"
+    },
+    {
+      "date": "2026-09-01",
+      "kind": "in",
+      "name": "Anthony Armstrong",
+      "role": "Board director",
+      "detail": "Joined the audit and compliance committee, taking the board to ten",
+      "source": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000101/coin-20260901.htm"
+    },
+    {
+      "date": "2026-08-17",
+      "kind": "out",
+      "name": "Lawrence Brock",
+      "role": "Head of people",
+      "detail": "Stepped down. The company said it expected to appoint Dominique Baillet",
+      "source": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000080/coin-20260722.htm",
+      "to": "Left"
+    },
+    {
+      "date": "2026-07-31",
+      "kind": "out",
+      "name": "Paul Grewal",
+      "role": "Head of legal",
+      "detail": "Stepped down after almost six years. The company said it expected to appoint Molly Abraham, a vice president in legal, as general counsel",
+      "source": "https://www.sec.gov/Archives/edgar/data/1679788/000119312526299667/d74758d8k.htm",
+      "to": "Left"
+    },
+    {
+      "date": "2026-04-07",
+      "kind": "out",
+      "name": "Paul Clement",
+      "role": "Board director",
+      "detail": "Said he would not stand for re-election at the 2026 annual meeting",
+      "source": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000035/coin-20260407.htm",
+      "to": "Left the board"
+    }
+  ],
+  "setbacks": [
+    {
+      "date": "2026-05-05",
+      "title": "Laid off about 700 people",
+      "detail": "Roughly 14% of staff. The company cited market conditions and reorganizing around AI",
+      "source": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000049/0001679788-26-000049-index.htm"
+    },
+    {
+      "date": "2025-05-15",
+      "title": "Reported a customer data theft",
+      "detail": "The company later recorded a $307 million expense for it in the second quarter of 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/0001679788-25-000094-index.htm"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 4 and 7",
+      "text": "Trading Ends in 10 Smaller Tokens",
+      "outlet": "Digital Today",
+      "url": "https://www.digitaltoday.co.kr/en/view/137311/coinbase-to-end-trading-in-10-cryptocurrencies-in-first-week-of-january-2027",
+      "until": "2027-01-07"
+    },
+    {
+      "when": "January 19",
+      "text": "Remaining Bitcoin Moved to Quantum-Safe Wallets",
+      "outlet": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-ceo-says-post-quantum-041636929.html",
+      "until": "2027-01-19"
+    },
+    {
+      "when": "First Half of 2027",
+      "text": "In-House Prediction Markets, a Report Says",
+      "outlet": "Bloomberg Law",
+      "url": "https://news.bloomberglaw.com/crypto/coinbase-eyes-in-house-prediction-markets-in-first-half-2027",
+      "until": "2027-06-30"
+    }
+  ],
+  "closerLook": {
+    "report": [
+      "Coinbase used to live and die by trading fees. They are still the largest source of revenue at 49%, but subscription and services revenue is now close behind at 47%.",
+      "It has been a year of change inside. The company cut about 14% of staff in May, and its heads of legal, people and accounting all left or announced they were leaving between July and September."
+    ],
+    "facts": [
+      {
+        "name": "Staff",
+        "value": "About 4,300",
+        "note": "After the May 2026 layoffs",
+        "source": "https://s27.q4cdn.com/397450999/files/doc_financials/2026/q1/v4/Q1-26-Earnings-Deck.pdf"
+      },
+      {
+        "name": "Office",
+        "value": "Remote first",
+        "note": "No official headquarters",
+        "source": "https://www.sec.gov/Archives/edgar/data/1679788/000119312526299667/d74758d8k.htm"
+      }
+    ],
+    "forecasts": [
+      {
+        "quarter": "Q1 2024",
+        "low": 410.0,
+        "high": 480.0,
+        "actual": 510.9,
+        "result": "above"
+      },
+      {
+        "quarter": "Q2 2024",
+        "low": 525.0,
+        "high": 600.0,
+        "actual": 599.0,
+        "result": "within"
+      },
+      {
+        "quarter": "Q3 2024",
+        "low": 530.0,
+        "high": 600.0,
+        "actual": 556.1,
+        "result": "within"
+      },
+      {
+        "quarter": "Q4 2024",
+        "low": 505.0,
+        "high": 580.0,
+        "actual": 641.1,
+        "result": "above"
+      },
+      {
+        "quarter": "Q1 2025",
+        "low": 685.0,
+        "high": 765.0,
+        "actual": 698.1,
+        "result": "within"
+      },
+      {
+        "quarter": "Q2 2025",
+        "low": 600.0,
+        "high": 680.0,
+        "actual": 655.8,
+        "result": "within"
+      },
+      {
+        "quarter": "Q3 2025",
+        "low": 665.0,
+        "high": 745.0,
+        "actual": 746.7,
+        "result": "above"
+      },
+      {
+        "quarter": "Q4 2025",
+        "low": 710.0,
+        "high": 790.0,
+        "actual": 727.4,
+        "result": "within"
+      },
+      {
+        "quarter": "Q1 2026",
+        "low": 550.0,
+        "high": 630.0,
+        "actual": 583.5,
+        "result": "within"
+      },
+      {
+        "quarter": "Q2 2026",
+        "low": 565.0,
+        "high": 645.0,
+        "actual": 555.1,
+        "result": "below"
+      },
+      {
+        "quarter": "Q3 2026",
+        "low": 500.0,
+        "high": 580.0,
+        "actual": 570.2,
+        "result": "within"
+      },
+      {
+        "quarter": "Q4 2026",
+        "low": 550.0,
+        "high": 630.0,
+        "actual": null,
+        "result": "pending"
+      }
+    ]
+  }
+}

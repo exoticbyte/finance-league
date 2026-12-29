@@ -1,0 +1,184 @@
+{
+  "color": "#2c5aa0",
+  "tagline": "Named after a tire in the Sears catalog",
+  "summary": "Allstate sells auto and home insurance. Sears founded the company, taking the name from a tire brand, and its “good hands” slogan dates to 1950.",
+  "business": "Premiums on car and home insurance, plus income from investing them.",
+  "website": "https://www.allstate.com",
+  "founded": 1931,
+  "origin": "Sears, Roebuck and Co.",
+  "knownFor": [
+    "Good Hands",
+    "Mayhem",
+    "Sears Roots"
+  ],
+  "rival": "progressive",
+  "inIndexSince": "1995",
+  "careers": {
+    "jobs": "https://www.allstate.jobs/job-search-results/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1931",
+      "title": "Founded by Sears",
+      "text": "An insurance broker suggests to Robert Wood of Sears that he sell car insurance by mail. The name comes from a tire in the catalog.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Allstate"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1950",
+      "title": "Introduces the Good Hands Slogan",
+      "text": "A sales executive builds the slogan from a phrase he had used to reassure his wife about the doctor caring for their child.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Allstate"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "1993",
+      "title": "Goes Public",
+      "text": "Sears sells 20 percent of it to the public, then hands the rest to its own shareholders two years later.",
+      "isDefining": true,
+      "source": {
+        "name": "Allstate",
+        "url": "https://prnewswire.com/news-releases/allstate-celebrates-20th-anniversary-of-its-independence-day-300106823.html"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2005",
+      "title": "Pays $5.7 Billion After Hurricane Katrina",
+      "text": "It pays $5.7 billion in claims for Katrina and other storms, then cuts back home coverage along the coasts.",
+      "source": {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/forbes/2006/1127/124.html"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2010",
+      "title": "Launches the Mayhem Campaign",
+      "text": "Dean Winters starts playing every accident waiting to happen.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Allstate"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2021",
+      "title": "Acquires National General",
+      "text": "The $4 billion purchase brings independent agents. It sells its life insurance business the same year.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Allstate"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Robert E. Wood",
+      "role": "Head of Sears",
+      "text": "His neighbor Carl Odell, an insurance broker, suggested selling car insurance by mail. Sears started Allstate in 1931.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Allstate"
+      }
+    },
+    {
+      "name": "Tom Wilson",
+      "role": "Chief Executive Since 2007",
+      "text": "Has been chief executive since 2007 and has chaired the board since 2008.",
+      "source": {
+        "name": "Allstate",
+        "url": "https://www.allstatecorporation.com/about/leadership/tom-wilson.aspx"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Auto",
+      "text": "Premiums, less claims and expenses",
+      "kind": "premium"
+    },
+    {
+      "name": "Homeowners",
+      "text": "Strong margins until a bad storm season",
+      "kind": "premium"
+    },
+    {
+      "name": "Protection Services",
+      "text": "Device and appliance warranties",
+      "kind": "warranty"
+    }
+  ],
+  "people": [
+    {
+      "name": "Tom Wilson",
+      "role": "Chairman, president and chief executive",
+      "since": "2007",
+      "checked": "2026-12-29",
+      "source": "https://www.allstatecorporation.com/about/leadership.aspx"
+    },
+    {
+      "name": "Christian Lown",
+      "role": "Finance chief",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://www.allstatecorporation.com/about/leadership.aspx"
+    },
+    {
+      "name": "Mario Rizzo",
+      "role": "Operations chief",
+      "since": "2025",
+      "checked": "2026-12-29",
+      "source": "https://www.allstatecorporation.com/about/leadership.aspx"
+    },
+    {
+      "name": "Andréa Carter",
+      "role": "Head of people",
+      "checked": "2026-12-29",
+      "source": "https://www.allstatecorporation.com/about/leadership.aspx"
+    },
+    {
+      "name": "Jess Merten",
+      "role": "President, property and liability insurance",
+      "since": "2025",
+      "checked": "2026-12-29",
+      "source": "https://www.allstatecorporation.com/about/leadership.aspx"
+    },
+    {
+      "name": "Zulfi Jeevanjee",
+      "role": "Chief information officer",
+      "checked": "2026-12-29",
+      "source": "https://www.allstatecorporation.com/about/leadership.aspx"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 29",
+      "text": "California Reviews Whether Its Auto Rates Are Justified",
+      "outlet": "InsuranceNewsNet",
+      "url": "https://insurancenewsnet.com/oarticle/commissioner-lara-demands-major-auto-insurers-justify-rates-as-california-fights-high-insurance-costs",
+      "until": "2027-01-29"
+    },
+    {
+      "when": "Early 2027",
+      "text": "Personal AI Assistant for Insurance Shoppers",
+      "outlet": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/allstate-corporation-q3-2026-earnings-133000240.html",
+      "until": "2027-04-30"
+    },
+    {
+      "when": "Mid-2027",
+      "text": "Agents Pick From Three New Operating Models",
+      "outlet": "TradingKey",
+      "url": "https://www.tradingkey.com/news/transcripts/262288682-",
+      "until": "2027-08-31"
+    }
+  ]
+}

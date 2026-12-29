@@ -1,0 +1,177 @@
+{
+  "color": "#5f2c82",
+  "tagline": "Turned emerging markets into something you can invest in",
+  "summary": "MSCI provides the indexes that many global investment funds are built to track, along with portfolio and risk analytics.",
+  "business": "Licence fees from funds that track its indexes, plus subscriptions to its data.",
+  "website": "https://www.msci.com",
+  "founded": 1969,
+  "origin": "Capital International, later with Morgan Stanley",
+  "knownFor": [
+    "MSCI World",
+    "Emerging Markets Index",
+    "Index Rebalances"
+  ],
+  "rival": "sp-global",
+  "inIndexSince": "2018",
+  "careers": {
+    "jobs": "https://careers.msci.com/job-search"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1969",
+      "title": "Publishes Its First Global Indexes",
+      "text": "The first international performance benchmarks appear. MSCI traces its market indexes back to them.",
+      "isDefining": true,
+      "source": {
+        "name": "MSCI",
+        "url": "https://www.msci.com/our-solutions/indexes/market-cap-indexes"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1986",
+      "title": "Morgan Stanley Licenses the Indexes",
+      "text": "Morgan Stanley licenses the rights to the indexes and puts its own name on them. The M and S join the C and I.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MSCI"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1988",
+      "title": "Launches the Emerging Markets Index",
+      "text": "It launches an index of developing countries and turns a phrase into something people can invest in.",
+      "source": {
+        "name": "Quartr",
+        "url": "https://quartr.com/insights/edge/msci-indexing-the-world"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2004",
+      "title": "Acquires Barra",
+      "text": "An $816 million purchase of a Berkeley company adds the mathematics of risk.",
+      "source": {
+        "name": "WatersTechnology",
+        "url": "https://www.waterstechnology.com/node/1606691"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2007",
+      "title": "Goes Public",
+      "text": "A minority of its stock is sold to the public in November 2007.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MSCI"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2018",
+      "title": "Adds Mainland Chinese Shares",
+      "text": "Mainland Chinese shares enter its main emerging markets index, and funds around the world have to buy them.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MSCI"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Henry Fernandez",
+      "role": "Chairman and Chief Executive",
+      "text": "A former Morgan Stanley managing director and Nicaraguan diplomat who has led the company for almost three decades.",
+      "source": {
+        "name": "MSCI",
+        "url": "https://www.msci.com/discover-msci/our-leadership/henry-a-fernandez"
+      }
+    },
+    {
+      "name": "Barr Rosenberg",
+      "role": "Founder of Barra",
+      "text": "The Berkeley professor who founded Barra in 1974 and helped widen the measurement of stock risk from one factor to many.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Barr_Rosenberg"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Index Subscriptions",
+      "text": "Licenses to use the benchmarks",
+      "kind": "indexlic"
+    },
+    {
+      "name": "Asset-Based Fees",
+      "text": "Basis points on funds that track them",
+      "kind": "indexlic"
+    },
+    {
+      "name": "Analytics",
+      "text": "Risk and portfolio software",
+      "kind": "software"
+    }
+  ],
+  "people": [
+    {
+      "name": "Henry Fernandez",
+      "role": "Chairman and chief executive",
+      "since": "1998",
+      "checked": "2026-12-28",
+      "source": "https://www.msci.com/who-we-are/our-leadership"
+    },
+    {
+      "name": "Andy Wiechmann",
+      "role": "Finance chief",
+      "since": "2020",
+      "checked": "2026-12-28",
+      "source": "https://www.msci.com/who-we-are/our-leadership"
+    },
+    {
+      "name": "Jorge Mina",
+      "role": "Operations chief",
+      "since": "2025",
+      "checked": "2026-12-28",
+      "source": "https://www.msci.com/who-we-are/our-leadership"
+    },
+    {
+      "name": "Scott Crum",
+      "role": "Head of people",
+      "since": "2014",
+      "checked": "2026-12-28",
+      "source": "https://ir.msci.com/management/scott-crum"
+    },
+    {
+      "name": "Kashi Kakarla",
+      "role": "Head of technology",
+      "checked": "2026-12-28",
+      "source": "https://www.msci.com/who-we-are/our-leadership"
+    },
+    {
+      "name": "Alvise Munari",
+      "role": "Product chief",
+      "checked": "2026-12-28",
+      "source": "https://www.msci.com/who-we-are/our-leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "February 9",
+      "text": "Next Index Changes Announced",
+      "outlet": "MSCI",
+      "url": "https://www.msci.com/eqb/pressreleases/archive/ir_dates.pdf",
+      "until": "2027-02-09"
+    },
+    {
+      "when": "May 2027",
+      "text": "Greece Moves to Developed Market Indexes",
+      "outlet": "MSCI",
+      "url": "https://www.msci.com/discover-msci/media-room/msci-to-reclassify-the-msci-greece-indexes-press-release",
+      "until": "2027-05-31"
+    }
+  ]
+}

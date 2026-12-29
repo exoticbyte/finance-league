@@ -1,0 +1,201 @@
+{
+  "color": "#5fb34a",
+  "tagline": "Lent the money for the Empire State Building",
+  "summary": "MetLife provides life insurance, dental coverage and other benefits, largely through employers. It also financed construction of the Empire State Building.",
+  "business": "Premiums on life insurance and workplace benefits, plus income from investing them.",
+  "website": "https://www.metlife.com",
+  "founded": 1868,
+  "origin": "A group of New York businessmen",
+  "knownFor": [
+    "The Empire State Building Loan",
+    "Snoopy",
+    "MetLife Stadium"
+  ],
+  "rival": "prudential",
+  "inIndexSince": "2000",
+  "careers": {
+    "jobs": "https://www.metlifecareers.com/en_US/ml/Home"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1868",
+      "title": "Founded in New York",
+      "text": "New York businessmen who had insured soldiers and sailors start a life insurance company.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MetLife"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1879",
+      "title": "Introduces Weekly Premiums",
+      "text": "It brings British-style workers’ insurance to America, collecting premiums at home every week or month. By 1909 it is the largest life insurer in the country.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MetLife"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1929",
+      "title": "Finances the Empire State Building",
+      "text": "It lends $27.5 million to put up the tallest building in the world, weeks after the stock market crash.",
+      "isDefining": true,
+      "source": {
+        "name": "American Heritage",
+        "url": "https://www.americanheritage.com/chase-sky"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1985",
+      "title": "Snoopy Joins Its Advertising",
+      "text": "Snoopy and the Peanuts gang begin appearing in its advertising, and stay for more than 30 years.",
+      "source": {
+        "name": "MetLife",
+        "url": "https://www.metlife.com/global/company/our-history/"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2000",
+      "title": "Goes Public",
+      "text": "It stops being owned by its policyholders and lists in April. Eligible policyholders receive shares, cash or policy credits.",
+      "source": {
+        "name": "SEC Filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001099219/000095012302002601/e54297e10-k405.txt"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2010",
+      "title": "Acquires Alico",
+      "text": "It pays AIG about $16 billion in cash and stock for a large international insurer, adding 20 million customers.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MetLife"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2017",
+      "title": "Spins Off Brighthouse",
+      "text": "It spins off much of its business selling life insurance to individual Americans.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MetLife"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Haley Fiske",
+      "role": "President, 1919 to 1929",
+      "text": "A lawyer who managed the company’s court cases before he became its president.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haley_Fiske"
+      }
+    },
+    {
+      "name": "Frederick Ecker",
+      "role": "President, 1929 to 1936",
+      "text": "Started at the company as an office boy and rose to chairman. He was involved in its housing projects, including Stuyvesant Town in Manhattan.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Frederick_H._Ecker"
+      }
+    },
+    {
+      "name": "Michel Khalaf",
+      "role": "Chief Executive Since 2019",
+      "text": "Spent 21 years at Alico, which MetLife bought in 2010, and then ran the company’s Middle East, Africa and South Asia business.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Michel_Khalaf"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Group Benefits",
+      "text": "Employer-paid life, dental and disability",
+      "kind": "premium"
+    },
+    {
+      "name": "Retirement and Income",
+      "text": "Pension risk transfers and annuities",
+      "kind": "annuity"
+    },
+    {
+      "name": "International",
+      "text": "Life insurance in Asia and Latin America",
+      "kind": "premium"
+    }
+  ],
+  "people": [
+    {
+      "name": "Michel Khalaf",
+      "role": "President and chief executive",
+      "since": "2019",
+      "checked": "2026-12-28",
+      "source": "https://www.metlife.com/global/company/corporate-profile/corporate-governance-leadership/team/"
+    },
+    {
+      "name": "John McCallion",
+      "role": "Finance chief and head of investment management",
+      "checked": "2026-12-28",
+      "source": "https://www.metlife.com/about/corporate-profile/corporate-governance/executive-officers/index.html"
+    },
+    {
+      "name": "Shurawl Sibblies",
+      "role": "Head of people",
+      "since": "2024",
+      "checked": "2026-12-28",
+      "source": "https://www.metlife.com/about-us/newsroom/2024/may/metlife-names-shurawl-sibblies-as-chief-human-resources-officer/"
+    },
+    {
+      "name": "Bill Pappas",
+      "role": "Head of technology and operations",
+      "checked": "2026-12-28",
+      "source": "https://www.metlife.com/global/company/corporate-profile/corporate-governance-leadership/team/"
+    },
+    {
+      "name": "Ramy Tadros",
+      "role": "Regional president, U.S. business",
+      "checked": "2026-12-28",
+      "source": "https://www.metlife.com/global/company/corporate-profile/corporate-governance-leadership/team/"
+    },
+    {
+      "name": "Lyndon Oliver",
+      "role": "Regional president, Asia",
+      "checked": "2026-12-28",
+      "source": "https://www.metlife.com/about-us/newsroom/2026/december/metlife-announces-new-leadership-roles-to-advance-new-frontier-strategy/"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 1",
+      "text": "Finance Chief John McCallion Also Takes On Asia",
+      "outlet": "MetLife",
+      "url": "https://www.metlife.com/about-us/newsroom/2026/december/metlife-announces-new-leadership-roles-to-advance-new-frontier-strategy/",
+      "until": "2027-01-01"
+    },
+    {
+      "when": "January 1",
+      "text": "Adrienne O’Neill Becomes Deputy Finance Chief",
+      "outlet": "MetLife",
+      "url": "https://www.metlife.com/about-us/newsroom/2026/december/metlife-announces-new-leadership-roles-to-advance-new-frontier-strategy/",
+      "until": "2027-01-01"
+    },
+    {
+      "when": "First Half of 2027",
+      "text": "Sale of Closed UK Life Insurer to Chesnara",
+      "outlet": "Life Insurance International",
+      "url": "https://www.lifeinsuranceinternational.com/news/chesnara-agrees-acquire-metlife-uk/",
+      "until": "2027-06-30"
+    }
+  ]
+}

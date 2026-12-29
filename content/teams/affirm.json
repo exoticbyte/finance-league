@@ -1,0 +1,175 @@
+{
+  "color": "#4a4af4",
+  "tagline": "Pay over time, never a late fee",
+  "summary": "Affirm provides pay-over-time loans at checkout, with the total cost shown up front and no late fees. It was founded by Max Levchin, a co-founder of PayPal.",
+  "business": "Fees from stores that offer its pay-over-time plans, plus interest from shoppers.",
+  "website": "https://www.affirm.com",
+  "founded": 2012,
+  "origin": "Max Levchin and partners",
+  "knownFor": [
+    "No Late Fees",
+    "Pay Over Time",
+    "Affirm Card"
+  ],
+  "rival": "paypal",
+  "careers": {
+    "jobs": "https://www.affirm.com/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "2012",
+      "title": "Founded by PayPal’s Max Levchin",
+      "text": "Max Levchin, a founder of PayPal, starts it as a clearer alternative to credit cards. Approved shoppers see the exact monthly payment and the date the last one is due.",
+      "source": {
+        "name": "Digital Commerce 360",
+        "url": "https://www.digitalcommerce360.com/?p=9399"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2016",
+      "title": "Reaches 750 Merchants",
+      "text": "About 750 merchants, including the mattress startup Casper, now offer its loans at checkout, up from 100 a year earlier.",
+      "source": {
+        "name": "Fortune",
+        "url": "https://fortune.com/2016/10/13/morgan-stanley-affirm/"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2019",
+      "title": "Signs Walmart",
+      "text": "The largest U.S. retailer puts Affirm in its stores and on its website, and pay-over-time moves from start-ups to the mainstream.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Affirm_Holdings"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2021",
+      "title": "Goes Public",
+      "text": "It lists on Nasdaq on January 13, 2021, raising about $1.2 billion.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Affirm_Holdings"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2024",
+      "title": "Joins Apple Pay",
+      "text": "Apple closes its own pay-later service and offers Affirm inside Apple Pay instead.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Affirm_Holdings"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2026",
+      "title": "Wins Conditional Approval for a Bank",
+      "text": "Federal regulators conditionally approve deposit insurance for Affirm Bank, a Nevada lender planned for fiscal 2028.",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Max Levchin",
+      "role": "Founder and Chief Executive",
+      "text": "Settled in Chicago in 1991 after leaving Ukraine, co-founded PayPal in 1998, and created Affirm with Nathan Gettings and Jeff Kaditz.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Max_Levchin"
+      }
+    },
+    {
+      "name": "Libor Michalek",
+      "role": "President, Product and Engineering",
+      "text": "A former engineering director at Google and YouTube. He was Affirm’s technology chief from 2015 to 2018 and president since December 2022.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://investors.affirm.com/static-files/d1ea4c8d-8ee3-4626-b358-1ddf6d71ee26"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Merchant Fees",
+      "text": "Retailers pay a percentage of each financed sale",
+      "kind": "merchantfee"
+    },
+    {
+      "name": "Interest Income",
+      "text": "Yield on longer installment plans",
+      "kind": "cardint"
+    },
+    {
+      "name": "Loan Sales",
+      "text": "Gains from selling loans to investors",
+      "kind": "loansale"
+    }
+  ],
+  "people": [
+    {
+      "name": "Max Levchin",
+      "role": "Founder, chairman and chief executive",
+      "since": "2012",
+      "checked": "2026-12-29",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001820953/000162828026067042/afrm-20261021.htm"
+    },
+    {
+      "name": "Rob O’Hare",
+      "role": "Finance chief",
+      "checked": "2026-12-29",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001820953/000162828026067042/afrm-20261021.htm"
+    },
+    {
+      "name": "Michael Linford",
+      "role": "President, commercial and finance",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001820953/000162828026067042/afrm-20261021.htm"
+    },
+    {
+      "name": "Libor Michalek",
+      "role": "President, product and engineering",
+      "checked": "2026-12-29",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001820953/000162828026067042/afrm-20261021.htm"
+    },
+    {
+      "name": "Barb Cadigan",
+      "role": "Head of people",
+      "since": "2023",
+      "checked": "2026-12-29",
+      "source": "https://investors.affirm.com/management/barb-cadigan/"
+    },
+    {
+      "name": "Vishal Kapoor",
+      "role": "Head of product",
+      "checked": "2026-12-29",
+      "source": "https://investors.affirm.com/corporate-governance/management"
+    }
+  ],
+  "plans": [
+    {
+      "when": "First Half of 2027",
+      "text": "Testing Installment Loans on Other Issuers’ Debit Cards",
+      "outlet": "PYMNTS",
+      "url": "https://www.pymnts.com/alternative-credit/2026/chime-affirm-show-trade-offs-behind-credit-growth/",
+      "until": "2027-06-30"
+    },
+    {
+      "when": "July 2027",
+      "text": "Affirm Bank Expected to Open",
+      "outlet": "Payment Expert",
+      "url": "https://paymentexpert.com/2026/12/24/biggest-payments-stories-2026-recap/",
+      "until": "2027-07-31"
+    }
+  ]
+}

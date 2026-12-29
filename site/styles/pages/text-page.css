@@ -1,0 +1,58 @@
+/* Sources, Terms and Privacy. */
+
+.page.text {
+  max-width: 1000px;
+}
+
+.data-status {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 18px 0 30px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--line);
+  gap: 1px;
+
+  @media (max-width: 760px) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  > div {
+    padding: 14px 18px;
+    background: var(--surface-1);
+
+    @media (max-width: 760px) {
+      padding: 12px 13px;
+    }
+  }
+
+  dt {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--ink-soft);
+    font-size: var(--text-md);
+  }
+
+  dt i {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--gold);
+  }
+
+  .done dt i {
+    background: var(--up);
+  }
+
+  dd {
+    margin-top: 4px;
+    font-weight: 650;
+    font-size: var(--text-xl);
+
+    @media (max-width: 760px) {
+      font-size: var(--text-md);
+    }
+  }
+}

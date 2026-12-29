@@ -1,0 +1,196 @@
+{
+  "color": "#86bc25",
+  "tagline": "Audited a railway in 1849, leads the Big Four today",
+  "summary": "Deloitte is the largest of the Big Four by revenue. It provides audit, tax and consulting services, with consulting the largest business.",
+  "business": "Consulting, audit, tax and advice, sold by member firms around the world.",
+  "website": "https://www.deloitte.com",
+  "founded": 1845,
+  "origin": "William Welch Deloitte",
+  "knownFor": [
+    "Consulting",
+    "Big Four",
+    "Deloitte University"
+  ],
+  "rival": "pwc",
+  "code": "DLT",
+  "annualRevenue": {
+    "revenue": 74500,
+    "growth": 5.7,
+    "yearTo": "May 2026",
+    "source": "https://www.cpapracticeadvisor.com/2026/12/18/kpmg-sees-6-4-increase-in-global-revenue-in-fy-2026/196445/"
+  },
+  "careers": {
+    "jobs": "https://apply.deloitte.com/en_US/careers/SearchJobs"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1845",
+      "title": "Founded in London",
+      "text": "He opens his own office in Basinghall Street, London.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deloitte"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1849",
+      "title": "Audits the Great Western Railway",
+      "text": "His work for the Great Western Railway makes his name. He devises a system of railway accounts to protect investors from mismanagement of funds.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/William_Welch_Deloitte"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1989",
+      "title": "Merges With Touche Ross",
+      "text": "A merger with Touche Ross joins firms with roots in London, Edinburgh and Detroit.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Four_accounting_firms"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2003",
+      "title": "Keeps Its Consulting Business",
+      "text": "The other three big firms have shed their consulting arms. Deloitte agreed to do the same after the Enron scandal, then calls it off and keeps the business.",
+      "source": {
+        "name": "The Daily Record",
+        "url": "https://thedailyrecord.com/2003/03/31/accountinggiant-deloitte-nixes-consulting-spinoff/"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2011",
+      "title": "Opens Deloitte University",
+      "text": "It opens a campus in Texas with 800 rooms to teach its own staff.",
+      "source": {
+        "name": "Deloitte",
+        "url": "https://www.deloitte.com/cy/en/about/story/purpose-values/deloitte-university"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2022",
+      "title": "Joe Ucuzoglu Named Global CEO",
+      "text": "The head of the U.S. firm takes over on December 31, when Punit Renjen retires.",
+      "source": {
+        "name": "Deloitte",
+        "url": "https://www.deloitte.com/na/en/about/press-room/deloitte-global-selects-joe-ucuzoglu-as-next-global-ceo"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "William Welch Deloitte",
+      "role": "Founder",
+      "text": "Opened his London firm in 1845 and was the first person appointed independent auditor of a public company, the Great Western Railway.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deloitte"
+      }
+    },
+    {
+      "name": "George Touche",
+      "role": "Founder of Touche Ross’s First Firm",
+      "text": "Opened a London office in 1898, then started Touche Niven in New York in 1900 with John Ballantine Niven.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deloitte"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Consulting",
+      "text": "Strategy, technology and operations",
+      "kind": "consult"
+    },
+    {
+      "name": "Audit and Assurance",
+      "text": "Opinions on financial statements",
+      "kind": "audit"
+    },
+    {
+      "name": "Tax and Advisory",
+      "text": "Compliance, planning and deals",
+      "kind": "tax"
+    }
+  ],
+  "people": [
+    {
+      "name": "Joe Ucuzoglu",
+      "role": "Global chief executive",
+      "since": "2022",
+      "checked": "2026-12-27",
+      "source": "https://www.deloitte.com/global/en/about/people/profiles/gbod-joe-ucuzoglu.html"
+    },
+    {
+      "name": "Anna Marks",
+      "role": "Global chair",
+      "since": "2023",
+      "checked": "2026-12-27",
+      "source": "https://www.deloitte.com/global/en/about/governance/facts-and-figures/deloitte-global-board-of-directors.html"
+    },
+    {
+      "name": "Donna Ward",
+      "role": "Global operations chief",
+      "checked": "2026-12-27",
+      "source": "https://www.deloitte.com/lk/en/about/story/purpose-values/leadership-governance.html"
+    },
+    {
+      "name": "Stacy Janiak",
+      "role": "Global deputy chief executive",
+      "checked": "2026-12-27",
+      "source": "https://www.weforum.org/people/stacy-janiak/"
+    },
+    {
+      "name": "Elizabeth Faber",
+      "role": "Global head of people",
+      "checked": "2026-12-27",
+      "source": "https://www.deloitte.com/global/en/about/people/profiles.elizabeth-faber%2B24239cd0.html"
+    },
+    {
+      "name": "Jason Girzadas",
+      "role": "U.S. chief executive",
+      "since": "2023",
+      "checked": "2026-12-27",
+      "source": "https://www.deloitte.com/us/en/about/press-room/us-ceo-jason-girzadas-and-us-chair-lara-abrash-reelected-to-second-term"
+    },
+    {
+      "name": "Lara Abrash",
+      "role": "U.S. chair",
+      "since": "2023",
+      "checked": "2026-12-27",
+      "source": "https://www.deloitte.com/us/en/about/press-room/us-ceo-jason-girzadas-and-us-chair-lara-abrash-reelected-to-second-term"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Under Review",
+      "text": "Australian Regulator Weighs Action Over Audit Complaints",
+      "outlet": "Reuters via Devdiscourse",
+      "url": "https://www.devdiscourse.com/article/international/4011616-australian-regulator-finds-more-suspected-audit-misconduct-at-big-four-firms",
+      "until": "2027-03-25"
+    },
+    {
+      "when": "Under Investigation",
+      "text": "UK Regulator Examines Its Glencore Audit",
+      "outlet": "Financial Reporting Council",
+      "url": "https://www.frc.org.uk/library/enforcement/enforcement-cases/",
+      "until": "2027-03-26"
+    },
+    {
+      "when": "Under Investigation",
+      "text": "UK Regulator Examines Its Stenn Audit",
+      "outlet": "Financial Reporting Council",
+      "url": "https://www.frc.org.uk/library/enforcement/enforcement-cases/",
+      "until": "2027-03-26"
+    }
+  ]
+}

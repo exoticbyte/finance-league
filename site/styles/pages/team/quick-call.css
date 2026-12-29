@@ -1,0 +1,40 @@
+/* A quick bet on a share price, beside a team’s numbers. */
+
+.quick-call {
+  margin-top: 26px;
+}
+
+.quick-call-sum {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px;
+  margin: 12px 0;
+  font-weight: 650;
+  color: var(--ink-soft);
+
+  b {
+    font-size: var(--text-5xl);
+    color: var(--ink);
+  }
+
+  i {
+    font-style: normal;
+    margin: 0 5px;
+  }
+}
+
+.quick-call-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+
+  .button {
+    justify-content: center;
+    height: 44px;
+  }
+}
+
+.quick-call .tags {
+  margin-top: 12px;
+}

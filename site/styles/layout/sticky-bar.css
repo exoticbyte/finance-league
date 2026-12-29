@@ -1,0 +1,76 @@
+/* Deep in a page the header gives way to a slim bar with the team's name and its next step.
+   Wide screens show the same thing inside the row of tabs. */
+
+#sticky-bar {
+  display: none;
+
+  @media (max-width: 760px) {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 21;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    height: 58px;
+    padding: 0 10px 0 12px;
+    background: var(--bg);
+    transform: translateY(-100%);
+    transition: transform 0.2s;
+  }
+
+  .star {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 42px;
+    height: 44px;
+  }
+
+  .star svg {
+    width: 21px;
+    height: 21px;
+  }
+}
+
+.bar-identity {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 10px;
+  height: 58px;
+}
+
+.bar-actions .button {
+  height: 40px;
+  margin: 0 0 0 4px;
+  padding: 0 13px;
+  font-size: var(--text-sm);
+  white-space: nowrap;
+}
+
+.bar-shown {
+  @media (max-width: 760px) {
+    #sticky-bar {
+      transform: none;
+    }
+
+    #site-header {
+      visibility: hidden;
+    }
+
+    .tab-row .tabs {
+      top: 58px;
+    }
+  }
+
+  @media (min-width: 1121px) {
+    .tab-row .bar-team {
+      display: flex;
+    }
+
+    .tab-row .tabs {
+      margin-right: auto;
+      padding-left: 14px;
+    }
+  }
+}

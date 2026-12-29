@@ -1,0 +1,8 @@
+team_id,source_url
+apollo,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=APO&type=10-Q
+ares,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ARES&type=10-Q
+blackstone,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BX&type=10-Q
+brookfield,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BAM&type=10-Q
+carlyle,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CG&type=10-Q
+kkr,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=KKR&type=10-Q
+tpg,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TPG&type=10-Q

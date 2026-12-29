@@ -1,0 +1,185 @@
+{
+  "color": "#00a0df",
+  "tagline": "Cut commissions when the big firms raised them",
+  "summary": "Charles Schwab provides brokerage, banking and advisory services to individual investors, and custody to independent advisers. It pioneered discount brokerage in 1975.",
+  "business": "Interest on the cash clients hold, plus fees for managing money and trading.",
+  "website": "https://www.schwab.com",
+  "founded": 1971,
+  "origin": "Charles Schwab",
+  "knownFor": [
+    "Discount Brokerage",
+    "Custody for Advisers",
+    "thinkorswim"
+  ],
+  "rival": "fidelity",
+  "inIndexSince": "1997",
+  "careers": {
+    "jobs": "https://www.schwabjobs.com/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1971",
+      "title": "Founded in California",
+      "text": "Charles Schwab starts out with a newsletter and an investment fund before turning to brokerage.",
+      "source": {
+        "name": "Charles Schwab",
+        "url": "https://www.aboutschwab.com/history"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1975",
+      "title": "Launches Discount Brokerage",
+      "text": "The government ends fixed commissions on May 1. The big firms raise prices for small customers. Schwab cuts his and hires brokers on salary who never call with a tip.",
+      "isDefining": true,
+      "source": {
+        "name": "Charles Schwab",
+        "url": "https://www.aboutschwab.com/history"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1983",
+      "title": "Sold to Bank of America",
+      "text": "The bank pays $55 million. In 1987 Schwab and his managers buy the company back for $280 million.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charles_Schwab_Corporation"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1996",
+      "title": "Launches Online Trading",
+      "text": "It offers trades on the web, where customers can also check their balances and orders.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charles_Schwab_Corporation"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2019",
+      "title": "Drops Trading Commissions",
+      "text": "It drops commissions entirely and forces the industry to follow.",
+      "source": {
+        "name": "NPR",
+        "url": "https://www.npr.org/2019/10/01/766110889/schwab-cuts-commissions-to-zero-as-free-trading-edges-toward-the-norm"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2020",
+      "title": "Acquires TD Ameritrade",
+      "text": "The $26 billion purchase of its closest rival doubles its customer accounts.",
+      "source": {
+        "name": "Charles Schwab",
+        "url": "https://www.aboutschwab.com/history"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Charles Schwab",
+      "role": "Founder",
+      "text": "Learned at 40 that he was dyslexic, when he found out one of his sons was too.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charles_R._Schwab"
+      }
+    },
+    {
+      "name": "Walt Bettinger",
+      "role": "Chief Executive, 2008 to 2024",
+      "text": "Founded The Hampton Company, which Schwab bought in 1995, and became chief executive in 2008.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charles_Schwab_Corporation"
+      }
+    },
+    {
+      "name": "David Pottruck",
+      "role": "President",
+      "text": "Shared the chief executive title with Charles Schwab from 1998 to 2003, then ran the company alone until the board replaced him in July 2004.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charles_R._Schwab"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Net Interest Revenue",
+      "text": "The spread on client cash and margin loans",
+      "kind": "margin"
+    },
+    {
+      "name": "Asset Management Fees",
+      "text": "Funds and managed accounts",
+      "kind": "aum"
+    },
+    {
+      "name": "Trading Revenue",
+      "text": "Commissions and order flow",
+      "kind": "orderflow"
+    }
+  ],
+  "people": [
+    {
+      "name": "Rick Wurster",
+      "role": "President and chief executive",
+      "since": "2025",
+      "checked": "2026-12-29",
+      "source": "https://www.aboutschwab.com/leadership"
+    },
+    {
+      "name": "Mike Verdeschi",
+      "role": "Finance chief",
+      "since": "2024",
+      "checked": "2026-12-29",
+      "source": "https://www.aboutschwab.com/leadership"
+    },
+    {
+      "name": "Shannon Jurecka",
+      "role": "Chief administrative officer and head of people",
+      "checked": "2026-12-29",
+      "source": "https://www.aboutschwab.com/shannon-jurecka"
+    },
+    {
+      "name": "Dennis Howard",
+      "role": "Head of technology, operations and data",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://pressroom.aboutschwab.com/news-details/2026/Charles-Schwab-Corporation-Announces-Executive-Transitions/default.aspx"
+    },
+    {
+      "name": "Charles Schwab",
+      "role": "Founder and co-chairman",
+      "checked": "2026-12-29",
+      "source": "https://www.aboutschwab.com/leadership"
+    },
+    {
+      "name": "Walt Bettinger",
+      "role": "Co-chairman",
+      "checked": "2026-12-29",
+      "source": "https://www.aboutschwab.com/leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 21",
+      "text": "Winter Business Update",
+      "outlet": "Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261217719829/en/Schwab-Announces-Its-Winter-Business-Update",
+      "until": "2027-01-21"
+    },
+    {
+      "when": "2027",
+      "text": "Trump Account Rollovers",
+      "outlet": "Charles Schwab",
+      "url": "https://pressroom.aboutschwab.com/news-details/2026/Schwab-to-Introduce-Trump-530A-Account-Rollovers-for-Families-Saving-for-the-Next-Generation/default.aspx",
+      "until": "2027-05-31"
+    }
+  ]
+}

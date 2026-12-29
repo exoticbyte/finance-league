@@ -1,0 +1,129 @@
+# Checks every change, refreshes the data during the week, and puts the website online.
+#
+#   a pull request      checks only
+#   a push to main      checks, then publishes
+#   on the schedule     fetches from the SEC, checks, saves what's new, then publishes
+#
+# Setup, once: in Settings > Pages choose "GitHub Actions" as the source, and in
+# Settings > Secrets > Actions add SEC_USER_AGENT with your name and email. Until then the
+# checks still run, and the steps that need them are skipped with a note.
+name: Website
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule: # in UTC
+    - cron: "23 11,14,17,20,23 * * 1-5"
+    - cron: "23 15 * * 0,6"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: # one at a time, so two runs can't publish over each other
+  group: website-${{ github.ref }}
+
+env:
+  IS_REFRESH: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && secrets.SEC_USER_AGENT != '' }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write # to save new quarters and headlines
+      pages: read
+    outputs:
+      pages_on: ${{ steps.setup.outputs.pages_on }}
+      rejected: ${{ steps.quarters.outputs.rejected }}
+    steps:
+      - name: See what is set up
+        id: setup
+        run: |
+          source=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type 2>/dev/null) || source=""
+          if [ "$source" = "workflow" ]; then
+            echo "pages_on=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::GitHub Pages is off, so nothing will be published."
+          fi
+          if [ -z "$SEC_USER_AGENT" ]; then
+            echo "::notice::SEC_USER_AGENT is not set, so no new data will be fetched."
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+
+      # New figures have to pass the data checks. If they don't, the old ones stay online and
+      # the last job of this run fails, which emails the owner.
+      - name: Fetch new quarters
+        id: quarters
+        if: env.IS_REFRESH == 'true'
+        run: |
+          python3 pipeline/fetch_revenue.py --apply
+          if ! npm run data; then
+            git checkout pipeline/data/revenue.csv
+            echo "rejected=true" >> "$GITHUB_OUTPUT"
+          fi
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      - name: Fetch headlines
+        if: env.IS_REFRESH == 'true'
+        run: python3 pipeline/fetch_headlines.py
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+
+      - run: npm run data
+      - run: npm run lint
+      - run: pipx run --spec ruff==0.16.9 ruff check . && pipx run --spec ruff==0.16.9 ruff format --check .
+      - run: npm test
+
+      - name: Save what's new
+        if: env.IS_REFRESH == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pipeline/data/revenue.csv site/live.json
+          git diff --cached --quiet || { git commit -m "Update data" && git pull --rebase && git push; }
+
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  publish:
+    needs: check
+    if: >-
+      needs.check.outputs.pages_on == 'true' && github.event_name != 'pull_request'
+      && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@v5
+
+  report:
+    needs: [check, publish]
+    if: ${{ !cancelled() && needs.check.outputs.rejected == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::New SEC figures failed the data checks and were left out. See the Fetch new quarters step."
+          exit 1

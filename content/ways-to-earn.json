@@ -1,0 +1,314 @@
+{
+  "nii": {
+    "name": "Net Interest Income",
+    "payer": "Borrowers",
+    "payment": "Interest, minus what the bank pays its depositors",
+    "example": "Lend at 6%, pay savers 2%, keep 4%"
+  },
+  "interch": {
+    "name": "Interchange Fees",
+    "payer": "Shops, through the card networks",
+    "payment": "A small cut of every card purchase",
+    "example": "A shop keeps about $98 of a $100 sale"
+  },
+  "cardint": {
+    "name": "Card Interest",
+    "payer": "Customers who carry a balance",
+    "payment": "Interest on what they owe",
+    "example": "$1,000 owed for a year at 20% costs $200"
+  },
+  "netfee": {
+    "name": "Network Fees",
+    "payer": "Banks that issue or accept the cards",
+    "payment": "A percentage of each purchase, plus a fee per transaction",
+    "example": "A few cents on a $100 purchase, across billions of purchases"
+  },
+  "xborder": {
+    "name": "Cross-Border Fees",
+    "payer": "Banks, when card and shop are in different countries",
+    "payment": "An added fee on international purchases",
+    "example": "A New Yorker buying dinner in Rome"
+  },
+  "takerate": {
+    "name": "Payment Processing Fees",
+    "payer": "Shops and online stores",
+    "payment": "A percentage of each sale, plus a few cents",
+    "example": "About $2.90 on $100, mostly passed on to banks"
+  },
+  "membership": {
+    "name": "Card Membership Fees",
+    "payer": "Cardholders",
+    "payment": "An annual fee for the card and its perks",
+    "example": "One payment a year, due whether or not it’s used"
+  },
+  "advfee": {
+    "name": "Advisory Fees",
+    "payer": "Companies being bought or doing the buying",
+    "payment": "A fee, mostly paid at closing",
+    "example": "1% of a $1 billion deal is $10 million"
+  },
+  "restruct": {
+    "name": "Restructuring Fees",
+    "payer": "Companies that can’t pay their debts, and their lenders",
+    "payment": "A monthly retainer and a completion fee",
+    "example": "Renegotiating $2 billion of loans out of court"
+  },
+  "underwrite": {
+    "name": "Underwriting Fees",
+    "payer": "Companies and cities raising money",
+    "payment": "A share of the money raised",
+    "example": "5% of a $500 million stock sale is $25 million"
+  },
+  "trading": {
+    "name": "Trading Revenue",
+    "payer": "Pension funds, hedge funds and other big investors",
+    "payment": "The gap between the buying and selling price",
+    "example": "Buy a bond at $99.90, sell it at $100"
+  },
+  "research": {
+    "name": "Research Fees",
+    "payer": "Fund managers",
+    "payment": "Payment for research and trading access",
+    "example": "A fund pays for access to an analyst"
+  },
+  "valuation": {
+    "name": "Valuation Fees",
+    "payer": "Boards and fund managers",
+    "payment": "A fixed fee for an opinion on what something is worth",
+    "example": "Advising a board on whether an offer is fair"
+  },
+  "aum": {
+    "name": "Management Fees",
+    "payer": "Investors whose money it manages",
+    "payment": "A yearly percentage of their assets",
+    "example": "$10,000 at 0.50% is $50 a year"
+  },
+  "perf": {
+    "name": "Performance Fees",
+    "payer": "Fund investors",
+    "payment": "A share of the profits",
+    "example": "20% of a $10 million gain is $2 million"
+  },
+  "carry": {
+    "name": "Carried Interest",
+    "payer": "Fund investors",
+    "payment": "A share of the profit when an investment is sold",
+    "example": "20% of a $500 million gain is $100 million"
+  },
+  "passthru": {
+    "name": "Pass-Through Fees",
+    "payer": "Fund investors",
+    "payment": "The fund’s running costs, billed as they come",
+    "example": "Salaries, data and offices, charged to the fund"
+  },
+  "custody": {
+    "name": "Custody Fees",
+    "payer": "Funds, pension plans and large companies",
+    "payment": "A tiny fee to hold, move and account for their money",
+    "example": "A few dollars a year on each $100,000"
+  },
+  "recordkeep": {
+    "name": "Recordkeeping Fees",
+    "payer": "Employers offering retirement plans",
+    "payment": "A fee per worker and a share of fund fees",
+    "example": "Running the 401(k) for a company of 5,000"
+  },
+  "jv": {
+    "name": "Joint Venture Profits",
+    "payer": "A foreign partner business",
+    "payment": "Its share of the profit",
+    "example": "Half of what a jointly owned fund firm earns"
+  },
+  "affiliate": {
+    "name": "Affiliate Profit Share",
+    "payer": "Partner firms",
+    "payment": "An agreed share of what they bring in",
+    "example": "$20 of every $100 a partner firm earns"
+  },
+  "service": {
+    "name": "Service Fees",
+    "payer": "Financial advisers",
+    "payment": "Monthly fees for technology, compliance and custody",
+    "example": "Paid by advisers in place of running their own back office"
+  },
+  "margin": {
+    "name": "Interest on Client Cash",
+    "payer": "Customers with idle cash, and borrowers against stock",
+    "payment": "Interest earned on the cash, minus what it pays them",
+    "example": "Pay 0.5% on idle cash, earn 4% on it"
+  },
+  "orderflow": {
+    "name": "Payment for Order Flow",
+    "payer": "Trading firms that fill the orders",
+    "payment": "A fraction of a cent per share, more on options",
+    "example": "A trader pays nothing, the market maker pays the broker"
+  },
+  "commission": {
+    "name": "Commissions",
+    "payer": "Traders",
+    "payment": "A small charge on each trade",
+    "example": "Fractions of a cent a share, at huge volume"
+  },
+  "seclend": {
+    "name": "Securities Lending",
+    "payer": "Investors betting against a stock",
+    "payment": "Rent on the shares they borrow",
+    "example": "Hard-to-find shares can cost 20% a year"
+  },
+  "annuity": {
+    "name": "Annuity Spread",
+    "payer": "Savers and pension plans",
+    "payment": "What its investments earn above what it promised",
+    "example": "Promise 4%, earn 5.5%, keep 1.5%"
+  },
+  "principal": {
+    "name": "Investment Gains",
+    "payer": "Companies it owns shares in",
+    "payment": "Gains on its own money",
+    "example": "Its own stake rises with the fund’s"
+  },
+  "crypto": {
+    "name": "Crypto Trading Fees",
+    "payer": "People and funds buying and selling crypto",
+    "payment": "A fee on each trade",
+    "example": "A purchase of $200 can carry a fee of a few dollars"
+  },
+  "stablecoin": {
+    "name": "Stablecoin Income",
+    "payer": "The U.S. Treasury, through interest on reserves",
+    "payment": "A share of the interest on dollars backing the coin",
+    "example": "$1 billion in reserves at 4% earns $40 million"
+  },
+  "cashapp": {
+    "name": "Consumer App Fees",
+    "payer": "People sending, spending and borrowing",
+    "payment": "Fees for instant transfers and small loans",
+    "example": "One or two dollars for a same-day transfer"
+  },
+  "merchantfee": {
+    "name": "Merchant Financing Fees",
+    "payer": "Stores",
+    "payment": "A percentage of each sale it finances",
+    "example": "A store pays about $5 so a shopper can split $100"
+  },
+  "loansale": {
+    "name": "Loan Sales",
+    "payer": "Investors who want loans",
+    "payment": "The price above what the loan cost to make",
+    "example": "Sell a $1,000 loan for $1,030"
+  },
+  "origination": {
+    "name": "Origination Fees",
+    "payer": "Lenders and borrowers",
+    "payment": "A fee on each loan made",
+    "example": "A few percent, taken when the loan is approved"
+  },
+  "servicing": {
+    "name": "Loan Servicing Fees",
+    "payer": "Owners of the loans",
+    "payment": "A small yearly fee to collect the payments",
+    "example": "About 1% a year of what is still owed"
+  },
+  "liquidity": {
+    "name": "Instant Access Fees",
+    "payer": "Members who want money early",
+    "payment": "A flat fee for instant access",
+    "example": "A few dollars for same-day access"
+  },
+  "software": {
+    "name": "Software Subscriptions",
+    "payer": "Businesses",
+    "payment": "A subscription, by month or by user",
+    "example": "The same bill every month, busy or slow"
+  },
+  "contract": {
+    "name": "Long-Term Contracts",
+    "payer": "Banks, brokers and other companies",
+    "payment": "Contracts that run for years",
+    "example": "Core account systems are rarely replaced"
+  },
+  "processing": {
+    "name": "Processing Fees",
+    "payer": "Banks and brokers",
+    "payment": "A few cents for each account or transaction handled",
+    "example": "Cents per card, across hundreds of millions of cards"
+  },
+  "perunit": {
+    "name": "Per-Use Fees",
+    "payer": "Lenders, employers and companies",
+    "payment": "A charge for each one used",
+    "example": "A lender pays every time it checks a borrower"
+  },
+  "data": {
+    "name": "Data Subscriptions",
+    "payer": "Banks, funds and trading firms",
+    "payment": "Subscriptions to prices and research",
+    "example": "One seat can cost thousands of dollars a year"
+  },
+  "txnfee": {
+    "name": "Transaction Fees",
+    "payer": "Traders and dealers",
+    "payment": "A charge on every trade",
+    "example": "Cents a contract, millions of contracts a day"
+  },
+  "listing": {
+    "name": "Listing Fees",
+    "payer": "Companies on the exchange, and index funds",
+    "payment": "Annual fees to be listed or to use an index",
+    "example": "A company pays every year to stay listed"
+  },
+  "indexlic": {
+    "name": "Index Licensing",
+    "payer": "Fund companies",
+    "payment": "A percentage of the assets in funds that track its index",
+    "example": "Pennies a year on each $100 invested"
+  },
+  "ratings": {
+    "name": "Ratings Fees",
+    "payer": "Companies and governments selling bonds",
+    "payment": "A fee for each rating",
+    "example": "A borrower pays for a rating before it sells a bond"
+  },
+  "premium": {
+    "name": "Insurance Premiums",
+    "payer": "People and businesses buying cover",
+    "payment": "The premium, minus claims and costs",
+    "example": "Collect $100, pay out $95, keep $5"
+  },
+  "float": {
+    "name": "Investment Income",
+    "payer": "Bond issuers, through interest",
+    "payment": "Income from investing premiums before claims are paid",
+    "example": "$1 billion held at 4% earns $40 million"
+  },
+  "opco": {
+    "name": "Operating Businesses",
+    "payer": "Customers of the businesses it owns",
+    "payment": "Sales of freight, electricity, building products and food",
+    "example": "A railroad charging to move grain"
+  },
+  "warranty": {
+    "name": "Protection Plans",
+    "payer": "Shoppers, through retailers",
+    "payment": "A small fee for a protection plan",
+    "example": "A few dollars added to a new phone"
+  },
+  "audit": {
+    "name": "Audit Fees",
+    "payer": "Companies that must publish accounts",
+    "payment": "A yearly fee agreed in advance",
+    "example": "Checking the books of one client every year"
+  },
+  "tax": {
+    "name": "Tax Services",
+    "payer": "Companies and wealthy families",
+    "payment": "Fees by the hour or by the return",
+    "example": "Filing in 40 countries for one client"
+  },
+  "consult": {
+    "name": "Consulting Fees",
+    "payer": "Companies and governments",
+    "payment": "Fees by project or by day",
+    "example": "A team on site for six months to replace a system"
+  }
+}

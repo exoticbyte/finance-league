@@ -1,0 +1,174 @@
+{
+  "color": "#9e1b42",
+  "tagline": "Tracks your credit and verifies your paycheck",
+  "summary": "Equifax is one of the three national credit bureaus. It also verifies employment and income for lenders through The Work Number.",
+  "business": "Sells credit reports and proof of income and employment to lenders and employers.",
+  "website": "https://www.equifax.com",
+  "founded": 1899,
+  "origin": "Cator and Guy Woolford",
+  "knownFor": [
+    "The Work Number",
+    "Credit Reports",
+    "Atlanta"
+  ],
+  "rival": "transunion",
+  "inIndexSince": "1997",
+  "careers": {
+    "jobs": "https://careers.equifax.com/en/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1899",
+      "title": "Founded in Atlanta",
+      "text": "Cator and Guy Woolford found the Retail Credit Company in Atlanta. By the 1960s it holds files on millions of Americans and Canadians.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Equifax"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "1970",
+      "title": "Regulated by the Fair Credit Reporting Act",
+      "text": "Its files hold gossip about people’s drinking and marriages. A new law, the Fair Credit Reporting Act, gives Americans the right to see what is written about them.",
+      "source": {
+        "name": "EPIC",
+        "url": "https://epic.org/fcra/"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1975",
+      "title": "Renamed Equifax",
+      "text": "The Retail Credit Company changes its name.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Equifax"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2007",
+      "title": "Acquires TALX and Its Payroll Data",
+      "text": "The $1.4 billion deal brings a database of paychecks. It is now the company’s largest business.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Equifax_Workforce_Solutions"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2017",
+      "title": "Data Breach Exposes 147 Million People",
+      "text": "Hackers take the names and Social Security numbers of 147 million people through a flaw nobody had patched. The settlement costs up to $700 million and the chief executive his job.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Equifax"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2026",
+      "title": "Acquires Círculo de Crédito",
+      "text": "It buys a Mexican credit bureau.",
+      "source": {
+        "name": "Equifax",
+        "url": "https://www.morningstar.com/news/pr-newswire/20261207cl12231/equifax-completes-acquisition-of-crculo-de-crdito"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Cator Woolford",
+      "role": "Co-Founder",
+      "text": "Started the company in 1899 with Guy Woolford, under the name Retail Credit Company.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Equifax"
+      }
+    },
+    {
+      "name": "Mark Begor",
+      "role": "Chief Executive Since 2018",
+      "text": "Took over in April 2018 after 35 years at General Electric and a stint at the investment firm Warburg Pincus.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mark_Begor"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Workforce Solutions",
+      "text": "Income and employment verification",
+      "kind": "perunit"
+    },
+    {
+      "name": "U.S. Information Solutions",
+      "text": "Credit files and scores for lenders",
+      "kind": "perunit"
+    },
+    {
+      "name": "International",
+      "text": "Bureaus across Europe, Latin America and Asia Pacific",
+      "kind": "perunit"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mark Begor",
+      "role": "Chief executive",
+      "since": "2018",
+      "checked": "2026-12-29",
+      "source": "https://www.equifax.com/about-equifax/leadership"
+    },
+    {
+      "name": "John Gamble",
+      "role": "Finance and operations chief",
+      "checked": "2026-12-29",
+      "source": "https://www.equifax.com/about-equifax/leadership"
+    },
+    {
+      "name": "Carla Chaney",
+      "role": "Head of people",
+      "checked": "2026-12-29",
+      "source": "https://www.equifax.com/about-equifax/leadership"
+    },
+    {
+      "name": "Jamil Farshchi",
+      "role": "Head of technology",
+      "checked": "2026-12-29",
+      "source": "https://www.equifax.com/about-equifax/leadership"
+    },
+    {
+      "name": "Chad Borton",
+      "role": "President, Workforce Solutions",
+      "checked": "2026-12-29",
+      "source": "https://www.equifax.com/about-equifax/leadership"
+    },
+    {
+      "name": "David Smith",
+      "role": "President, U.S. Information Solutions",
+      "checked": "2026-12-29",
+      "source": "https://www.equifax.com/about-equifax/leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 22",
+      "text": "Judge Weighs Final Approval of Credit Score Settlement",
+      "outlet": "Associated Press via ABC News",
+      "url": "https://abcnews.com/Business/wireStory/equifax-credit-score-settlement-deadline-consumers-receive-280-139218629",
+      "until": "2027-01-22"
+    },
+    {
+      "when": "2027",
+      "text": "Mortgage Credit Data Costs More",
+      "outlet": "HousingWire",
+      "url": "https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/",
+      "until": "2027-05-31"
+    }
+  ]
+}

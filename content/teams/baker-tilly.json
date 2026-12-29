@@ -1,0 +1,155 @@
+{
+  "color": "#e35205",
+  "tagline": "Opened in the Depression to audit Midwestern canneries",
+  "summary": "Baker Tilly provides audit, tax and advisory services. Backed by private equity, it merged with Moss Adams to become one of the largest accounting firms in the U.S.",
+  "business": "Audit, tax and advice, sold by member firms in many countries.",
+  "website": "https://bakertilly.global",
+  "founded": 1987,
+  "origin": "A group of national accounting firms",
+  "knownFor": [
+    "Moss Adams",
+    "Wisconsin Roots",
+    "Private Equity Backing"
+  ],
+  "rival": "grant-thornton",
+  "code": "BT",
+  "annualRevenue": {
+    "revenue": 6800,
+    "growth": 21.3,
+    "yearTo": "December 2025",
+    "source": "https://listopedia.io/largest-accounting-firms/"
+  },
+  "careers": {
+    "jobs": "https://bakertilly.com/careers/listing",
+    "students": "https://www.bakertilly.com/early-careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1931",
+      "title": "U.S. Firm Founded in Waterloo, Wisconsin",
+      "text": "Ed Virchow opens at the height of the Great Depression, auditing the Midwestern canning companies that help feed the country.",
+      "source": {
+        "name": "Baker Tilly",
+        "url": "https://bakertilly.com/about-us"
+      }
+    },
+    {
+      "kind": "founding",
+      "year": "1987",
+      "title": "Forms a Global Network",
+      "text": "Independent firms form an alliance now called Baker Tilly International.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Baker_Tilly"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2024",
+      "title": "Takes Private Equity Investment",
+      "text": "Hellman & Friedman and Valeas invest in the U.S. firm.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Baker_Tilly"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2025",
+      "title": "Merges With Moss Adams",
+      "text": "The $7 billion merger with a firm from Seattle makes it the sixth-largest in the country.",
+      "isDefining": true,
+      "source": {
+        "name": "RTÉ",
+        "url": "https://www.rte.ie/news/business/2025/0422/1508865-baker-tilly-to-merge-withmoss-adams"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Ed Virchow",
+      "role": "Founder of the U.S. Firm",
+      "text": "Started the firm in Waterloo, Wisconsin, in 1931 by auditing canning companies in the Midwest.",
+      "source": {
+        "name": "Baker Tilly",
+        "url": "https://bakertilly.com/about-us"
+      }
+    },
+    {
+      "name": "Francesca Lagerberg",
+      "role": "Global Chief Executive",
+      "text": "Named chief executive of the global network in June 2022.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Baker_Tilly_International"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Assurance",
+      "text": "Audits and reporting",
+      "kind": "audit"
+    },
+    {
+      "name": "Tax",
+      "text": "Compliance and planning",
+      "kind": "tax"
+    },
+    {
+      "name": "Advisory",
+      "text": "Deals, risk and technology",
+      "kind": "consult"
+    }
+  ],
+  "people": [
+    {
+      "name": "Francesca Lagerberg",
+      "role": "Global chief executive",
+      "since": "2022",
+      "checked": "2026-12-28",
+      "source": "https://www.bakertilly.global/about-us/leadership"
+    },
+    {
+      "name": "Calum Botham",
+      "role": "Finance director",
+      "checked": "2026-12-28",
+      "source": "https://www.bakertilly.global/about-us/leadership"
+    },
+    {
+      "name": "Adam Grainger",
+      "role": "Operations chief",
+      "checked": "2026-12-28",
+      "source": "https://www.bakertilly.global/about-us/leadership"
+    },
+    {
+      "name": "Abigail Bruce",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://www.bakertilly.global/about-us/leadership"
+    },
+    {
+      "name": "Susie Beales",
+      "role": "Strategy and transformation chief",
+      "checked": "2026-12-28",
+      "source": "https://www.bakertilly.global/about-us/leadership"
+    },
+    {
+      "name": "Barry Melancon",
+      "role": "Chair",
+      "since": "2025",
+      "checked": "2026-12-28",
+      "source": "https://www.bakertilly.global/about-us/leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "February 1",
+      "text": "U.K. Member Firm MHA Takes the Baker Tilly Name",
+      "outlet": "International Accounting Bulletin",
+      "url": "https://www.internationalaccountingbulletin.com/news/mha-plans-to-rebrand-as-baker-tilly-in-uk/",
+      "until": "2027-02-01"
+    }
+  ]
+}

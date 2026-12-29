@@ -1,0 +1,152 @@
+{
+  "color": "#0a3d7a",
+  "tagline": "Ken Griffin started trading in his Harvard dorm",
+  "summary": "Citadel is a multi-strategy hedge fund firm founded by Ken Griffin, who began trading from his Harvard dorm room. Its sister company, Citadel Securities, is a market maker.",
+  "business": "Fees and a share of the profits its trading teams earn for investors.",
+  "website": "https://www.citadel.com",
+  "founded": 1990,
+  "origin": "Ken Griffin",
+  "knownFor": [
+    "Many Strategies, One Fund",
+    "Commodities",
+    "Citadel Securities"
+  ],
+  "rival": "millennium",
+  "code": "CTDL",
+  "careers": {
+    "jobs": "https://www.citadel.com/careers/open-opportunities/",
+    "students": "https://www.citadel.com/careers/open-opportunities/internships/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1987",
+      "title": "Ken Griffin Starts Trading at Harvard",
+      "text": "Ken Griffin, a Harvard sophomore, talks the building into letting him put a dish on the roof for live prices. He is trading convertible bonds when the market crashes in October, and makes money.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Citadel_LLC"
+      }
+    },
+    {
+      "kind": "founding",
+      "year": "1990",
+      "title": "Founded in Chicago",
+      "text": "He opens in Chicago with $4.6 million.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Citadel_LLC"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2002",
+      "title": "Launches Citadel Securities",
+      "text": "Citadel Securities begins trading with everyone else’s customers. It now handles about a quarter of all U.S. stock trades.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Citadel_LLC"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2008",
+      "title": "Loses 55% in the Financial Crisis",
+      "text": "The main funds lose more than half their value. Griffin stops withdrawals, keeps going and earns it all back by early 2012.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Citadel_LLC"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2022",
+      "title": "Posts a Record $16 Billion Gain",
+      "text": "It makes $16 billion for investors, the largest annual gain any hedge fund had recorded, and moves its headquarters to Miami.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Citadel_LLC"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Ken Griffin",
+      "role": "Founder",
+      "text": "Paid $43.2 million for a copy of the U.S. Constitution at auction in 2021, and gave $300 million to Harvard in 2023.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kenneth_C._Griffin"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Performance Fees",
+      "text": "A share of trading profits",
+      "kind": "perf"
+    },
+    {
+      "name": "Pass-Through Expenses",
+      "text": "Investors cover the cost of running the platform",
+      "kind": "passthru"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ken Griffin",
+      "role": "Founder and chief executive",
+      "since": "1990",
+      "checked": "2026-12-27",
+      "source": "https://www.citadel.com/who-we-are/leadership/"
+    },
+    {
+      "name": "Gerald Beeson",
+      "role": "Operations chief",
+      "since": "2008",
+      "checked": "2026-12-27",
+      "source": "https://www.citadel.com/who-we-are/leadership/gerald-a-beeson/"
+    },
+    {
+      "name": "Ian Wilson",
+      "role": "Head of people",
+      "checked": "2026-12-27",
+      "source": "https://www.citadel.com/who-we-are/leadership/ian-wilson/"
+    },
+    {
+      "name": "Matt Taddy",
+      "role": "Head of technology",
+      "checked": "2026-12-27",
+      "source": "https://www.citadel.com/who-we-are/leadership/matt-taddy/"
+    },
+    {
+      "name": "Pablo Salame",
+      "role": "Co-chief investment officer",
+      "checked": "2026-12-27",
+      "source": "https://www.citadel.com/who-we-are/leadership/"
+    },
+    {
+      "name": "Joanna Welsh",
+      "role": "Head of risk",
+      "checked": "2026-12-27",
+      "source": "https://www.citadel.com/who-we-are/leadership/"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Year-End",
+      "text": "2026 Return, Up 15.3% Through November",
+      "outlet": "Hedgeweek",
+      "url": "https://hedgeweek.com/news/point72-millennium-and-citadel-post-gains-amid-november-market-selloff",
+      "until": "2027-01-20"
+    },
+    {
+      "when": "Pending",
+      "text": "Citadel Securities Court Challenge to SEC Rule Repeal",
+      "outlet": "Bloomberg Law",
+      "url": "https://news.bloomberglaw.com/crypto/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
+      "until": "2027-03-29"
+    }
+  ]
+}

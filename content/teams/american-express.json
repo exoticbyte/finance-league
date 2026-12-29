@@ -1,0 +1,185 @@
+{
+  "color": "#2671b9",
+  "tagline": "Hauled freight long before it issued a card",
+  "summary": "American Express issues cards, lends to cardholders and operates its own payment network. It began as a delivery company and shares two founders with Wells Fargo.",
+  "business": "Fees merchants pay on each purchase, yearly card fees, and interest on balances.",
+  "website": "https://www.americanexpress.com",
+  "founded": 1850,
+  "origin": "Henry Wells, William Fargo and John Butterfield",
+  "knownFor": [
+    "Centurion Card",
+    "Membership Rewards",
+    "Its Own Network"
+  ],
+  "rival": "capital-one",
+  "inIndexSince": "1976",
+  "careers": {
+    "jobs": "https://www.americanexpress.com/en-us/careers/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1850",
+      "title": "Founded as a Freight Company",
+      "text": "Henry Wells, William Fargo and John Butterfield merge three rival freight carriers in Buffalo, New York.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/American_Express"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1891",
+      "title": "Invents the Travelers Cheque",
+      "text": "Its president returns from Europe annoyed that his letters of credit were useless outside big cities, and has an employee design something better.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/American_Express"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1958",
+      "title": "Launches Its First Charge Card",
+      "text": "It launches a charge card and signs up hundreds of thousands of members within months. The company that moved parcels becomes the company that moves money.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/American_Express"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "1963",
+      "title": "Survives the Salad Oil Scandal",
+      "text": "A subsidiary is caught guaranteeing tanks of soybean oil that turn out to be mostly water. The stock falls about 40 percent, and a little-known Warren Buffett buys 5 percent of the company.",
+      "source": {
+        "name": "Benzinga",
+        "url": "https://www.benzinga.com/government/21/05/21218856/wall-street-crime-and-punishment-the-salad-oil-scandal-of-1963"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2008",
+      "title": "Becomes a Bank Holding Company",
+      "text": "At the height of the crisis it converts to a bank holding company to get access to the Federal Reserve.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/American_Express"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2018",
+      "title": "Stephen Squeri Named Chief Executive",
+      "text": "He takes over and goes after younger customers, who soon make up most new accounts on its premium cards.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/American_Express"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Ken Chenault",
+      "role": "Chief Executive, 2001 to 2018",
+      "text": "The third Black chief executive of a Fortune 500 company.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kenneth_Chenault"
+      }
+    },
+    {
+      "name": "James Robinson III",
+      "role": "Chief Executive, 1977 to 1993",
+      "text": "Bought the brokerage Shearson Lehman and Switzerland’s Trade Development Bank, and later called the focus on rapid growth a miscalculation.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/James_D._Robinson_III"
+      }
+    },
+    {
+      "name": "Marcellus Berry",
+      "role": "Inventor",
+      "text": "The employee traditionally credited with the travelers cheque, which is signed once when bought and again when spent.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Traveller's_cheque"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Discount Revenue",
+      "text": "A cut of every purchase, usually above rivals’ rates",
+      "kind": "interch"
+    },
+    {
+      "name": "Card Fees",
+      "text": "Annual fees on premium cards",
+      "kind": "membership"
+    },
+    {
+      "name": "Net Interest Income",
+      "text": "Yield on balances members carry",
+      "kind": "cardint"
+    }
+  ],
+  "people": [
+    {
+      "name": "Stephen Squeri",
+      "role": "Chairman and chief executive",
+      "since": "2018",
+      "checked": "2026-12-29",
+      "source": "https://amex2020ir.q4web.com/governance-and-corporate-responsibility/executive-committee-and-directors/"
+    },
+    {
+      "name": "Christophe Le Caillec",
+      "role": "Finance chief",
+      "since": "2023",
+      "checked": "2026-12-29",
+      "source": "https://amex2020ir.q4web.com/governance-and-corporate-responsibility/executive-committee-and-directors/"
+    },
+    {
+      "name": "Monique Herena",
+      "role": "Head of people",
+      "since": "2019",
+      "checked": "2026-12-29",
+      "source": "https://amex2020ir.q4web.com/governance-and-corporate-responsibility/executive-committee-and-directors/"
+    },
+    {
+      "name": "Ravi Radhakrishnan",
+      "role": "Head of technology",
+      "checked": "2026-12-29",
+      "source": "https://amex2020ir.q4web.com/governance-and-corporate-responsibility/executive-committee-and-directors/"
+    },
+    {
+      "name": "Howard Grosfield",
+      "role": "Group president, U.S. consumer services",
+      "checked": "2026-12-29",
+      "source": "https://amex2020ir.q4web.com/governance-and-corporate-responsibility/executive-committee-and-directors/"
+    },
+    {
+      "name": "Raymond Joabar",
+      "role": "Group president, global commercial services",
+      "checked": "2026-12-29",
+      "source": "https://amex2020ir.q4web.com/governance-and-corporate-responsibility/executive-committee-and-directors/"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 1",
+      "text": "Platinum Card Hotel Credit Requires Two-Night Stays",
+      "outlet": "The Points Guy",
+      "url": "https://thepointsguy.com/credit-cards/biannual-credit-card-statement-credits",
+      "until": "2027-01-01"
+    },
+    {
+      "when": "2027",
+      "text": "Small Business Card With Fiserv’s Clover",
+      "outlet": "Business Wire",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-16-american-express-and-fiserv-expand-global-strategic-partnership-to-bring-increased-value-and-payments-capabilities-to-businesses",
+      "until": "2027-12-31"
+    }
+  ]
+}

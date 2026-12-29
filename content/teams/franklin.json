@@ -1,0 +1,184 @@
+{
+  "color": "#0d7c8c",
+  "tagline": "Named for Ben, led by three generations of Johnsons",
+  "summary": "Franklin Templeton is a global asset manager named after Benjamin Franklin. The founding Johnson family has led the firm for three generations.",
+  "business": "A yearly percentage of the money in its funds around the world.",
+  "website": "https://www.franklintempleton.com",
+  "founded": 1947,
+  "origin": "Rupert Johnson Sr.",
+  "knownFor": [
+    "Templeton",
+    "Global Investing",
+    "The Johnson Family"
+  ],
+  "rival": "invesco",
+  "inIndexSince": "1998",
+  "careers": {
+    "jobs": "https://careers.franklintempleton.com/us/en/search-results"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1947",
+      "title": "Founded in New York",
+      "text": "Rupert Johnson Sr. opens in New York and names the firm for a man who preached saving.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Franklin_Templeton"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "1957",
+      "title": "Charles Johnson Takes Over",
+      "text": "Charles Johnson takes over at 24, when the funds hold about $2.5 million. The firm moves to California in 1973.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Franklin_Templeton"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1992",
+      "title": "Acquires Templeton",
+      "text": "It buys Templeton, Galbraith & Hansberger, the fund company Sir John Templeton owned with partners, for a reported $913 million.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Franklin_Templeton"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2020",
+      "title": "Jenny Johnson Named Chief Executive",
+      "text": "Jenny Johnson, the founder’s granddaughter, becomes chief executive.",
+      "source": {
+        "name": "Franklin Templeton",
+        "url": "https://www.franklintempleton.com/corporate/profiles/jenny-johnson"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2020",
+      "title": "Acquires Legg Mason",
+      "text": "The $4.5 billion purchase roughly doubles the money it manages.",
+      "source": {
+        "name": "McKinsey",
+        "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-an-acquisition-invigorated-an-asset-management-leader"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Sir John Templeton",
+      "role": "Investor",
+      "text": "In 1939 he bought 100 shares of each New York Stock Exchange company selling for under a dollar, 104 in all, and made many times his money back.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Templeton"
+      }
+    },
+    {
+      "name": "Mark Mobius",
+      "role": "Emerging Markets",
+      "text": "Joined in 1987 at John Templeton’s request and ran one of the world’s first emerging market funds for decades.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mark_Mobius"
+      }
+    },
+    {
+      "name": "Charles Johnson",
+      "role": "Built the Firm",
+      "text": "Became president and chief executive in 1957, at 24, and retired as chairman in 2013. He is also an owner of the San Francisco Giants.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Franklin_Templeton"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Management Fees",
+      "text": "Basis points on assets under management",
+      "kind": "aum"
+    },
+    {
+      "name": "Alternatives",
+      "text": "Fees on private credit, real estate and secondaries",
+      "kind": "aum"
+    },
+    {
+      "name": "Distribution",
+      "text": "Sales and servicing fees on funds",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jenny Johnson",
+      "role": "Chief executive",
+      "since": "2020",
+      "checked": "2026-12-27",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000038777/000003877726000289/ben-20260930.htm"
+    },
+    {
+      "name": "Matthew Nicholls",
+      "role": "Co-president, finance chief and operations chief",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000038777/000003877726000289/ben-20260930.htm"
+    },
+    {
+      "name": "Penny Alexander",
+      "role": "Head of people",
+      "checked": "2026-12-27",
+      "source": "https://www.franklintempleton.com/profiles/penelope-stack-alexander"
+    },
+    {
+      "name": "Terrence Murphy",
+      "role": "Co-president and head of public markets",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000038777/000003877726000289/ben-20260930.htm"
+    },
+    {
+      "name": "Daniel Gamba",
+      "role": "Co-president and chief commercial officer",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000038777/000003877726000289/ben-20260930.htm"
+    },
+    {
+      "name": "Greg Johnson",
+      "role": "Executive chairman",
+      "since": "2020",
+      "checked": "2026-12-27",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000038777/000003877726000289/ben-20260930.htm"
+    }
+  ],
+  "plans": [
+    {
+      "when": "December 31",
+      "text": "Four Bond Businesses Join Into One $525 Billion Platform",
+      "outlet": "Family Wealth Report",
+      "url": "https://www.familywealthreport.com/archive/209635/whats-new-in-investments-funds-franklin-templeton",
+      "until": "2027-01-01"
+    },
+    {
+      "when": "January 8",
+      "text": "Raised Dividend of 34 Cents Is Paid",
+      "outlet": "Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261218550272/en/Franklin-Templeton-Inc.-Announces-Quarterly-Dividend",
+      "until": "2027-01-08"
+    },
+    {
+      "when": "February 2",
+      "text": "Annual Meeting Votes on 11 Directors",
+      "outlet": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/38777/000114036126049254/ny20081871x771_def14a.htm",
+      "until": "2027-02-02"
+    }
+  ]
+}

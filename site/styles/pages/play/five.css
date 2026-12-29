@@ -1,0 +1,254 @@
+/* Fantasy Five. */
+
+.court {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+  padding: 26px 0 30px;
+  position: relative;
+
+  @media (max-width: 760px) {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 12px 10px;
+    padding: 8px 0 22px;
+  }
+}
+
+.spot {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+
+  @media (max-width: 760px) {
+    grid-column: span 2;
+  }
+
+  &[style] .spot-button {
+    border-top: 4px solid var(--team-bright);
+  }
+
+  b {
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  small {
+    color: var(--ink-soft);
+  }
+
+  .crest {
+    @media (max-width: 760px) {
+      width: 52px;
+      height: 52px;
+    }
+  }
+}
+
+/* The outside spots sit lower, so the five stand in an arc. */
+.spot0,
+.spot4 {
+  @media (min-width: 761px) {
+    margin-top: 56px;
+  }
+}
+
+.spot1,
+.spot3 {
+  @media (min-width: 761px) {
+    margin-top: 20px;
+  }
+}
+
+/* On phones: two spots over three. */
+.spot0,
+.spot1 {
+  @media (max-width: 760px) {
+    grid-column: span 3;
+  }
+}
+
+.spot-button {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 9px;
+  width: 100%;
+  min-height: 190px;
+  padding: 16px 8px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  background: var(--surface-1);
+  text-align: center;
+  font-size: var(--text-lg);
+
+  @media (max-width: 760px) {
+    min-height: 164px;
+    padding: 12px 6px;
+  }
+}
+
+button.spot-button:hover {
+  border-color: var(--ink-faint);
+}
+
+.spot-name {
+  color: var(--ink-soft);
+  font-size: var(--text-sm);
+  font-weight: 650;
+}
+
+.spot-empty {
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  border: 2px dashed var(--line-strong);
+  border-radius: var(--radius-lg);
+  color: var(--ink-faint);
+
+  @media (max-width: 760px) {
+    width: 52px;
+    height: 52px;
+  }
+
+  svg {
+    width: 22px;
+  }
+}
+
+.spot-captain {
+  min-height: 32px;
+  padding: 0 12px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line-strong);
+  color: var(--ink-soft);
+  font-size: var(--text-sm);
+  font-weight: 650;
+  display: inline-grid;
+  place-items: center;
+
+  &.on {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #1a1100;
+  }
+}
+
+.lock-in {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface-1);
+
+  p {
+    flex: 1 1 260px;
+  }
+
+  .button {
+    margin: 0;
+  }
+
+  .button.primary {
+    flex: none;
+    min-width: 130px;
+  }
+}
+
+.week-score {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 26px;
+  text-align: center;
+  padding: 22px;
+  border-block: 1px solid var(--line);
+
+  @media (max-width: 760px) {
+    gap: 10px;
+    padding: 18px 0;
+  }
+
+  small {
+    display: block;
+    color: var(--ink-soft);
+    font-size: var(--text-md);
+    margin-bottom: 6px;
+  }
+
+  .display {
+    font-size: clamp(40px, 6vw, 72px);
+  }
+
+  > span {
+    color: var(--ink-soft);
+    font-size: var(--text-md);
+    max-width: 12ch;
+  }
+}
+
+.club-column {
+  b {
+    display: block;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+
+  small {
+    color: var(--ink-soft);
+    font-size: var(--text-sm);
+    line-height: 1.3;
+    display: block;
+  }
+}
+
+.score-column {
+  font-weight: 700;
+  font-size: var(--text-xl);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.how-five {
+  display: grid;
+  margin: 0 0 28px;
+  border-block: 1px solid var(--line);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  @media (max-width: 760px) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  > div:first-child {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  dt {
+    font-weight: 700;
+    color: var(--gold);
+    font-size: var(--text-md);
+  }
+
+  > div {
+    padding: 16px 22px 17px;
+    border-left: 1px solid var(--line);
+    padding-block: 12px 13px;
+
+    @media (max-width: 760px) {
+      padding: 10px 12px 10px 0;
+      border: 0;
+    }
+  }
+
+  dd {
+    margin: 5px 0 0;
+    font-size: var(--text-lg);
+    line-height: 1.4;
+    font-weight: 650;
+  }
+}

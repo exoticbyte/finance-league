@@ -1,0 +1,170 @@
+{
+  "color": "#0e2a5a",
+  "tagline": "Launched SPY, then stood Fearless Girl before the bull",
+  "summary": "State Street provides custody and administration for institutional investors, and manages the SPDR family of funds, including SPY, the first U.S. exchange-traded fund.",
+  "business": "Fees for safekeeping investors’ assets and keeping their records, plus fund fees.",
+  "website": "https://statestreet.com",
+  "founded": 1792,
+  "origin": "Founded in Boston as the Union Bank",
+  "knownFor": [
+    "SPY",
+    "Custody",
+    "Fearless Girl"
+  ],
+  "rival": "northern-trust",
+  "inIndexSince": "2003",
+  "careers": {
+    "jobs": "https://careers.statestreet.com/global/en",
+    "students": "https://careers.statestreet.com/global/en/state-street-early-careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1792",
+      "title": "Founded as the Union Bank",
+      "text": "Union Bank, the start of today’s State Street, receives its charter from Massachusetts Governor John Hancock at a time when Boston is a thriving port.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/State_Street_Corporation"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1924",
+      "title": "Becomes Custodian of the First Mutual Fund",
+      "text": "It becomes custodian of the Massachusetts Investors Trust, the first modern mutual fund in the country. Looking after other people’s funds becomes the business.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/State_Street_Corporation"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1993",
+      "title": "Launches SPY",
+      "text": "With the American Stock Exchange, it launches the first U.S. exchange-traded fund, a single share that holds the whole S&P 500. In 2024 the fund passes $500 billion.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/SPDR_S%26P_500_ETF_Trust"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2017",
+      "title": "Installs the Fearless Girl Statue",
+      "text": "It places a bronze statue of a girl facing down the Wall Street bull, the night before International Women’s Day.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fearless_Girl"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Ron O’Hanley",
+      "role": "Chairman and Chief Executive",
+      "text": "Joined State Street in 2015 from Fidelity, where he was president of asset management and corporate services.",
+      "source": {
+        "name": "Federal Reserve Bank of Boston",
+        "url": "https://www.bostonfed.org/people/bank/ronald-o-hanley.aspx"
+      }
+    },
+    {
+      "name": "Marsh Carter",
+      "role": "Chief Executive, 1992 to 2001",
+      "text": "Served two years in Vietnam as a Marine, then built his career at Chase. He left in 1991 to become State Street’s president and operations chief.",
+      "source": {
+        "name": "Chase Alumni Association",
+        "url": "https://www.chasealum.org/article.html?aid=131"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Servicing Fees",
+      "text": "Custody and administration on client assets",
+      "kind": "custody"
+    },
+    {
+      "name": "Management Fees",
+      "text": "Basis points on SPDR funds and mandates",
+      "kind": "aum"
+    },
+    {
+      "name": "FX and Securities Finance",
+      "text": "Trading and lending for institutions",
+      "kind": "trading"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ron O’Hanley",
+      "role": "Chairman and chief executive",
+      "checked": "2026-12-28",
+      "source": "https://www.businesswire.com/news/home/20260914029042/en/"
+    },
+    {
+      "name": "John Woods",
+      "role": "Finance chief",
+      "since": "2025",
+      "checked": "2026-12-28",
+      "source": "https://www.statestreet.com/us/en/about/our-people/leadership/john-woods"
+    },
+    {
+      "name": "Ann Fogarty",
+      "role": "Operations chief",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.businesswire.com/news/home/20260914029042/en/"
+    },
+    {
+      "name": "Kathy Horgan",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://www.statestreet.com/us/en/about/our-people/leadership/kathryn-m-horgan"
+    },
+    {
+      "name": "Andrew Zitney",
+      "role": "Head of technology",
+      "checked": "2026-12-28",
+      "source": "https://www.statestreet.com/us/en/about/our-people/leadership"
+    },
+    {
+      "name": "Mostapha Tahiri",
+      "role": "President, State Street Alpha",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.businesswire.com/news/home/20260914029042/en/"
+    },
+    {
+      "name": "Yie-Hsin Hung",
+      "role": "Chief executive, State Street Investment Management",
+      "checked": "2026-12-28",
+      "source": "https://www.statestreet.com/us/en/about/our-people/leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 14",
+      "text": "Quarterly Dividend of 92 Cents Is Paid",
+      "outlet": "Business Wire via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/state-street-corporation-declares-common-220000692.html",
+      "until": "2027-01-14"
+    },
+    {
+      "when": "First Quarter of 2027",
+      "text": "Custody Services Start in Saudi Arabia",
+      "outlet": "ETF Express",
+      "url": "https://etfexpress.com/2026/12/23/state-street-targets-saudi-wealth-market-with-plans-to-expand-etf-range",
+      "until": "2027-03-31"
+    },
+    {
+      "when": "2027",
+      "text": "Closing the Santander CACEIS Latin America Deal",
+      "outlet": "Markets Media",
+      "url": "https://www.marketsmedia.com/state-street-to-expand-securities-services-in-latin-america/",
+      "until": "2027-12-31"
+    }
+  ]
+}

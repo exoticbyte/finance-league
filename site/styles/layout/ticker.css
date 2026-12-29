@@ -1,0 +1,108 @@
+/* The moving strip of results under the header. */
+
+.ticker {
+  position: relative;
+  height: 40px;
+  overflow: hidden;
+  border-top: 1px solid var(--line);
+  background: var(--surface-1);
+
+  &.off .ticker-track,
+  &:focus-within .ticker-track,
+  &:hover .ticker-track {
+    animation-play-state: paused;
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 0 18px;
+    border-right: 1px solid var(--line);
+    font-size: var(--text-sm);
+    white-space: nowrap;
+  }
+
+  a:hover b {
+    text-decoration: underline;
+  }
+
+  b {
+    font-weight: 700;
+  }
+
+  span {
+    color: var(--ink-soft);
+  }
+
+  &.off .play-shape {
+    display: block;
+  }
+
+  &.off .pause-shape {
+    display: none;
+  }
+}
+
+.ticker-pause {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 44px;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background: var(--surface-1);
+  border-left: 1px solid var(--line);
+  color: var(--ink-soft);
+
+  &:hover {
+    color: var(--ink);
+  }
+
+  svg {
+    width: 14px;
+    height: 14px;
+    fill: none;
+  }
+
+  .play-shape {
+    display: none;
+  }
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  height: 100%;
+  animation: ticker var(--dur, 300s) linear infinite;
+  padding-left: 78px;
+
+  @media (max-width: 760px) {
+    padding-left: 66px;
+  }
+
+  > div {
+    display: flex;
+  }
+}
+
+.ticker-label {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  display: grid;
+  place-items: center;
+  padding: 0 14px 0 16px;
+  background: var(--surface-1);
+  border-right: 1px solid var(--line);
+  font-weight: 700;
+  font-size: var(--text-xs);
+  z-index: 1;
+
+  @media (max-width: 760px) {
+    padding: 0 10px;
+    font-size: var(--text-xs);
+  }
+}

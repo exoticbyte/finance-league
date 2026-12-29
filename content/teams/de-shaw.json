@@ -1,0 +1,165 @@
+{
+  "color": "#6a1b9a",
+  "tagline": "Jeff Bezos worked here before Amazon",
+  "summary": "D. E. Shaw is a quantitative investment firm founded by a computer science professor. Jeff Bezos worked there before founding Amazon.",
+  "business": "Fees and a share of profits from strategies built on mathematics and computing.",
+  "website": "https://www.deshaw.com",
+  "founded": 1988,
+  "origin": "David Shaw",
+  "knownFor": [
+    "Computational Finance",
+    "Math Talent",
+    "Quant Pioneer"
+  ],
+  "rival": "renaissance",
+  "code": "DESH",
+  "careers": {
+    "jobs": "https://www.deshaw.com/careers/choose-your-path"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1988",
+      "title": "Founded by a Computer Science Professor",
+      "text": "David Shaw, a computer science professor at Columbia, opens with $28 million over a bookshop near Union Square and hires mathematicians instead of traders.",
+      "isDefining": true,
+      "source": {
+        "name": "Money Crashers",
+        "url": "https://www.moneycrashers.com/largest-hedge-fund-firms/"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1994",
+      "title": "Jeff Bezos Leaves to Start Amazon",
+      "text": "Jeff Bezos, the firm’s youngest senior vice president, studies business ideas for the new internet. He leaves to sell books on it.",
+      "source": {
+        "name": "Quantum Zeitgeist",
+        "url": "https://quantumzeitgeist.com/david-e-shaw/"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2001",
+      "title": "David Shaw Steps Back",
+      "text": "Shaw stops running the firm day to day and turns to research in computational biochemistry. A committee of six senior managers takes over.",
+      "source": {
+        "name": "Quartr",
+        "url": "https://quartr.com/insights/company-research/de-shaw-and-co-inside-the-quiet-giant-of-quant-finance"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2010",
+      "title": "Cuts 10% of Staff",
+      "text": "After investors pull money out, it lets go of about 150 people, a tenth of its staff. Assets have fallen from more than $30 billion in 2008 to $21 billion.",
+      "source": {
+        "name": "Institutional Investor",
+        "url": "https://www.institutionalinvestor.com/article/2btggevfgxo9ak4t5uxvk/portfolio/hard-times-for-d-e-shaw"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "David Shaw",
+      "role": "Founder",
+      "text": "A former Columbia computer science professor who ran the firm until 2001, then turned to D. E. Shaw Research.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/D._E._Shaw_%26_Co."
+      }
+    },
+    {
+      "name": "Jeff Bezos",
+      "role": "Employee, 1990 to 1994",
+      "text": "Became a senior vice president by 30. He and his then-wife, MacKenzie Scott, left the firm in 1994 to start Amazon.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+      }
+    },
+    {
+      "name": "Anne Dinning",
+      "role": "Chair of the Executive Committee",
+      "text": "Joined in 1990 as a quantitative researcher and now chairs the committee that leads the firm.",
+      "source": {
+        "name": "D. E. Shaw",
+        "url": "https://www.deshaw.com/who-we-are/leadership"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Performance Fees",
+      "text": "A share of returns, among the highest charged",
+      "kind": "perf"
+    },
+    {
+      "name": "Management Fees",
+      "text": "A percentage of client assets",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Anne Dinning",
+      "role": "Chair of the executive committee",
+      "checked": "2026-12-29",
+      "source": "https://www.deshaw.com/who-we-are/leadership"
+    },
+    {
+      "name": "Eddie Fishman",
+      "role": "Operations chief, also in charge of people",
+      "since": "2010",
+      "checked": "2026-12-29",
+      "source": "https://www.deshaw.com/who-we-are/leadership"
+    },
+    {
+      "name": "Max Stone",
+      "role": "Executive committee member and risk committee chair",
+      "checked": "2026-12-29",
+      "source": "https://www.deshaw.com/who-we-are/leadership"
+    },
+    {
+      "name": "Alexis Halaby",
+      "role": "Executive committee member",
+      "checked": "2026-12-29",
+      "source": "https://www.deshaw.com/who-we-are/leadership"
+    },
+    {
+      "name": "Edwin Jager",
+      "role": "Executive committee member",
+      "since": "2024",
+      "checked": "2026-12-29",
+      "source": "https://www.deshaw.com/who-we-are/leadership"
+    },
+    {
+      "name": "Anoop Prasad",
+      "role": "Global head of systematic equities",
+      "checked": "2026-12-29",
+      "source": "https://www.deshaw.com/who-we-are/leadership"
+    },
+    {
+      "name": "Adam Deaton",
+      "role": "Head of systematic futures",
+      "checked": "2026-12-29",
+      "source": "https://www.deshaw.com/who-we-are/leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 1",
+      "text": "Investors Need Four Years to Exit Main Fund",
+      "outlet": "Hedgeweek",
+      "url": "https://hedgeweek.com/news/de-shaw-extends-redemption-timelines-shutters-funds",
+      "until": "2027-01-31"
+    },
+    {
+      "when": "January 2027",
+      "text": "Staff-Only Investment Fund Launches",
+      "outlet": "Hedgeweek",
+      "url": "https://hedgeweek.com/news/de-shaw-assets-hit-125bn-as-quant-giant-expands-ai-capabilities-and-launches-new-funds",
+      "until": "2027-01-31"
+    }
+  ]
+}

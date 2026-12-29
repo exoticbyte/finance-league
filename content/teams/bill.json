@@ -1,0 +1,149 @@
+{
+  "color": "#e8384f",
+  "tagline": "Paying small businesses’ bills since 2006",
+  "summary": "BILL provides bill payment, invoicing and expense software for small and mid-sized businesses.",
+  "business": "Fees when small businesses pay bills and use its cards, plus software subscriptions.",
+  "website": "https://www.bill.com",
+  "founded": 2006,
+  "origin": "René Lacerte",
+  "knownFor": [
+    "Paying Bills",
+    "Divvy Cards",
+    "Small Business"
+  ],
+  "rival": "block",
+  "revenueNote": "BILL now takes card rewards out of its revenue. Every quarter here is counted the new way.",
+  "careers": {
+    "jobs": "https://www.bill.com/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "2006",
+      "title": "Founded in Palo Alto",
+      "text": "René Lacerte starts it in Palo Alto. His parents ran their own businesses, and he grew up hearing about the frustration of managing bills and payments.",
+      "isDefining": true,
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2014/06/17/disruptors-in-2014-billcom.html"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2019",
+      "title": "Goes Public",
+      "text": "It goes public on the New York Stock Exchange in December 2019.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bill.com"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2021",
+      "title": "Acquires Divvy",
+      "text": "The purchase of a Utah maker of company cards for about $2.5 billion lets customers control spending before the bill arrives.",
+      "source": {
+        "name": "Private Equity Professional",
+        "url": "https://peprofessional.com/2026/11/tpg-and-corpay-reunite-for-a-6-0-billion-bid-for-bill/"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2026",
+      "title": "Agrees to a $6 Billion Sale",
+      "text": "TPG and Corpay agree to buy it for $63.25 a share, about $6 billion.",
+      "source": {
+        "name": "Payments Dive",
+        "url": "https://www.paymentsdive.com/news/corpay-dropped-higher-bill-bid/886526/"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "René Lacerte",
+      "role": "Founder and Chief Executive",
+      "text": "Co-founded and led PayCycle, an online payroll company, before starting BILL.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bill.com"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Transaction Fees",
+      "text": "Take on payments, cards and foreign exchange",
+      "kind": "takerate"
+    },
+    {
+      "name": "Subscriptions",
+      "text": "Monthly fees from businesses and accounting firms",
+      "kind": "software"
+    },
+    {
+      "name": "Float Revenue",
+      "text": "Interest on customer funds in transit",
+      "kind": "float"
+    }
+  ],
+  "people": [
+    {
+      "name": "René Lacerte",
+      "role": "Founder and chief executive",
+      "checked": "2026-12-28",
+      "source": "https://www.bill.com/leadership"
+    },
+    {
+      "name": "Rohini Jain",
+      "role": "Finance chief",
+      "since": "2025",
+      "checked": "2026-12-28",
+      "source": "https://www.bill.com/leadership"
+    },
+    {
+      "name": "Bobbie Grafeld",
+      "role": "Head of people",
+      "since": "2024",
+      "checked": "2026-12-28",
+      "source": "https://www.bill.com/leadership/bobbie-grafeld"
+    },
+    {
+      "name": "Michael Cieri",
+      "role": "Product chief",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.bill.com/leadership"
+    },
+    {
+      "name": "Eric Chan",
+      "role": "Head of technology",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.bill.com/leadership"
+    },
+    {
+      "name": "John Rettig",
+      "role": "Chief strategy and transformation officer",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.bill.com/leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "First Half of 2027",
+      "text": "Shareholder Vote on the Sale",
+      "outlet": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001786352/000119312526502188/d194889dprem14a.htm",
+      "until": "2027-06-30"
+    },
+    {
+      "when": "First Half of 2027",
+      "text": "Sale to TPG and Corpay at $63.25 a Share",
+      "outlet": "BILL",
+      "url": "https://investor.bill.com/news/news-details/2026/BILL-Agrees-to-be-Acquired-by-TPG-in-Partnership-with-Corpay/default.aspx",
+      "until": "2027-06-30"
+    }
+  ]
+}

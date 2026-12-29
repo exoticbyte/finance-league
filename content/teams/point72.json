@@ -1,0 +1,151 @@
+{
+  "color": "#c99a12",
+  "tagline": "Steve Cohen’s restart after SAC Capital",
+  "summary": "Point72 is a multi-strategy hedge fund firm led by Steve Cohen, who owns the New York Mets. His previous firm, SAC Capital, closed after pleading guilty to insider trading.",
+  "business": "Fees and a share of the profits its trading teams earn for investors.",
+  "website": "https://www.point72.com",
+  "founded": 2014,
+  "origin": "Steve Cohen",
+  "knownFor": [
+    "Stock Picking",
+    "Point72 Academy",
+    "Multi-Strategy"
+  ],
+  "rival": "millennium",
+  "code": "P72",
+  "careers": {
+    "jobs": "https://careers.point72.com/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1992",
+      "title": "Steve Cohen Founds SAC Capital",
+      "text": "Steve Cohen founds SAC Capital, which starts trading with $25 million.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S.A.C._Capital_Advisors"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2013",
+      "title": "SAC Pleads Guilty to Insider Trading",
+      "text": "SAC pleads guilty to insider trading, with penalties of $1.8 billion in all. Eight former employees are convicted or plead guilty, though three of those cases are later dropped.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S.A.C._Capital_Advisors"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2014",
+      "title": "Restarts as Point72",
+      "text": "Cohen starts over with a new name. Under a deal with regulators, the firm cannot manage outside money at first.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Point72_Asset_Management"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2015",
+      "title": "Launches the Point72 Academy",
+      "text": "It opens a program that trains college students to become investment analysts.",
+      "source": {
+        "name": "Point72",
+        "url": "https://point72.com/what-we-do/"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2018",
+      "title": "Reopens to Outside Investors",
+      "text": "A two-year ban ends and outside investors return with billions.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Point72_Asset_Management"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Steve Cohen",
+      "role": "Founder",
+      "text": "Learned to take risks by playing poker in high school in Great Neck, New York. Bought the New York Mets in 2020.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Performance Fees",
+      "text": "A share of trading profits",
+      "kind": "perf"
+    },
+    {
+      "name": "Pass-Through Expenses",
+      "text": "Investors cover the cost of running the platform",
+      "kind": "passthru"
+    }
+  ],
+  "people": [
+    {
+      "name": "Steve Cohen",
+      "role": "Founder, chairman and chief executive",
+      "checked": "2026-12-28",
+      "source": "https://point72.com/leadership/"
+    },
+    {
+      "name": "Harry Schwefel",
+      "role": "President and co-chief investment officer",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://point72.com/blog/point72-establishes-executive-committee-to-support-continued-growth/"
+    },
+    {
+      "name": "Vincent Tortorella",
+      "role": "Operations chief",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://point72.com/blog/point72-establishes-executive-committee-to-support-continued-growth/"
+    },
+    {
+      "name": "Jennifer Cohen",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://point72.com/leadership/"
+    },
+    {
+      "name": "Gavin O’Connor",
+      "role": "Executive vice president, strategy, risk and technology",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://point72.com/blog/point72-establishes-executive-committee-to-support-continued-growth/"
+    },
+    {
+      "name": "Michael Sullivan",
+      "role": "Chief of staff and head of external affairs",
+      "checked": "2026-12-28",
+      "source": "https://point72.com/blog/point72-establishes-executive-committee-to-support-continued-growth/"
+    },
+    {
+      "name": "Ilya Gaysinskiy",
+      "role": "Head of technology",
+      "checked": "2026-12-28",
+      "source": "https://point72.com/leadership/"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Year-End",
+      "text": "2026 Return, Up 11.2% Through November",
+      "outlet": "Hedgeweek",
+      "url": "https://hedgeweek.com/news/point72-millennium-and-citadel-post-gains-amid-november-market-selloff",
+      "until": "2027-01-20"
+    }
+  ]
+}

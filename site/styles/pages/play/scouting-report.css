@@ -1,0 +1,173 @@
+/* A record of calls, made to be shared. */
+
+.report-calls {
+  p b {
+    display: inline-block;
+    margin-right: 7px;
+    color: var(--gold);
+    font-weight: 650;
+  }
+
+  li {
+    display: grid;
+    grid-template-columns: 38px minmax(0, 1fr) auto 44px;
+    gap: 14px;
+    align-items: start;
+    padding: 13px 0;
+    border-top: 1px solid var(--line);
+
+    @media (max-width: 760px) {
+      grid-template-columns: 34px minmax(0, 1fr) auto;
+    }
+  }
+
+  small {
+    display: block;
+    color: var(--ink-soft);
+    font-size: var(--text-sm);
+  }
+
+  p {
+    margin-top: 5px;
+    font-size: var(--text-md);
+    line-height: 1.45;
+  }
+
+  time {
+    color: var(--ink-soft);
+    font-size: var(--text-sm);
+
+    @media (max-width: 760px) {
+      grid-column: 2;
+      grid-row: 2;
+    }
+  }
+
+  em {
+    font-style: normal;
+    font-weight: 700;
+    text-align: right;
+  }
+}
+
+.report {
+  padding: 26px 28px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface-1);
+
+  @media (max-width: 760px) {
+    padding: 18px 16px;
+  }
+
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+    align-items: center;
+  }
+
+  header > div:first-child {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+  }
+
+  header .club-crest {
+    width: 54px;
+    height: 63px;
+  }
+
+  h2 {
+    font-size: var(--text-7xl);
+    line-height: 1;
+  }
+
+  #report-role {
+    margin-top: 7px;
+    padding: 5px 9px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    background: none;
+    color: inherit;
+    font: inherit;
+    font-size: var(--text-md);
+    width: 230px;
+  }
+
+  dl > div {
+    padding: 13px 0;
+  }
+
+  dd {
+    font-size: var(--text-6xl);
+  }
+
+  dt {
+    color: var(--ink-soft);
+    font-size: var(--text-sm);
+  }
+
+  dl {
+    display: grid;
+    margin: 22px 0;
+    border-block: 1px solid var(--line);
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+
+    @media (max-width: 760px) {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+  }
+}
+
+.report-date {
+  display: grid;
+  justify-items: end;
+  gap: 2px;
+
+  @media (max-width: 760px) {
+    justify-items: start;
+  }
+
+  small {
+    color: var(--ink-soft);
+  }
+
+  .button {
+    margin: 8px 0 0;
+  }
+}
+
+.report-conferences {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 11px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    font-size: var(--text-md);
+  }
+
+  svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: var(--division);
+    stroke-width: 1.8;
+  }
+
+  b {
+    font-weight: 650;
+  }
+
+  span {
+    color: var(--ink-soft);
+  }
+}

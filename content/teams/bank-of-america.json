@@ -1,0 +1,179 @@
+{
+  "color": "#0c2a6e",
+  "tagline": "A. P. Giannini lent to the immigrants other banks turned away",
+  "summary": "Bank of America operates consumer banking, commercial banking and global markets businesses, and serves wealth clients through Merrill. It was founded in San Francisco to serve immigrants.",
+  "business": "Interest on loans and cards, plus fees from Merrill wealth management and its trading desks.",
+  "website": "https://www.bankofamerica.com",
+  "founded": 1904,
+  "origin": "A. P. Giannini, as the Bank of Italy",
+  "knownFor": [
+    "Merrill Lynch",
+    "BankAmericard",
+    "Charlotte"
+  ],
+  "rival": "jpmorgan",
+  "inIndexSince": "1976",
+  "careers": {
+    "jobs": "https://careers.bankofamerica.com/en-us",
+    "students": "https://careers.bankofamerica.com/en-us/students/job-search"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1904",
+      "title": "Founded as the Bank of Italy",
+      "text": "A. P. Giannini opens in San Francisco for the immigrants other banks turn away, making small loans to fishermen, grocers and laborers.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bank_of_America"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "1906",
+      "title": "Reopens After the San Francisco Earthquake",
+      "text": "After the earthquake Giannini gets the bank’s cash out of the burning city hidden in a garbage wagon, then starts lending again from a plank laid across two barrels in the street.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amadeo_Giannini"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1930",
+      "title": "Renamed Bank of America",
+      "text": "The Bank of Italy becomes Bank of America. Giannini is building something new in U.S. banking: branches across an entire state.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bank_of_America"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1998",
+      "title": "Acquired by NationsBank",
+      "text": "NationsBank of North Carolina buys BankAmerica, keeps the better-known name and moves the headquarters to Charlotte.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bank_of_America"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2009",
+      "title": "Acquires Merrill Lynch",
+      "text": "The deal is struck the same weekend Lehman Brothers fails and closes on January 1. It brings Wall Street’s largest force of brokers, and years of losses to work through.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bank_of_America"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "A. P. Giannini",
+      "role": "Founder",
+      "text": "Dropped out of college in 1885 to work as a produce broker, then built a bank for people the established banks often did not serve.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amadeo_Giannini"
+      }
+    },
+    {
+      "name": "Hugh McColl",
+      "role": "Built NationsBank",
+      "text": "A former Marine who turned a North Carolina bank into the buyer of one rival after another.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hugh_McColl"
+      }
+    },
+    {
+      "name": "Brian Moynihan",
+      "role": "Chief Executive Since 2010",
+      "text": "Took over in 2010 after Ken Lewis stepped down. Warren Buffett invested $5 billion in the bank on his watch.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brian_Moynihan"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Net Interest Income",
+      "text": "The spread on mortgages, cards and commercial loans",
+      "kind": "nii"
+    },
+    {
+      "name": "Merrill and Private Bank",
+      "text": "Asset-based fees on client portfolios",
+      "kind": "aum"
+    },
+    {
+      "name": "Global Markets",
+      "text": "Sales, trading and underwriting",
+      "kind": "trading"
+    }
+  ],
+  "people": [
+    {
+      "name": "Brian Moynihan",
+      "role": "Chair and chief executive",
+      "since": "2010",
+      "checked": "2026-12-28",
+      "source": "https://newsroom.bankofamerica.com/content/newsroom/executive-bios.html"
+    },
+    {
+      "name": "Alastair Borthwick",
+      "role": "Finance chief",
+      "since": "2021",
+      "checked": "2026-12-28",
+      "source": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2025/09/bank-of-america-announces-senior-leadership-changes.html"
+    },
+    {
+      "name": "Dean Athanasia",
+      "role": "Co-president",
+      "since": "2025",
+      "checked": "2026-12-28",
+      "source": "https://newsroom.bankofamerica.com/content/newsroom/executive-bios.html"
+    },
+    {
+      "name": "Jim DeMare",
+      "role": "Co-president",
+      "since": "2025",
+      "checked": "2026-12-28",
+      "source": "https://newsroom.bankofamerica.com/content/newsroom/executive-bios.html"
+    },
+    {
+      "name": "Sheri Bronstein",
+      "role": "Head of people",
+      "since": "2015",
+      "checked": "2026-12-28",
+      "source": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm"
+    },
+    {
+      "name": "Hari Gopalkrishnan",
+      "role": "Head of technology",
+      "since": "2025",
+      "checked": "2026-12-28",
+      "source": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm"
+    }
+  ],
+  "plans": [
+    {
+      "when": "First Half of 2027",
+      "text": "Shared Dollar Stablecoin With Wells Fargo and Others",
+      "outlet": "Banking Dive",
+      "url": "https://www.bankingdive.com/news/bofa-wells-fargo-citi-back-upcoming-stablecoin-goldman-pnc-capital-one/829318/",
+      "until": "2027-06-30"
+    },
+    {
+      "when": "2027",
+      "text": "More In-Person Scam Classes and Quarterly Webinars",
+      "outlet": "Payments Dive",
+      "url": "https://www.paymentsdive.com/news/bofa-sharpens-scam-fighting-strategy/886598/",
+      "until": "2027-05-31"
+    }
+  ]
+}

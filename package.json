@@ -1,0 +1,37 @@
+{
+  "name": "finance-league",
+  "version": "1.0.0",
+  "description": "Finance companies ranked like sports teams. Python and SQL do the numbers, plain JavaScript draws the site.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "data": "node tools/python.mjs pipeline/pipeline.py && node tools/python.mjs pipeline/site_data.py",
+    "build": "node tools/build.mjs",
+    "dev": "npm run data && node tools/build.mjs --serve",
+    "format": "prettier --write .",
+    "lint": "prettier --check . && eslint . && stylelint \"site/styles/**/*.css\"",
+    "lint:python": "ruff check . && ruff format --check .",
+    "test": "npm run test:python && npm run test:unit && npm run test:database && npm run test:browser",
+    "test:python": "node tools/python.mjs -m unittest discover -s pipeline/tests -t pipeline",
+    "test:unit": "node --test --import ./tests/unit/browser.js \"tests/unit/*.test.js\"",
+    "test:database": "node --test \"tests/database/*.test.js\"",
+    "test:browser": "playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@electric-sql/pglite": "^0.6.4",
+    "@eslint/js": "^10.0.1",
+    "@fontsource-variable/special-gothic": "^5.3.1",
+    "@playwright/test": "^1.66.1",
+    "@supabase/auth-js": "^2.121.0",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
+    "stylelint": "^18.3.0",
+    "stylelint-config-standard": "^41.1.0"
+  }
+}

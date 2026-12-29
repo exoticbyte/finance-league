@@ -1,0 +1,209 @@
+{
+  "color": "#0f3157",
+  "tagline": "Bought the debt Drexel left behind",
+  "summary": "Apollo invests in private credit and private equity. Most of its assets are now in lending, funded in large part by its retirement services business, Athene.",
+  "business": "Investing the savings behind Athene’s annuities, plus fees on the funds it manages.",
+  "website": "https://www.apollo.com",
+  "founded": 1990,
+  "origin": "Leon Black, Marc Rowan and Josh Harris",
+  "knownFor": [
+    "Athene",
+    "Distressed Debt",
+    "Private Credit"
+  ],
+  "rival": "ares",
+  "inIndexSince": "2024",
+  "revenueNote": "Apollo’s revenue includes gains and losses on the investments behind its annuities, so it swings far more than its fees do.",
+  "careers": {
+    "jobs": "https://careersatapollo.apollo.com/careers/SearchJobs/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1990",
+      "title": "Founded After the Fall of Drexel",
+      "text": "Leon Black, Marc Rowan, Josh Harris and Michael Gross, all former bankers at the failed Drexel Burnham Lambert, start Apollo. It buys distressed debt as a way to take control of companies.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apollo_Global_Management"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2009",
+      "title": "Launches the Insurer Athene",
+      "text": "Apollo co-founds Athene, a life insurance company that provides fixed annuities.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apollo_Global_Management"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2011",
+      "title": "Goes Public",
+      "text": "Apollo goes public on March 29, 2011, raising about $565 million at $19 a share.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apollo_Global_Management"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2021",
+      "title": "Marc Rowan Replaces Leon Black",
+      "text": "He gives up his posts after a review of his ties to Jeffrey Epstein. Rowan becomes chief executive.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1411494/000141149422000014/apo-20211231.htm"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2022",
+      "title": "Merges With Athene",
+      "text": "The merger with Athene, its retirement services business, closes on January 1.",
+      "isDefining": true,
+      "source": {
+        "name": "SEC Filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868123000007/apo-20221231.htm"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2024",
+      "title": "Joins the S&P 500",
+      "text": "It joins the index in December.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Marc Rowan",
+      "role": "Co-Founder and Chief Executive",
+      "text": "Started the firm in 1990 with Leon Black and Josh Harris, and has been chief executive since 2021.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marc_Rowan"
+      }
+    },
+    {
+      "name": "Josh Harris",
+      "role": "Co-Founder",
+      "text": "Left in 2022 and is managing partner of the Washington Commanders, the Philadelphia 76ers and the New Jersey Devils.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Josh_Harris_(businessman)"
+      }
+    },
+    {
+      "name": "Leon Black",
+      "role": "Co-Founder",
+      "text": "Ran mergers at Drexel before starting the firm, and stepped down as chairman and chief executive in 2021.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apollo_Global_Management"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Spread-Related Earnings",
+      "text": "What Athene earns above what it owes policyholders",
+      "kind": "annuity"
+    },
+    {
+      "name": "Management Fees",
+      "text": "A percentage of assets, mostly credit",
+      "kind": "aum"
+    },
+    {
+      "name": "Performance Fees",
+      "text": "Carried interest on private equity",
+      "kind": "carry"
+    }
+  ],
+  "people": [
+    {
+      "name": "Marc Rowan",
+      "role": "Chairman, chief executive and co-founder",
+      "checked": "2026-12-28",
+      "source": "https://ir.apollo.com/corporate-governance/board-executive-officers?position=executive"
+    },
+    {
+      "name": "Martin Kelly",
+      "role": "Finance chief",
+      "checked": "2026-12-28",
+      "source": "https://ir.apollo.com/corporate-governance/board-executive-officers?position=executive"
+    },
+    {
+      "name": "Jim Zelter",
+      "role": "President",
+      "since": "2025",
+      "checked": "2026-12-28",
+      "source": "https://ir.apollo.com/corporate-governance/board-executive-officers?position=executive"
+    },
+    {
+      "name": "Matthew Breitfelder",
+      "role": "Global head of people",
+      "checked": "2026-12-28",
+      "source": "https://apollo.com/about-apollo/our-people/matt-breitfelder"
+    },
+    {
+      "name": "Scott Kleinman",
+      "role": "Co-president, asset management, and vice chair of Apollo from January 2027",
+      "since": "2018",
+      "checked": "2026-12-28",
+      "source": "https://www.apollo.com/insights-news/pressreleases/2026/12/apollo-announces-leadership-appointments-reinforcing-continuity-under-ceo-marc-rowan-and-president-james-zelter-as-firm-enters-next-phase-of-growth-3418126"
+    },
+    {
+      "name": "John Zito",
+      "role": "Co-president, asset management, and its chief executive from January 2027",
+      "checked": "2026-12-28",
+      "source": "https://www.apollo.com/insights-news/pressreleases/2026/12/apollo-announces-leadership-appointments-reinforcing-continuity-under-ceo-marc-rowan-and-president-james-zelter-as-firm-enters-next-phase-of-growth-3418126"
+    },
+    {
+      "name": "Grant Kvalheim",
+      "role": "Chief executive, Athene",
+      "checked": "2026-12-28",
+      "source": "https://ir.apollo.com/corporate-governance/board-executive-officers?position=executive"
+    }
+  ],
+  "moves": [
+    {
+      "date": "2026-12-09",
+      "kind": "up",
+      "name": "John Zito",
+      "role": "Chief executive, asset management",
+      "detail": "Scott Kleinman, the other co-president, becomes vice chair the same day",
+      "source": "https://www.apollo.com/insights-news/pressreleases/2026/12/apollo-announces-leadership-appointments-reinforcing-continuity-under-ceo-marc-rowan-and-president-james-zelter-as-firm-enters-next-phase-of-growth-3418126",
+      "starts": "2027-01-01"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 1",
+      "text": "John Zito Becomes Asset Management Chief",
+      "outlet": "Apollo",
+      "url": "https://www.apollo.com/insights-news/pressreleases/2026/12/apollo-announces-leadership-appointments-reinforcing-continuity-under-ceo-marc-rowan-and-president-james-zelter-as-firm-enters-next-phase-of-growth-3418126",
+      "until": "2027-01-01"
+    },
+    {
+      "when": "In Talks",
+      "text": "Refinancing Chelsea’s £1.6 Billion Debt",
+      "outlet": "Bloomberg via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apollo-nears-deal-become-chelsea-120125284.html",
+      "until": "2027-03-23"
+    },
+    {
+      "when": "First Half of 2027",
+      "text": "Closing the Silicon Ranch Deal",
+      "outlet": "GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425887/0/en/apollo-funds-to-acquire-strategic-minority-interest-in-silicon-ranch-a-leading-us-independent-power-producer.html",
+      "until": "2027-06-30"
+    }
+  ]
+}

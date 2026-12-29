@@ -1,0 +1,168 @@
+{
+  "color": "#1d9f8a",
+  "tagline": "Heartland, TSYS and Worldpay under one roof",
+  "summary": "Global Payments provides payment processing and software to merchants. It has expanded mainly through acquisitions, the largest being Worldpay.",
+  "business": "Fees for handling card payments for merchants, in stores and online.",
+  "website": "https://www.globalpayments.com",
+  "founded": 1967,
+  "origin": "Spun out of National Data Corporation",
+  "knownFor": [
+    "Merchant Processing",
+    "Heartland",
+    "Worldpay"
+  ],
+  "rival": "fiserv",
+  "inIndexSince": "2016",
+  "revenueNote": "Global Payments bought Worldpay in January 2026, which drives most of its 2026 growth.",
+  "careers": {
+    "jobs": "https://jobs.globalpayments.com/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1967",
+      "title": "Begins Inside National Data Corporation",
+      "text": "Its parent, National Data Corporation, opens in Atlanta. By 1987 it handles more payments than any other processor in the world.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/National_Data_Corporation"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2001",
+      "title": "Spun Off as Global Payments",
+      "text": "The payments business becomes a company of its own.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Global_Payments"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2016",
+      "title": "Acquires Heartland",
+      "text": "The $4 billion purchase brings hundreds of thousands of small merchants.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001123360/000112336016000094/gpn20160531-10k.htm"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2019",
+      "title": "Merges With TSYS",
+      "text": "A merger with a neighbor from Columbus, Georgia, that processes cards for the banks that issue them.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1123360/000119312519189239/d727978ds4.htm"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2026",
+      "title": "Acquires Worldpay",
+      "text": "It buys Worldpay and sells its card-issuing side to FIS in the same transaction. What remains does one thing: help merchants get paid.",
+      "isDefining": true,
+      "source": {
+        "name": "American Banker",
+        "url": "https://www.americanbanker.com/payments/news/global-payments-closes-worldpay-purchase-issuer-sale-to-fis"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Jeff Sloan",
+      "role": "Chief Executive, 2013 to 2023",
+      "text": "Stepped down in June 2023 after nearly a decade as chief executive.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1123360/000119312523128698/d498180dex991.htm"
+      }
+    },
+    {
+      "name": "Cameron Bready",
+      "role": "Chief Executive Since 2023",
+      "text": "Joined as finance chief in 2014 and became president and operations chief in 2019.",
+      "source": {
+        "name": "FinTech Futures",
+        "url": "https://www.fintechfutures.com/paytech/global-payments-promotes-coo-cameron-bready-to-ceo"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Merchant Processing",
+      "text": "Net take on card volume",
+      "kind": "takerate"
+    },
+    {
+      "name": "Vertical Software",
+      "text": "Subscriptions for restaurants, schools and gyms",
+      "kind": "contract"
+    },
+    {
+      "name": "E-Commerce",
+      "text": "Online payment acceptance through Worldpay",
+      "kind": "takerate"
+    }
+  ],
+  "people": [
+    {
+      "name": "Cameron Bready",
+      "role": "Chief executive",
+      "since": "2023",
+      "checked": "2026-12-27",
+      "source": "https://investors.globalpayments.com/corporate-governance"
+    },
+    {
+      "name": "Josh Whipple",
+      "role": "Finance chief",
+      "checked": "2026-12-27",
+      "source": "https://investors.globalpayments.com/corporate-governance"
+    },
+    {
+      "name": "Bob Cortopassi",
+      "role": "President and operations chief",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://investors.globalpayments.com/corporate-governance"
+    },
+    {
+      "name": "Nichole Viviani",
+      "role": "Head of people",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://investors.globalpayments.com/corporate-governance"
+    },
+    {
+      "name": "Ryan Loy",
+      "role": "Head of technology",
+      "checked": "2026-12-27",
+      "source": "https://investors.globalpayments.com/corporate-governance"
+    },
+    {
+      "name": "Cindy Turner",
+      "role": "Product chief",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://investors.globalpayments.com/corporate-governance"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Under Review",
+      "text": "Possible $50 Billion Takeover by GTCR",
+      "outlet": "Bloomberg Law",
+      "url": "https://news.bgov.com/mergers-and-acquisitions/gtcr-said-to-weigh-possible-50-billion-global-payments-buyout",
+      "until": "2027-03-23"
+    },
+    {
+      "when": "Under Way",
+      "text": "GTCR Seeks About $20 Billion in Takeover Financing",
+      "outlet": "Octus",
+      "url": "https://octus.com/resources/articles/gtcr-seeks-approx-5b-in-preferred-equity-from-private-lenders-approx-15b-in-bank-debt-for-potential-global-payments-take-private/",
+      "until": "2027-03-27"
+    }
+  ]
+}

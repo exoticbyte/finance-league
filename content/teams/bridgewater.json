@@ -1,0 +1,169 @@
+{
+  "color": "#2f7d4f",
+  "tagline": "Ray Dalio bets on economies, not companies",
+  "summary": "Bridgewater is a macro hedge fund firm that trades on trends in national economies rather than individual companies. It is also known for its culture of open internal feedback.",
+  "business": "Fees for managing money for pensions, governments and other institutions.",
+  "website": "https://www.bridgewater.com",
+  "founded": 1975,
+  "origin": "Ray Dalio",
+  "knownFor": [
+    "Principles",
+    "All Weather",
+    "Radical Transparency"
+  ],
+  "rival": "citadel",
+  "code": "BWTR",
+  "careers": {
+    "jobs": "https://www.bridgewater.com/working-at-bridgewater/job-openings",
+    "students": "https://bridgewater.com/investment-careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1975",
+      "title": "Founded in a New York Apartment",
+      "text": "Ray Dalio starts by advising companies on currencies and commodities after losing his job at a brokerage.",
+      "source": {
+        "name": "Money Crashers",
+        "url": "https://www.moneycrashers.com/largest-hedge-fund-firms/"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "1982",
+      "title": "Nearly Fails After a Wrong Forecast",
+      "text": "He predicts a depression on national television. A boom begins, he has to let everybody go and borrows $4,000 from his father. He builds the firm’s habits around that mistake.",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2017/09/15/ray-dalio-went-broke-and-nearly-shut-bridgewater-hedge-fund.html"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1991",
+      "title": "Launches Pure Alpha",
+      "text": "The main fund bets on economies rather than companies. In 2008 it gains while most of the world loses.",
+      "isDefining": true,
+      "source": {
+        "name": "The Motley Fool",
+        "url": "https://www.fool.com/investing/how-to-invest/famous-investors/ray-dalio"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1996",
+      "title": "Launches All Weather",
+      "text": "A fund built to hold up whatever the economy does, first made for Dalio’s own family trust.",
+      "source": {
+        "name": "Bridgewater",
+        "url": "https://www.bridgewater.com/resources/all-weather-story.pdf"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2022",
+      "title": "Ray Dalio Hands Over Control",
+      "text": "He hands over control after a decade of attempts. In 2025 he sells the last of his shares.",
+      "source": {
+        "name": "Financial Advisor",
+        "url": "https://www.fa-mag.com/news/bridgewater-founder-dalio-sells-his-remaining-stake-in-firm-83512.html"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Ray Dalio",
+      "role": "Founder",
+      "text": "Founded the firm in 1975 and wrote the 2017 book Principles.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ray_Dalio"
+      }
+    },
+    {
+      "name": "Bob Prince",
+      "role": "Co-Chief Investment Officer",
+      "text": "Ran the treasury department at Banks of Mid-America before joining, and became chair of the board in January 2026.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bridgewater_Associates"
+      }
+    },
+    {
+      "name": "Nir Bar Dea",
+      "role": "Chief Executive",
+      "text": "A retired Israeli army major who became co-chief executive in 2022 and sole chief executive in 2023.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bridgewater_Associates"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Management Fees",
+      "text": "A percentage of client assets",
+      "kind": "aum"
+    },
+    {
+      "name": "Performance Fees",
+      "text": "A share of returns",
+      "kind": "perf"
+    }
+  ],
+  "people": [
+    {
+      "name": "Nir Bar Dea",
+      "role": "Chief executive",
+      "since": "2022",
+      "checked": "2026-12-29",
+      "source": "https://www.bridgewater.com/people"
+    },
+    {
+      "name": "Céline Dufétel",
+      "role": "Finance and operations chief",
+      "checked": "2026-12-29",
+      "source": "https://www.bridgewater.com/people"
+    },
+    {
+      "name": "Porter Diehl",
+      "role": "Deputy chief executive",
+      "checked": "2026-12-29",
+      "source": "https://www.bridgewater.com/people"
+    },
+    {
+      "name": "Greg Jensen",
+      "role": "Managing chief investment officer",
+      "checked": "2026-12-29",
+      "source": "https://www.bridgewater.com/people"
+    },
+    {
+      "name": "Bob Prince",
+      "role": "Chair and co-chief investment officer",
+      "checked": "2026-12-29",
+      "source": "https://www.bridgewater.com/people"
+    },
+    {
+      "name": "Karen Karniol-Tambour",
+      "role": "Co-chief investment officer, leaving by the end of 2026",
+      "since": "2023",
+      "checked": "2026-12-29",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001516212/000119312526455763/d102294d497.htm"
+    },
+    {
+      "name": "Oliver Radwan",
+      "role": "Head of technology",
+      "checked": "2026-12-29",
+      "source": "https://bridgewater.com/people/our-partnership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "By December 31",
+      "text": "Co-Investment Chief Karen Karniol-Tambour Leaves",
+      "outlet": "SEC Filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001516212/000119312526455763/d102294d497.htm",
+      "until": "2026-12-31"
+    }
+  ]
+}

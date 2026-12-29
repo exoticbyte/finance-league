@@ -1,0 +1,166 @@
+{
+  "color": "#ef4123",
+  "tagline": "Star ratings, started in a Chicago apartment",
+  "summary": "Morningstar provides fund ratings, investment research and data. It introduced star ratings for mutual funds and owns the private markets database PitchBook.",
+  "business": "Subscriptions to its research and PitchBook data, plus fees for rating debt.",
+  "website": "https://www.morningstar.com",
+  "founded": 1984,
+  "origin": "Joe Mansueto",
+  "knownFor": [
+    "Star Ratings",
+    "PitchBook",
+    "Economic Moats"
+  ],
+  "rival": "factset",
+  "careers": {
+    "jobs": "https://careers.morningstar.com/us/en/home"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1984",
+      "title": "Founded in a Chicago Apartment",
+      "text": "Joe Mansueto, 27, leaves his job to publish a mutual fund sourcebook from his one-bedroom Chicago apartment. The Morningstar name comes from the last line of Walden.",
+      "source": {
+        "name": "Encyclopedia.com",
+        "url": "https://encyclopedia.com/books/politics-and-business-magazines/morningstar-inc"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1985",
+      "title": "Introduces Star Ratings",
+      "text": "It introduces its star rating, a simple starting point for investors comparing funds.",
+      "isDefining": true,
+      "source": {
+        "name": "Morningstar",
+        "url": "https://www.morningstar.com/company/history?con=10155"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2005",
+      "title": "Goes Public",
+      "text": "It sells shares by auction, the way Google had, rather than letting banks choose the buyers.",
+      "source": {
+        "name": "Notre Dame",
+        "url": "https://mendoza.nd.edu/?p=5252"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2016",
+      "title": "Acquires PitchBook",
+      "text": "It agrees to pay $180 million for the rest of PitchBook, a private company data firm it first backed in 2009.",
+      "source": {
+        "name": "GeekWire",
+        "url": "https://www.geekwire.com/2016/morningstar-agrees-buy-remaining-stake-venture-capital-data-provider-pitchbook-180-million/"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2019",
+      "title": "Acquires DBRS",
+      "text": "The $669 million deal makes it the fourth-largest credit rating agency.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Morningstar,_Inc."
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Joe Mansueto",
+      "role": "Founder",
+      "text": "Still the largest owner, he also owns the Chicago Fire soccer club.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joe_Mansueto"
+      }
+    },
+    {
+      "name": "Kunal Kapoor",
+      "role": "Chief Executive Since 2017",
+      "text": "Joined as a data analyst in 1997.",
+      "source": {
+        "name": "Morningstar",
+        "url": "https://suppliers.morningstar.com/investor-relations/governance/board-of-directors/default.aspx"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Licenses and Subscriptions",
+      "text": "PitchBook, data and research",
+      "kind": "data"
+    },
+    {
+      "name": "Credit Ratings",
+      "text": "Issuers pay Morningstar DBRS",
+      "kind": "ratings"
+    },
+    {
+      "name": "Asset-Based Fees",
+      "text": "Retirement and managed portfolios",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Kunal Kapoor",
+      "role": "Chief executive",
+      "since": "2017",
+      "checked": "2026-12-29",
+      "source": "https://www.morningstar.com/company/leadership/kunal-kapoor"
+    },
+    {
+      "name": "Michael Holt",
+      "role": "Finance chief",
+      "since": "2025",
+      "checked": "2026-12-29",
+      "source": "https://www.sec.gov/Archives/edgar/data/1289419/000128941926000062/morn-20261223.htm"
+    },
+    {
+      "name": "Rod Diefendorf",
+      "role": "President and operations chief, PitchBook",
+      "since": "2024",
+      "checked": "2026-12-29",
+      "source": "https://www.morningstar.com/company/leadership/rod-diefendorf"
+    },
+    {
+      "name": "Marie Trzupek Lynch",
+      "role": "Head of people",
+      "checked": "2026-12-29",
+      "source": "https://www.morningstar.com/company/leadership/marie-trzupek-lynch?con=10200"
+    },
+    {
+      "name": "Scott Brown",
+      "role": "President, Morningstar Direct Platform",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://www.morningstar.com/company/leadership/scott-brown"
+    },
+    {
+      "name": "Joe Mansueto",
+      "role": "Founder and executive chairman",
+      "checked": "2026-12-29",
+      "source": "https://suppliers.morningstar.com/investor-relations/governance/leadership/default.aspx"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 29",
+      "text": "Quarterly Dividend of 55 Cents Is Paid",
+      "outlet": "Morningstar",
+      "url": "https://newsroom.morningstar.com/news/news-details/2026/Morningstar-Inc--Increases-Quarterly-Dividend-to-55-Cents-Per-Share-and-Authorizes-New-1-Billion-Share-Repurchase-Program/default.aspx",
+      "until": "2027-01-29"
+    },
+    {
+      "when": "Through Late 2029",
+      "text": "Buybacks Under a New $1 Billion Program",
+      "outlet": "Morningstar",
+      "url": "https://newsroom.morningstar.com/news/news-details/2026/Morningstar-Inc--Increases-Quarterly-Dividend-to-55-Cents-Per-Share-and-Authorizes-New-1-Billion-Share-Repurchase-Program/default.aspx",
+      "until": "2029-12-04"
+    }
+  ]
+}

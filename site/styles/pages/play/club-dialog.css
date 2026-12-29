@@ -1,0 +1,285 @@
+/* Where a club gets its name, colors and emblem. */
+
+#club {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  width: min(620px, calc(100vw - 24px));
+  margin: auto;
+  background: var(--surface-1);
+
+  &[data-mode="signUp"]:not(.compact) {
+    width: min(840px, calc(100vw - 24px));
+  }
+
+  &[data-mode="signUp"]:not(.compact) #club-form {
+    float: left;
+    width: 46%;
+
+    @media (max-width: 760px) {
+      float: none;
+      width: auto;
+    }
+  }
+
+  &[data-mode="signUp"]:not(.compact) #club-extra {
+    margin-left: 49%;
+    padding: 22px 24px 4px 0;
+
+    @media (max-width: 760px) {
+      margin: 0;
+      padding: 0 20px 6px;
+    }
+  }
+
+  &.compact {
+    width: min(440px, calc(100vw - 24px));
+  }
+
+  #club-login:empty,
+  #club-extra:empty,
+  .club-footer:empty {
+    display: none;
+  }
+
+  .club-footer .button {
+    margin: 0;
+
+    @media (max-width: 760px) {
+      flex: 1 1 auto;
+    }
+  }
+
+  .club-footer .text-button {
+    margin-left: auto;
+    color: var(--down);
+  }
+
+  &[open] {
+    display: flex;
+    flex-direction: column;
+    max-height: calc(100dvh - 24px);
+  }
+
+  .club-footer {
+    clear: both;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    padding: 16px 24px 22px;
+    border-top: 1px solid var(--line);
+    flex: none;
+  }
+
+  .dialog-header {
+    flex: none;
+  }
+}
+
+.form-stack {
+  display: grid;
+  gap: 18px;
+  padding: 18px 22px 22px;
+
+  .club-preview {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 20px;
+    align-items: center;
+  }
+
+  label {
+    display: block;
+    color: var(--ink-soft);
+    margin-bottom: 7px;
+    font-size: var(--text-md);
+  }
+
+  input {
+    width: 100%;
+    height: 50px;
+    padding: 0 14px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    background: var(--surface-1);
+    font-size: var(--text-xl);
+  }
+
+  .button {
+    margin: 0;
+    justify-self: start;
+  }
+}
+
+/* The profile that was logged out of, one press away. */
+.saved-club {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--brand);
+  border-radius: var(--radius);
+  text-align: left;
+
+  &:hover {
+    background: var(--surface-2);
+  }
+
+  .club-crest {
+    width: 40px;
+    height: 46px;
+  }
+
+  b {
+    display: block;
+    font-size: var(--text-2xl);
+    line-height: 1.1;
+  }
+
+  small {
+    color: var(--ink-soft);
+  }
+
+  em {
+    color: var(--brand);
+    font-style: normal;
+    font-weight: 650;
+  }
+}
+
+/* The forms for real accounts. */
+.account-form {
+  display: grid;
+  gap: 16px;
+
+  .button {
+    width: 100%;
+    height: 48px;
+  }
+}
+
+#club-login .google-button {
+  width: 100%;
+  height: 50px;
+  border-color: var(--white);
+  background: var(--white);
+  color: #1f1f1f;
+
+  &:hover {
+    background: #e8eaed;
+  }
+}
+
+.account-or {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  color: var(--ink-soft);
+  font-size: var(--text-sm);
+
+  &::before,
+  &::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line-strong);
+  }
+}
+
+.account-row {
+  display: grid;
+  gap: 12px;
+  justify-items: center;
+}
+
+.account-legal {
+  color: var(--ink-soft);
+  font-size: var(--text-sm);
+  text-align: center;
+
+  a {
+    color: var(--ink);
+    text-decoration: underline;
+  }
+}
+
+.account-sent b {
+  overflow-wrap: anywhere;
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 40px));
+  gap: 8px;
+
+  button {
+    height: 38px;
+    border-radius: var(--radius);
+  }
+
+  button[aria-pressed="true"] {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+  }
+}
+
+.emblems {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  button {
+    height: 42px;
+    display: grid;
+    place-items: center;
+  }
+
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+#club-name[aria-invalid] {
+  border-color: var(--down);
+}
+
+.perks-details {
+  margin-top: 14px;
+
+  summary {
+    padding: 9px 0;
+    font-weight: 650;
+    cursor: pointer;
+    color: var(--ink-soft);
+  }
+}
+
+.club-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.field-error {
+  color: var(--down);
+  font-size: var(--text-md);
+  font-weight: 650;
+
+  &:empty {
+    display: none;
+  }
+}
+
+.club-notes {
+  margin: 0;
+  font-size: var(--text-sm);
+  gap: 6px;
+}
+
+#club-patterns {
+  display: inline-flex;
+}

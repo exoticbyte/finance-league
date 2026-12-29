@@ -1,0 +1,191 @@
+{
+  "color": "#2e6e5e",
+  "tagline": "Washington connections and defense deals",
+  "summary": "Carlyle invests in private equity, credit and funds. Based in Washington, D.C., it built an early specialty in aerospace and defense.",
+  "business": "Yearly fees on its funds, plus a share of profits that can swing sharply.",
+  "website": "https://www.carlyle.com",
+  "founded": 1987,
+  "origin": "William Conway, Daniel D'Aniello and David Rubenstein",
+  "knownFor": [
+    "Defense and Aerospace",
+    "Washington Roots",
+    "AlpInvest"
+  ],
+  "rival": "tpg",
+  "revenueNote": "Carlyle’s reported revenue swings with performance fees, which can turn negative when fund values fall.",
+  "careers": {
+    "jobs": "https://www.carlyle.com/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1987",
+      "title": "Founded in Washington",
+      "text": "David Rubenstein and Stephen Norris start it and name it for the New York hotel. Their first big money comes from helping Alaskan companies sell their tax losses.",
+      "isDefining": true,
+      "source": {
+        "name": "The New Republic",
+        "url": "https://newrepublic.com/article/74485/the-access-capitalists"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1989",
+      "title": "Builds a Defense Business",
+      "text": "It hires former defense secretary Frank Carlucci and buys the companies that sell to the Pentagon, as former presidents and prime ministers join as advisers.",
+      "source": {
+        "name": "Center for Public Integrity",
+        "url": "https://publicintegrity.org/national-security/investing-in-war/"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2012",
+      "title": "Goes Public",
+      "text": "Its shares begin trading on Nasdaq on May 3, 2012. The offering raises $671 million.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Carlyle_Group"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2022",
+      "title": "Kewsong Lee Steps Down",
+      "text": "Kewsong Lee leaves suddenly after a dispute with the founders over his contract.",
+      "source": {
+        "name": "Fortune",
+        "url": "https://fortune.com/2022/08/10/how-carlyle-group-cofounders-fell-out-with-hand-picked-successor-kewsong-lee/"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2023",
+      "title": "Harvey Schwartz Named Chief Executive",
+      "text": "Goldman’s former president takes over.",
+      "source": {
+        "name": "Carlyle",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527166/000152716623000007/cg202302068-k_ex991.htm"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "David Rubenstein",
+      "role": "Co-Founder",
+      "text": "The son of a Baltimore postal worker, now principal owner of the Orioles. He bought a Magna Carta and lent it to the National Archives.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/David_Rubenstein"
+      }
+    },
+    {
+      "name": "William Conway",
+      "role": "Co-Founder",
+      "text": "A co-founder of the firm and now co-chairman of its board. He also chairs the board of trustees of Johns Hopkins Medicine.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/William_E._Conway_Jr."
+      }
+    },
+    {
+      "name": "Daniel D’Aniello",
+      "role": "Co-Founder",
+      "text": "Worked at Marriott before helping start the firm, and was its chairman from 2012 to 2018.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Carlyle_Group"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Management Fees",
+      "text": "A percentage of fee-earning assets",
+      "kind": "aum"
+    },
+    {
+      "name": "Carried Interest",
+      "text": "A share of profits on exits",
+      "kind": "carry"
+    },
+    {
+      "name": "Global Credit",
+      "text": "Fees on loans and structured credit",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Harvey Schwartz",
+      "role": "Chief executive",
+      "since": "2023",
+      "checked": "2026-12-28",
+      "source": "https://ir.carlyle.com/corporate-governance/Leadership_Team"
+    },
+    {
+      "name": "Justin Plouffe",
+      "role": "Finance chief",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://ir.carlyle.com/corporate-governance/Leadership_Team"
+    },
+    {
+      "name": "Lindsay LoBue",
+      "role": "Operations chief",
+      "since": "2024",
+      "checked": "2026-12-28",
+      "source": "https://www.carlyle.com/media-room/news-release-archive/carlyle-names-lindsay-lobue-chief-operating-officer"
+    },
+    {
+      "name": "Megan Starr",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://ir.carlyle.com/corporate-governance/Leadership_Team"
+    },
+    {
+      "name": "John Redett",
+      "role": "Co-president and head of private equity",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://ir.carlyle.com/corporate-governance/Leadership_Team"
+    },
+    {
+      "name": "Mark Jenkins",
+      "role": "Co-president and head of credit",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://ir.carlyle.com/corporate-governance/Leadership_Team"
+    },
+    {
+      "name": "Jeff Nedelman",
+      "role": "Co-president and head of client business",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://ir.carlyle.com/corporate-governance/Leadership_Team"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 2027",
+      "text": "Sale of Majority Stake in Wyyerd to Oak Hill",
+      "outlet": "Carlyle",
+      "url": "https://www.carlyle.com/media-room/news-release-archive/oak-hill-capital-acquire-majority-stake-wyyerd-carlyle",
+      "until": "2027-01-31"
+    },
+    {
+      "when": "Early 2027",
+      "text": "Closing the Purchase of Automation Firm CLEVR",
+      "outlet": "CLEVR",
+      "url": "https://www.clevr.com/news/carlyle-announces-acquisition-of-clevr",
+      "until": "2027-04-30"
+    },
+    {
+      "when": "Date Not Set",
+      "text": "India Listing of Engineering Firm Quest Global",
+      "outlet": "Reuters via MarketScreener",
+      "url": "https://www.marketscreener.com/news/quest-global-files-for-up-to-1-2-billion-india-ipo-ce7959dbd88ff023",
+      "until": "2027-03-25"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "color": "#00a9ce",
+  "tagline": "Student loans at Stanford, then a national bank charter",
+  "summary": "SoFi is an online bank offering loans, deposits, investing and credit cards. It began by refinancing student loans at Stanford.",
+  "business": "Interest on personal, student and home loans, plus fees from its other products.",
+  "website": "https://www.sofi.com",
+  "founded": 2011,
+  "origin": "Mike Cagney, Dan Macklin, James Finnigan and Ian Brady",
+  "knownFor": [
+    "SoFi Stadium",
+    "Student Loan Refinancing",
+    "National Bank Charter"
+  ],
+  "rival": "chime",
+  "careers": {
+    "jobs": "https://www.sofi.com/careers/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "2011",
+      "title": "Founded at Stanford",
+      "text": "Four Stanford business students raise money from alumni and use it to make low-cost loans to students at the school.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/SoFi"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2017",
+      "title": "Mike Cagney Resigns",
+      "text": "Mike Cagney says in September that he will leave, after allegations of sexual harassment and of skirting risk and compliance controls.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/SoFi"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2018",
+      "title": "Anthony Noto Named Chief Executive",
+      "text": "Anthony Noto, once the league’s finance chief and then an executive at Twitter, becomes chief executive. He takes SoFi public in 2021.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anthony_Noto"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2020",
+      "title": "Acquires Galileo",
+      "text": "SoFi pays $1.2 billion in cash and stock for payments company Galileo. A year earlier it agreed to put its name on the new stadium outside Los Angeles.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/SoFi"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2022",
+      "title": "Becomes a National Bank",
+      "text": "Regulators approve its national bank charter in January. In February it buys a small California bank, which lets it hold loans instead of selling them to investors.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/SoFi"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Anthony Noto",
+      "role": "Chief Executive Since 2018",
+      "text": "West Point linebacker, Goldman banker, NFL finance chief.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anthony_Noto"
+      }
+    },
+    {
+      "name": "Mike Cagney",
+      "role": "Co-Founder",
+      "text": "A former Wells Fargo trader who ran SoFi until 2017 and then helped start Figure, another financial technology company.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mike_Cagney"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Lending",
+      "text": "Net interest and loan sale gains on personal, student and home loans",
+      "kind": "nii"
+    },
+    {
+      "name": "Financial Services",
+      "text": "Deposits, brokerage and referral fees",
+      "kind": "interch"
+    },
+    {
+      "name": "Technology Platform",
+      "text": "Galileo and Technisys power other fintechs",
+      "kind": "contract"
+    }
+  ],
+  "people": [
+    {
+      "name": "Anthony Noto",
+      "role": "Chief executive",
+      "since": "2018",
+      "checked": "2026-12-29",
+      "source": "https://sofi.com/our-leadership"
+    },
+    {
+      "name": "Chris Lapointe",
+      "role": "Finance chief",
+      "since": "2020",
+      "checked": "2026-12-29",
+      "source": "https://sofi.com/our-leadership"
+    },
+    {
+      "name": "Anna Avalos",
+      "role": "Head of people",
+      "checked": "2026-12-29",
+      "source": "https://sofi.com/our-leadership"
+    },
+    {
+      "name": "Madhu Muthukumar",
+      "role": "Product chief",
+      "checked": "2026-12-29",
+      "source": "https://sofi.com/our-leadership"
+    },
+    {
+      "name": "Jeremy Rishel",
+      "role": "Head of technology",
+      "checked": "2026-12-29",
+      "source": "https://sofi.com/our-leadership"
+    },
+    {
+      "name": "Kathleen Pierce-Gilmore",
+      "role": "President, SoFi Technology Solutions",
+      "checked": "2026-12-29",
+      "source": "https://sofi.com/our-leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "2027",
+      "text": "Expects About $6.4 Billion in Adjusted Revenue",
+      "outlet": "SoFi",
+      "url": "https://investors.sofi.com/news/news-details/2026/SoFi-Reports-Third-Quarter-2026-with-Record-Net-Revenue-of-1-4-Billion-Net-Income-of-241-Million-and-Raises-Full-Year-Guidance/default.aspx",
+      "until": "2027-12-31"
+    },
+    {
+      "when": "Date Not Set",
+      "text": "EDX Markets Lists the SoFiUSD Stablecoin",
+      "outlet": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-enhance-crypto-trading-liquidity-302971816.html",
+      "until": "2027-03-25"
+    }
+  ]
+}

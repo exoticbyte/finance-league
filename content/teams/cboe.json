@@ -1,0 +1,169 @@
+{
+  "color": "#6f3fd1",
+  "tagline": "First options exchange, home of the VIX",
+  "summary": "Cboe operates options, stock and futures exchanges. It created the modern market for listed stock options and the VIX volatility index.",
+  "business": "Fees on options trades, above all those tied to the S&P 500 and the VIX.",
+  "website": "https://www.cboe.com",
+  "founded": 1973,
+  "origin": "The Chicago Board of Trade",
+  "knownFor": [
+    "The VIX",
+    "S&P 500 Options",
+    "Same-Day Options"
+  ],
+  "rival": "cme",
+  "inIndexSince": "2017",
+  "careers": {
+    "jobs": "https://careers.cboe.com/us/en"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1973",
+      "title": "Founded as the First Options Exchange",
+      "text": "The Chicago Board of Trade opens the first exchange to list standardized stock options. Trading takes place in the board’s former smoking lounge.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chicago_Board_Options_Exchange"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1983",
+      "title": "Launches S&P 500 Options",
+      "text": "It launches contracts on the S&P 100 and then the S&P 500, which it still has to itself.",
+      "source": {
+        "name": "Cboe",
+        "url": "https://markets.cboe.com/about/history/"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1993",
+      "title": "Introduces the VIX",
+      "text": "It introduces an index of how much investors expect the stock market to move, now known as Wall Street’s fear gauge.",
+      "source": {
+        "name": "Cboe",
+        "url": "https://res.cboe.com/50th_anniversary"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2010",
+      "title": "Goes Public",
+      "text": "It sells shares to the public on June 15.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cboe_Global_Markets"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2017",
+      "title": "Acquires Bats",
+      "text": "The purchase, announced at about $3.2 billion, adds stock exchanges in the United States and Europe.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cboe_Global_Markets"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Joseph Sullivan",
+      "role": "First President",
+      "text": "Hired by the Chicago Board of Trade to answer regulators’ concerns and present the idea of an options exchange to New York brokers.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cboe_Global_Markets"
+      }
+    },
+    {
+      "name": "Bill Brodsky",
+      "role": "Chief Executive, 1997 to 2013",
+      "text": "Ran the Chicago Mercantile Exchange from 1985 to 1997 before moving to the options exchange.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/William_J._Brodsky"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Index Options",
+      "text": "Exclusive S&P 500 and VIX contracts",
+      "kind": "txnfee"
+    },
+    {
+      "name": "Transaction Fees",
+      "text": "Options, equities and futures",
+      "kind": "txnfee"
+    },
+    {
+      "name": "Data Vantage",
+      "text": "Market data and access",
+      "kind": "data"
+    }
+  ],
+  "people": [
+    {
+      "name": "Craig Donohue",
+      "role": "Chief executive",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://www.cboe.com/insights/posts/reflecting-on-a-strong-2026-at-cboe/"
+    },
+    {
+      "name": "Jill Griebenow",
+      "role": "Finance chief",
+      "since": "2023",
+      "checked": "2026-12-27",
+      "source": "https://ir.cboe.com/news/news-details/2023/Cboe-Global-Markets-Promotes-Jill-Griebenow-to-Chief-Financial-Officer/default.aspx"
+    },
+    {
+      "name": "Scott Johnston",
+      "role": "Operations chief",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://ir.cboe.com/news/news-details/2026/Cboe-Global-Markets-Announces-New-Executive-Leadership-Appointments-2026-04SRC84k-v/default.aspx"
+    },
+    {
+      "name": "Catherine Grover",
+      "role": "Head of people",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://ir.cboe.com/news/news-details/2026/Cboe-To-Hire-Catherine-Grover-as-Executive-Vice-President-and-Chief-Human-Resources-Officer/default.aspx"
+    },
+    {
+      "name": "Tim Lipscomb",
+      "role": "Head of technology",
+      "since": "2022",
+      "checked": "2026-12-27",
+      "source": "https://ir.cboe.com/news/news-details/2025/Cboe-Announces-Promotion-of-Chief-Technology-Officer-Tim-Lipscomb-to-Executive-Vice-President/default.aspx"
+    },
+    {
+      "name": "Rob Hocking",
+      "role": "Global head of derivatives",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://ir.cboe.com/news/news-details/2025/Cboe-Announces-Derivatives-and-Data-Vantage-Leadership-Appointments/default.aspx"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Awaiting Approval",
+      "text": "Sale of Cboe Canada to TMX Group",
+      "outlet": "StockTitan",
+      "url": "https://www.stocktitan.net/news/CBOE/cboe-completes-sale-of-cboe-australia-to-tmx-j59pepxcmyms.html",
+      "until": "2027-03-25"
+    },
+    {
+      "when": "2027",
+      "text": "Futures Event Contracts and Round-the-Clock Trading",
+      "outlet": "Investing.com",
+      "url": "https://www.investing.com/news/company-news/cboe-q2-2026-slides-record-revenue-0dte-options-surge-to-65-of-spx-93CH-4828641",
+      "until": "2027-12-31"
+    }
+  ]
+}

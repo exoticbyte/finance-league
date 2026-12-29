@@ -1,0 +1,142 @@
+{
+  "color": "#00d8f5",
+  "tagline": "Built by the Winklevoss twins, licensed in New York",
+  "summary": "Gemini is a regulated crypto exchange and custodian founded by Cameron and Tyler Winklevoss.",
+  "business": "Fees when people trade crypto, plus cards and other services.",
+  "website": "https://www.gemini.com",
+  "founded": 2014,
+  "origin": "Cameron and Tyler Winklevoss",
+  "knownFor": [
+    "The Winklevoss Twins",
+    "New York Regulated",
+    "Gemini Dollar"
+  ],
+  "rival": "coinbase",
+  "careers": {
+    "jobs": "https://www.gemini.com/careers",
+    "students": "https://www.gemini.com/early-careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "2014",
+      "title": "Founded by the Winklevoss Twins",
+      "text": "Cameron and Tyler Winklevoss, who put part of their Facebook settlement into bitcoin, found a regulated U.S. exchange built around security.",
+      "source": {
+        "name": "Coinpaprika",
+        "url": "https://coinpaprika.com/education/who-are-the-winklevoss-twins-in-cryptocurrency/"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2015",
+      "title": "Licensed in New York",
+      "text": "It opens with a trust charter from one of the strictest financial regulators in the country.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gemini_(cryptocurrency_exchange)"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2022",
+      "title": "Freezes Its Earn Program",
+      "text": "Its lending partner Genesis halts withdrawals and customers of its interest program are locked out. In 2024 they get all their crypto back.",
+      "source": {
+        "name": "Gemini",
+        "url": "https://gemini.com/earn"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2025",
+      "title": "Goes Public",
+      "text": "Its shares begin trading on Nasdaq on September 12, 2025. They are priced at $28 and open at $37.01.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gemini_(cryptocurrency_exchange)"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Cameron Winklevoss",
+      "role": "Co-Founder and President",
+      "text": "Rowed at the 2008 Olympics with his brother and finished sixth.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cameron_Winklevoss"
+      }
+    },
+    {
+      "name": "Tyler Winklevoss",
+      "role": "Co-Founder and Chief Executive",
+      "text": "Rowed with his twin at the 2008 Olympics. The brothers had earlier helped start HarvardConnection, later renamed ConnectU.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tyler_Winklevoss"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Trading Fees",
+      "text": "Commission on exchange volume",
+      "kind": "crypto"
+    },
+    {
+      "name": "Credit Card",
+      "text": "Interchange and interest",
+      "kind": "cardint"
+    },
+    {
+      "name": "Custody and Staking",
+      "text": "Fees on assets held",
+      "kind": "custody"
+    }
+  ],
+  "people": [
+    {
+      "name": "Tyler Winklevoss",
+      "role": "Chief executive and co-founder",
+      "checked": "2026-12-29",
+      "source": "https://investors.gemini.com/corporate-governance/management-team"
+    },
+    {
+      "name": "Danijela Stojanovic",
+      "role": "Interim finance chief",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://investors.gemini.com/corporate-governance/management-team"
+    },
+    {
+      "name": "Cameron Winklevoss",
+      "role": "President and co-founder",
+      "checked": "2026-12-29",
+      "source": "https://investors.gemini.com/corporate-governance/management-team"
+    },
+    {
+      "name": "John York",
+      "role": "Operations chief",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://www.sec.gov/Archives/edgar/data/2055592/000205559226000079/gemi-20261123.htm"
+    },
+    {
+      "name": "Kate Freedman",
+      "role": "General counsel",
+      "checked": "2026-12-29",
+      "source": "https://investors.gemini.com/corporate-governance/management-team"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 2027",
+      "text": "Clearing Trades for Sports Exchange JuiceX",
+      "outlet": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows",
+      "until": "2027-01-31"
+    }
+  ]
+}

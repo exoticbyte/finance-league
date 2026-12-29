@@ -1,0 +1,97 @@
+team_id,name,ticker,conference_id,headquarters,revenue_source
+jpmorgan,JPMorgan Chase,JPM,bigbanks,New York,sec
+bank-of-america,Bank of America,BAC,bigbanks,"Charlotte, North Carolina",sec
+citi,Citi,C,bigbanks,New York,sec
+wells-fargo,Wells Fargo,WFC,bigbanks,San Francisco,sec
+us-bancorp,U.S. Bancorp,USB,bigbanks,Minneapolis,sec
+pnc,PNC,PNC,bigbanks,Pittsburgh,sec
+truist,Truist,TFC,bigbanks,"Charlotte, North Carolina",sec
+capital-one,Capital One,COF,bigbanks,"McLean, Virginia",sec
+goldman-sachs,Goldman Sachs,GS,banks,New York,sec
+morgan-stanley,Morgan Stanley,MS,banks,New York,sec
+evercore,Evercore,EVR,banks,New York,sec
+lazard,Lazard,LAZ,banks,New York,sec
+moelis,Moelis,MC,banks,New York,sa
+houlihan-lokey,Houlihan Lokey,HLI,banks,Los Angeles,sa
+visa,Visa,V,payments,San Francisco,sa
+mastercard,Mastercard,MA,payments,"Purchase, New York",sa
+american-express,American Express,AXP,payments,New York,sec
+paypal,PayPal,PYPL,payments,"San Jose, California",sec
+fiserv,Fiserv,FISV,payments,Milwaukee,sa
+global-payments,Global Payments,GPN,payments,Atlanta,sec
+fis,FIS,FIS,payments,"Jacksonville, Florida",sec
+coinbase,Coinbase,COIN,exchanges,"New York, remote first",sec
+robinhood,Robinhood,HOOD,fintech,"Menlo Park, California",sec
+affirm,Affirm,AFRM,fintech,San Francisco,sec
+block,Block,XYZ,fintech,"Oakland, California",sec
+upstart,Upstart,UPST,fintech,"San Mateo, California",sec
+sofi,SoFi,SOFI,fintech,San Francisco,sec
+chime,Chime,CHYM,fintech,San Francisco,sa
+toast,Toast,TOST,fintech,Boston,sec
+bill,BILL,BILL,payments,"San Jose, California",sec
+gemini,Gemini,GEMI,exchanges,New York,sa
+blackrock,BlackRock,BLK,assets,New York,sec
+state-street,State Street,STT,assets,Boston,sec
+t-rowe-price,T. Rowe Price,TROW,assets,Baltimore,sec
+franklin,Franklin Templeton,BEN,assets,"San Mateo, California",sa
+invesco,Invesco,IVZ,assets,Atlanta,sa
+amg,Affiliated Managers,AMG,assets,"West Palm Beach, Florida",sa
+schwab,Charles Schwab,SCHW,wealth,"Westlake, Texas",sec
+lpl,LPL Financial,LPLA,wealth,San Diego,sec
+raymond-james,Raymond James,RJF,wealth,"St. Petersburg, Florida",sec
+ameriprise,Ameriprise,AMP,wealth,Minneapolis,sec
+stifel,Stifel,SF,wealth,St. Louis,sec
+northern-trust,Northern Trust,NTRS,wealth,Chicago,sec
+sei,SEI,SEIC,wealth,"Oaks, Pennsylvania",sa
+interactive-brokers,Interactive Brokers,IBKR,wealth,"Greenwich, Connecticut",sec
+blackstone,Blackstone,BX,private,New York,sec
+kkr,KKR,KKR,private,New York,sec
+apollo,Apollo,APO,private,New York,sec
+ares,Ares,ARES,private,Los Angeles,sec
+carlyle,Carlyle,CG,private,"Washington, D.C.",sec
+blue-owl,Blue Owl,OWL,private,New York,sa
+tpg,TPG,TPG,private,"Fort Worth, Texas",sec
+citadel,Citadel,,hedge,Miami,
+bridgewater,Bridgewater,,hedge,"Westport, Connecticut",
+millennium,Millennium,,hedge,New York,
+de-shaw,D. E. Shaw,,hedge,New York,
+two-sigma,Two Sigma,,hedge,New York,
+point72,Point72,,hedge,"Stamford, Connecticut",
+renaissance,Renaissance,,hedge,New York,
+pershing-square,Pershing Square,PS,hedge,New York,sec
+ice,Intercontinental Exchange,ICE,exchanges,Atlanta,sa
+cme,CME Group,CME,exchanges,Chicago,sec
+nasdaq,Nasdaq,NDAQ,exchanges,New York,sa
+cboe,Cboe,CBOE,exchanges,Chicago,sa
+tradeweb,Tradeweb,TW,exchanges,New York,sa
+marketaxess,MarketAxess,MKTX,exchanges,New York,sa
+broadridge,Broadridge,BR,fintech,"Lake Success, New York",sa
+sp-global,S&P Global,SPGI,data,New York,sec
+moodys,Moody's,MCO,data,New York,sec
+msci,MSCI,MSCI,data,New York,sa
+factset,FactSet,FDS,data,"Norwalk, Connecticut",sa
+morningstar,Morningstar,MORN,data,Chicago,sa
+berkshire,Berkshire Hathaway,BRK.B,insurance,"Omaha, Nebraska",sec
+progressive,Progressive,PGR,insurance,"Mayfield Village, Ohio",sec
+chubb,Chubb,CB,insurance,Zurich,sec
+metlife,MetLife,MET,insurance,New York,sec
+prudential,Prudential,PRU,insurance,"Newark, New Jersey",sec
+aig,AIG,AIG,insurance,New York,sec
+travelers,Travelers,TRV,insurance,New York,sec
+allstate,Allstate,ALL,insurance,"Northbrook, Illinois",sec
+deloitte,Deloitte,,accounting,London,
+pwc,PwC,,accounting,London,
+ey,EY,,accounting,London,
+kpmg,KPMG,,accounting,London,
+jefferies,Jefferies,JEF,banks,New York,sa
+piper-sandler,Piper Sandler,PIPR,banks,Minneapolis,sa
+fidelity,Fidelity,,assets,Boston,
+vanguard,Vanguard,,assets,"Malvern, Pennsylvania",
+brookfield,Brookfield,BAM,private,New York,sa
+fico,FICO,FICO,data,"Bozeman, Montana",sa
+equifax,Equifax,EFX,data,Atlanta,sa
+transunion,TransUnion,TRU,data,Chicago,sa
+bdo,BDO,,accounting,Brussels,
+grant-thornton,Grant Thornton,,accounting,London,
+rsm,RSM,,accounting,London,
+baker-tilly,Baker Tilly,,accounting,London,

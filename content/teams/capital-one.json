@@ -1,0 +1,177 @@
+{
+  "color": "#00487a",
+  "tagline": "Bet on data in 1988, bought Discover in 2025",
+  "summary": "Capital One is a consumer bank and one of the largest U.S. credit card issuers. Its acquisition of Discover added a payment network of its own.",
+  "business": "Interest and fees on credit cards, with car loans and savings accounts alongside.",
+  "website": "https://www.capitalone.com",
+  "founded": 1994,
+  "origin": "Richard Fairbank and Nigel Morris",
+  "knownFor": [
+    "Test-and-Learn Card Offers",
+    "Venture X",
+    "Capital One Arena"
+  ],
+  "rival": "american-express",
+  "inIndexSince": "1998",
+  "careers": {
+    "jobs": "https://www.capitalonecareers.com/",
+    "students": "https://www.capitalonecareers.com/students"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1988",
+      "title": "Begins Inside Signet Bank",
+      "text": "Richard Fairbank and Nigel Morris, two young consultants, think banks should price credit cards by data rather than charging everybody the same. Signet Bank of Virginia is the one that says yes.",
+      "source": {
+        "name": "Chief Executive",
+        "url": "https://chiefexecutive.net/ceo-of-the-week-richard-d-fairbank-capital-one-financial-corp/"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "1994",
+      "title": "Spun Off From Signet",
+      "text": "Signet spins off its credit card division, first called OakStone Financial. It is renamed Capital One after its October 1994 public offering, and the split is completed in February 1995.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Capital_One"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2005",
+      "title": "Acquires Its First Branches",
+      "text": "It buys a Louisiana bank and gets its first branches, and with them a steadier source of money than the bond market.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_bank_mergers_in_the_United_States"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2012",
+      "title": "Acquires ING Direct",
+      "text": "The purchase of ING’s U.S. online bank makes it a digital bank years ahead of its rivals.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_bank_mergers_in_the_United_States"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2025",
+      "title": "Acquires Discover",
+      "text": "The $35 billion deal makes it the largest U.S. card lender and gives it something almost no other bank owns: a payment network.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_bank_mergers_in_the_United_States"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Richard Fairbank",
+      "role": "Founder",
+      "text": "Started its data-driven credit card business at Signet Bank with Nigel Morris in 1988, and led it when it was spun off in 1994.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Richard_Fairbank"
+      }
+    },
+    {
+      "name": "Nigel Morris",
+      "role": "Co-Founder",
+      "text": "Started Capital One with Richard Fairbank and is now managing partner of the investment firm QED Investors.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nigel_Morris"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Card Interest",
+      "text": "Yield on revolving balances, the core of the business",
+      "kind": "cardint"
+    },
+    {
+      "name": "Interchange and Network Fees",
+      "text": "A cut of card spending, now including Discover’s network",
+      "kind": "interch"
+    },
+    {
+      "name": "Consumer Banking and Auto",
+      "text": "The spread between deposits and loans",
+      "kind": "nii"
+    }
+  ],
+  "people": [
+    {
+      "name": "Richard Fairbank",
+      "role": "Founder, chairman and chief executive",
+      "since": "1994",
+      "checked": "2026-12-27",
+      "source": "https://investor.capitalone.com/static-files/bf0ceb1c-19e6-442b-9f55-00934a67e0e1"
+    },
+    {
+      "name": "Andrew Young",
+      "role": "Finance chief",
+      "since": "2021",
+      "checked": "2026-12-27",
+      "source": "https://investor.capitalone.com/static-files/bf0ceb1c-19e6-442b-9f55-00934a67e0e1"
+    },
+    {
+      "name": "Kaitlin Haggerty",
+      "role": "Head of people",
+      "since": "2022",
+      "checked": "2026-12-27",
+      "source": "https://investor.capitalone.com/static-files/bf0ceb1c-19e6-442b-9f55-00934a67e0e1"
+    },
+    {
+      "name": "Mark Mouadeb",
+      "role": "President, cards",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://investor.capitalone.com/static-files/bf0ceb1c-19e6-442b-9f55-00934a67e0e1"
+    },
+    {
+      "name": "Celia Karam",
+      "role": "President, retail bank",
+      "since": "2022",
+      "checked": "2026-12-27",
+      "source": "https://investor.capitalone.com/static-files/bf0ceb1c-19e6-442b-9f55-00934a67e0e1"
+    },
+    {
+      "name": "Rob Alexander",
+      "role": "Head of technology",
+      "since": "2007",
+      "checked": "2026-12-27",
+      "source": "https://investor.capitalone.com/static-files/bf0ceb1c-19e6-442b-9f55-00934a67e0e1"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 23",
+      "text": "Customers Become Responsible for Their AI Tools’ Transactions",
+      "outlet": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/banking/article/would-you-trust-an-ai-agent-with-your-checking-account-read-this-first-150128123.html",
+      "until": "2027-01-23"
+    },
+    {
+      "when": "First Quarter of 2027",
+      "text": "Closing the $993 Million Cars.com Deal",
+      "outlet": "Capital One",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm",
+      "until": "2027-03-31"
+    },
+    {
+      "when": "Early 2027",
+      "text": "Last Discover Card Accounts Move to Capital One",
+      "outlet": "NerdWallet",
+      "url": "https://www.nerdwallet.com/credit-cards/news/discover-rewards-credit-cards-moving-to-capital-one",
+      "until": "2027-04-30"
+    }
+  ]
+}

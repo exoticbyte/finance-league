@@ -1,0 +1,111 @@
+[
+  {
+    "title": "Revenue",
+    "text": "Company filings with the SEC. The largest teams were read from the filing itself, the rest through Stock Analysis; each team page says which.",
+    "note": "Banks and brokers: net of interest expense"
+  },
+  {
+    "title": "Standings",
+    "text": "Revenue growth over the past year, minus the median growth in the company’s own conference. Banks are measured against banks and fintechs against fintechs.",
+    "note": "Margins are capped at 20 points. Ties go to the company with the higher win rate. A win is revenue above the prior quarter"
+  },
+  {
+    "title": "Adjusted Growth",
+    "text": "Growth from acquisitions, one-time gains and losses, and changes in the value of investments are excluded. The company’s own adjusted figure is used, or one calculated from its filing. If neither exists, the company is placed level with its conference.",
+    "note": "Each adjustment is on the company’s page with its source. Acquisitions count when they add two points or more"
+  },
+  {
+    "title": "Private Equity",
+    "text": "Most of these firms report gains and losses on their own funds as revenue, so they are ranked on fee growth where it is on file and placed level with their conference where it is not.",
+    "note": "Blue Owl earns almost all of its revenue from fees and is ranked on it"
+  },
+  {
+    "title": "Calendar",
+    "text": "Fiscal quarters are placed in the calendar quarter they end in."
+  },
+  {
+    "title": "Playoffs",
+    "text": "Leaders of every conference with at least three ranked teams, then the next best, 16 in all. Seeds follow the standings.",
+    "note": "Best of three: annual growth, quarterly growth and win rate, each measured against the conference. Ties go to the higher seed"
+  },
+  {
+    "title": "Scorecard",
+    "text": "Third quarter of 2026, from each company’s release or filing, linked in the table.",
+    "note": "Adjusted: the bank’s own figure without items it calls unusual. Banks choose different items. A bank with no adjusted figure keeps the reported one, or shows a dash if it adjusted other metrics"
+  },
+  {
+    "title": "Bank Metrics",
+    "text": "Return on tangible equity: profit over shareholders’ equity without goodwill. Efficiency ratio: costs over revenue. CET1: core capital over risk-weighted assets. Net interest margin reflects business mix, so it isn’t ranked.",
+    "note": "JPMorgan: overhead ratio and managed margin"
+  },
+  {
+    "title": "Insurance Metrics",
+    "text": "Combined ratio: claims and expenses over premiums, so under 100% is an underwriting profit. Underlying leaves out catastrophes and changes to earlier years’ claims. Premium growth: net premiums written, against a year earlier.",
+    "note": "Chubb and AIG: property and casualty business only. Progressive doesn’t publish an underlying figure"
+  },
+  {
+    "title": "Earnings Picks",
+    "text": "Report dates come from company announcements, linked on each row. Citi’s date comes from a schedule that cites its investor page. Picks close at the report time, or 6:00 AM Eastern when no time is given.",
+    "note": "Picks are over or under the prior quarter’s revenue"
+  },
+  {
+    "title": "Business Models",
+    "text": "Payers, pricing and examples are general to each type of business. Examples use round numbers for illustration."
+  },
+  {
+    "title": "Leadership",
+    "text": "Company websites, filings and news reports, each linked. Titles follow one style, so a company’s own wording can differ. Unannounced departures can be missed."
+  },
+  {
+    "title": "Company History",
+    "text": "Each of the {chapters} chapters and {figures} key figure profiles links to a page that supports it.",
+    "note": "Key figures, rivals and key events are editorial selections"
+  },
+  {
+    "title": "Upcoming Events",
+    "text": "Report dates, leadership appointments and company plans, each linked to its article or release.",
+    "note": "Plans can change after publication"
+  },
+  {
+    "title": "News",
+    "text": "Checked through the day across all 96 teams. Articles link to the original and are removed after 60 days. Stock-tip sites, social feeds and crypto promotion are left out."
+  },
+  {
+    "title": "Share Prices",
+    "text": "Data provided by Twelve Data, or by TradingView widgets on the public site."
+  },
+  {
+    "title": "Coins",
+    "text": "Virtual currency with no cash value. Trades and Fantasy Five settle on closing prices and reported revenue. Career profit counts wins only."
+  },
+  {
+    "title": "Fantasy Five Opponents",
+    "text": "Automated lineups, each built on one investing style."
+  },
+  {
+    "title": "Accounts",
+    "text": "Your display name, crest and record appear on the leaderboard. Theses, target role and followed teams are private. Guest progress stays in the browser."
+  },
+  {
+    "title": "Performance Report",
+    "text": "Built from your closed trades. Records are not independently verified.",
+    "note": "A thesis locks 30 minutes after the position is opened"
+  },
+  {
+    "title": "Jobs",
+    "text": "Apply links open each company’s own careers site, last checked December 22, 2026. Entry-level roles and skills are common in the industry, not a list of what a company is hiring for."
+  },
+  {
+    "title": "Crests",
+    "text": "Drawn for Finance League from each ticker symbol and company color. No company logos are used."
+  },
+  {
+    "title": "Methodology",
+    "text": "Revenue is stored in a SQL database. SQL queries calculate growth, streaks, standings, the playoff bracket, scorecard ranks and head to head results. Python loads and checks the data.",
+    "note": "New results between updates are calculated on the page the same way"
+  },
+  {
+    "title": "Independence",
+    "text": "No ties to any company shown. Not investment advice."
+  }
+]

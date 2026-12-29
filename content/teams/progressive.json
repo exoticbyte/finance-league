@@ -1,0 +1,194 @@
+{
+  "color": "#0077c8",
+  "tagline": "Said yes to drivers other insurers turned down",
+  "summary": "Progressive is one of the largest U.S. auto insurers. It built its business on data-driven pricing and on covering drivers other insurers declined.",
+  "business": "Premiums on car insurance, sold directly and through agents.",
+  "website": "https://www.progressive.com",
+  "founded": 1937,
+  "origin": "Joseph Lewis and Jack Green",
+  "knownFor": [
+    "Flo",
+    "Snapshot",
+    "Name Your Price"
+  ],
+  "rival": "allstate",
+  "inIndexSince": "1997",
+  "careers": {
+    "jobs": "https://careers.progressive.com/en/search/jobs/",
+    "students": "https://careers.progressive.com/search/job-level/entry-level/jobs"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1937",
+      "title": "Founded in Cleveland",
+      "text": "Joseph Lewis and Jack Green let drivers pay in installments and open a drive-in claims office.",
+      "source": {
+        "name": "Progressive",
+        "url": "https://www.progressive.com/about/history/"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1956",
+      "title": "Begins Insuring High-Risk Drivers",
+      "text": "It sets up a company for people other insurers turn away, and learns to price them.",
+      "source": {
+        "name": "Progressive",
+        "url": "https://www.progressive.com/about/history/"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1990",
+      "title": "Launches 24-Hour Claims Service",
+      "text": "Two years after California voters force insurance prices down, it starts offering claims service at any hour of the day. Its first vehicles for meeting customers after a crash hit the road in 1994.",
+      "source": {
+        "name": "Progressive",
+        "url": "https://progressive.com/about/history/"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1997",
+      "title": "Sells the First Car Policy Online",
+      "text": "It is the first to sell a car policy online, after becoming the first with a website.",
+      "isDefining": true,
+      "source": {
+        "name": "Progressive",
+        "url": "https://www.progressive.com/about/history/"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2008",
+      "title": "Introduces Flo",
+      "text": "A cheerful store clerk in white appears in the ads and stays.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flo_(Progressive)"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2016",
+      "title": "Tricia Griffith Named Chief Executive",
+      "text": "She becomes chief executive. She had joined the company in 1988 as a claims representative.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tricia_Griffith"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Peter Lewis",
+      "role": "Chief Executive, 1965 to 2000",
+      "text": "He and his mother borrowed $2.5 million to buy control of Progressive in 1965, when it had 40 employees. He became chief executive.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peter_B._Lewis"
+      }
+    },
+    {
+      "name": "Tricia Griffith",
+      "role": "Chief Executive",
+      "text": "Moved up through claims, human resources and customer operations.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tricia_Griffith"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Personal Auto",
+      "text": "Premiums, less claims and expenses",
+      "kind": "premium"
+    },
+    {
+      "name": "Commercial and Property",
+      "text": "Trucking, contractors and home",
+      "kind": "premium"
+    },
+    {
+      "name": "Investment Income",
+      "text": "Yield on the float",
+      "kind": "float"
+    }
+  ],
+  "people": [
+    {
+      "name": "Tricia Griffith",
+      "role": "President and chief executive",
+      "since": "2016",
+      "checked": "2026-12-28",
+      "source": "https://www.progressive.com/about/leadership/"
+    },
+    {
+      "name": "Andrew Quigg",
+      "role": "Finance chief",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.progressive.com/about/leadership/"
+    },
+    {
+      "name": "Bill Clawson",
+      "role": "Head of people",
+      "since": "2021",
+      "checked": "2026-12-28",
+      "source": "https://www.progressive.com/about/leadership/"
+    },
+    {
+      "name": "Steve Broz",
+      "role": "Chief information officer",
+      "since": "2016",
+      "checked": "2026-12-28",
+      "source": "https://www.progressive.com/about/leadership/"
+    },
+    {
+      "name": "Jim Curtis",
+      "role": "President, personal lines",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.progressive.com/about/leadership/"
+    },
+    {
+      "name": "Lori Niederst",
+      "role": "Chief personal lines officer",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.progressive.com/about/leadership/"
+    },
+    {
+      "name": "Karen Bailo",
+      "role": "President, commercial lines",
+      "since": "2020",
+      "checked": "2026-12-28",
+      "source": "https://www.progressive.com/about/leadership/"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 2027",
+      "text": "Personal Lines President Pat Callahan Retires",
+      "outlet": "Progressive",
+      "url": "https://www.progressive.com/about/leadership/",
+      "until": "2027-01-31"
+    },
+    {
+      "when": "January 29",
+      "text": "California Reviews Whether Its Auto Rates Are Justified",
+      "outlet": "InsuranceNewsNet",
+      "url": "https://insurancenewsnet.com/oarticle/commissioner-lara-demands-major-auto-insurers-justify-rates-as-california-fights-high-insurance-costs",
+      "until": "2027-01-29"
+    },
+    {
+      "when": "Pending",
+      "text": "Closing the $1.2 Billion Fetch Pet Insurance Deal",
+      "outlet": "Progressive",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000080661/000008066126000396/progressivedecember2026ann.htm",
+      "until": "2027-03-23"
+    }
+  ]
+}

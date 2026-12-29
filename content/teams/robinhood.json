@@ -1,0 +1,172 @@
+{
+  "color": "#ccff00",
+  "tagline": "Dropped commissions in 2015, and the big brokers followed",
+  "summary": "Robinhood provides commission-free trading, retirement accounts and crypto through its mobile app. Its zero-commission model was later adopted across the brokerage industry.",
+  "business": "Payments from trading firms that fill its customers’ orders, plus interest and subscriptions.",
+  "website": "https://www.robinhood.com",
+  "founded": 2013,
+  "origin": "Vlad Tenev and Baiju Bhatt",
+  "knownFor": [
+    "Zero-Fee Trading",
+    "Robinhood Gold",
+    "The Green Feather"
+  ],
+  "rival": "coinbase",
+  "inIndexSince": "2025",
+  "careers": {
+    "jobs": "https://careers.robinhood.com/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "2013",
+      "title": "Founded by Two Stanford Classmates",
+      "text": "Vlad Tenev and Baiju Bhatt, former Stanford classmates who had built high-speed trading platforms for financial firms in New York, start Robinhood in April 2013.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Robinhood_Markets"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2015",
+      "title": "Launches Commission-Free Trading",
+      "text": "The app opens to a waiting list of nearly a million people.",
+      "source": {
+        "name": "Robinhood",
+        "url": "https://robinhood.com/newsroom/start-investing-stop-paying"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2019",
+      "title": "Rivals Drop Their Commissions",
+      "text": "Schwab, TD Ameritrade and E*Trade all drop their commissions to zero within days of each other in October.",
+      "source": {
+        "name": "NPR",
+        "url": "https://www.npr.org/2019/10/01/766110889/schwab-cuts-commissions-to-zero-as-free-trading-edges-toward-the-norm"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2021",
+      "title": "Restricts GameStop Trading",
+      "text": "It stops customers buying GameStop, the most talked-about stock in the country, when its clearinghouse asks for about $3 billion more in collateral. Customers revolt and Congress holds a hearing.",
+      "isDefining": true,
+      "source": {
+        "name": "Reuters",
+        "url": "https://news.yahoo.com/analysis-robinhood-ceos-u-lawmaker-110608359.html"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2025",
+      "title": "Joins the S&P 500",
+      "text": "It joins the index in September after the stock multiplies in value.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Vlad Tenev",
+      "role": "Co-Founder and Chief Executive",
+      "text": "Born in Bulgaria, he gave up plans for a mathematics doctorate to start companies with Baiju Bhatt.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Tenev"
+      }
+    },
+    {
+      "name": "Baiju Bhatt",
+      "role": "Co-Founder",
+      "text": "Focused on the product and design of its app. He later founded a space-based solar energy company.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Baiju_Bhatt"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Payment for Order Flow",
+      "text": "Market makers pay for options, crypto and stock orders",
+      "kind": "orderflow"
+    },
+    {
+      "name": "Net Interest Income",
+      "text": "Margin loans, cash sweep and securities lending",
+      "kind": "margin"
+    },
+    {
+      "name": "Subscriptions",
+      "text": "Robinhood Gold",
+      "kind": "software"
+    }
+  ],
+  "people": [
+    {
+      "name": "Vlad Tenev",
+      "role": "Chairman, chief executive and co-founder",
+      "since": "2020",
+      "checked": "2026-12-28",
+      "source": "https://investors.robinhood.com/governance/leadership-team/default.aspx"
+    },
+    {
+      "name": "Shiv Verma",
+      "role": "Finance chief",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://investors.robinhood.com/governance/leadership-team/default.aspx"
+    },
+    {
+      "name": "Connie Schan",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://investors.robinhood.com/governance/leadership-team/default.aspx"
+    },
+    {
+      "name": "Steve Quirk",
+      "role": "Brokerage chief",
+      "checked": "2026-12-28",
+      "source": "https://investors.robinhood.com/governance/leadership-team/default.aspx"
+    },
+    {
+      "name": "Johann Kerbrat",
+      "role": "Head of crypto and international",
+      "checked": "2026-12-28",
+      "source": "https://investors.robinhood.com/governance/leadership-team/default.aspx"
+    },
+    {
+      "name": "Dan Gallagher",
+      "role": "Chief legal, compliance and corporate affairs officer",
+      "checked": "2026-12-28",
+      "source": "https://investors.robinhood.com/governance/leadership-team/default.aspx"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 7",
+      "text": "Public Comments Close on Its Trust Bank Bid",
+      "outlet": "FinanceFeeds",
+      "url": "https://financefeeds.com/robinhood-bank-charter-occ-public-comments-close-january-7/",
+      "until": "2027-01-07"
+    },
+    {
+      "when": "January 8",
+      "text": "Supreme Court Weighs Taking Its Sports Contracts Case",
+      "outlet": "DeFi Rate",
+      "url": "https://defirate.com/news/supreme-court-january-three-prediction/",
+      "until": "2027-01-11"
+    },
+    {
+      "when": "Pending",
+      "text": "Federal Decision on a Crypto Trust Bank Charter",
+      "outlet": "Banking Dive",
+      "url": "https://www.bankingdive.com/news/robinhood-payward-kraken-occ-charter-application-conditional-approval-boom/886752/",
+      "until": "2027-03-24"
+    }
+  ]
+}

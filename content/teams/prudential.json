@@ -1,0 +1,167 @@
+{
+  "color": "#0050b5",
+  "tagline": "Rock of Gibraltar on the logo since 1896",
+  "summary": "Prudential provides life insurance, retirement products and asset management through PGIM. The Rock of Gibraltar has been its logo since 1896.",
+  "business": "Premiums on life insurance and retirement products, plus fees from managing money.",
+  "website": "https://www.prudential.com",
+  "founded": 1875,
+  "origin": "John Dryden",
+  "knownFor": [
+    "The Rock",
+    "Life Insurance",
+    "PGIM"
+  ],
+  "rival": "metlife",
+  "inIndexSince": "2002",
+  "careers": {
+    "jobs": "https://jobs.prudential.com/us-en"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1875",
+      "title": "Founded in Newark",
+      "text": "John Dryden founds it as the Widows and Orphans Friendly Society. Its only product at first is burial insurance.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prudential_Financial"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1896",
+      "title": "Adopts the Rock of Gibraltar",
+      "text": "An advertising man sees rocks from his train between Newark and New York and comes up with a motto: Prudential has the strength of Gibraltar.",
+      "source": {
+        "name": "NYU Stern",
+        "url": "https://pages.stern.nyu.edu/~gsimon/InsuranceHistoryPage/RockOfGibraltar.pdf"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2001",
+      "title": "Goes Public",
+      "text": "Its shares begin trading on the New York Stock Exchange on December 13, 2001.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prudential_Financial"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2012",
+      "title": "Takes On General Motors’ Pensions",
+      "text": "It takes on the retirement payments of about 110,000 former GM salaried workers and receives roughly $25 billion to cover them.",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2012/11/02/prudential-completes-pension-transfer-agreement-with-general-motors-co.html"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2025",
+      "title": "Andy Sullivan Named Chief Executive",
+      "text": "He takes over from Charles Lowrey.",
+      "source": {
+        "name": "Prudential",
+        "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312524269980/d908564dex991.htm"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "John Dryden",
+      "role": "Founder",
+      "text": "Founded the company in Newark in 1875 and was its president from 1881 until his death in 1911. He was a U.S. senator from 1902 to 1907.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_F._Dryden"
+      }
+    },
+    {
+      "name": "Art Ryan",
+      "role": "Chief Executive, 1994 to 2007",
+      "text": "The first chief executive chosen from outside the company.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arthur_F._Ryan"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Retirement Strategies",
+      "text": "Pension risk transfers and annuities",
+      "kind": "annuity"
+    },
+    {
+      "name": "Life Insurance",
+      "text": "U.S. policies and a large Japanese business",
+      "kind": "premium"
+    },
+    {
+      "name": "PGIM",
+      "text": "Asset management fees",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Andy Sullivan",
+      "role": "Chairman and chief executive",
+      "since": "2025",
+      "checked": "2026-12-28",
+      "source": "https://news.prudential.com/us-en/company-info/leadership"
+    },
+    {
+      "name": "Yanela Frias",
+      "role": "Finance chief",
+      "since": "2024",
+      "checked": "2026-12-28",
+      "source": "https://news.prudential.com/us-en/company-info/leadership/yanela-frias"
+    },
+    {
+      "name": "Vicki Walia",
+      "role": "Head of people",
+      "since": "2025",
+      "checked": "2026-12-28",
+      "source": "https://news.prudential.com/us-en/company-info/leadership"
+    },
+    {
+      "name": "Scott Case",
+      "role": "Head of technology and operations",
+      "since": "2024",
+      "checked": "2026-12-28",
+      "source": "https://news.prudential.com/us-en/company-info/leadership"
+    },
+    {
+      "name": "Jacques Chappuis",
+      "role": "Chief executive, PGIM asset management",
+      "checked": "2026-12-28",
+      "source": "https://news.prudential.com/us-en/company-info/leadership"
+    },
+    {
+      "name": "Phil Waldeck",
+      "role": "Head of U.S. businesses",
+      "checked": "2026-12-28",
+      "source": "https://news.prudential.com/us-en/company-info/leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "February 1",
+      "text": "Japan Units Expect to Resume New Sales",
+      "outlet": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/prudential-sees-1-3b-hit-140202466.html",
+      "until": "2027-02-01"
+    },
+    {
+      "when": "Second Half of 2027",
+      "text": "Closing the $4 Billion Brazil and Mexico Sale",
+      "outlet": "Prudential",
+      "url": "https://news.prudential.com/us-en/latest-news/prudential-news/2026/Q4/Prudential-Financial-announces-sale-of-Prudential-of-Brazil-and-Prudential-of-Mexico-to-CNP-Assurances",
+      "until": "2027-12-31"
+    }
+  ]
+}

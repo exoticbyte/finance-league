@@ -1,0 +1,171 @@
+{
+  "color": "#2b6cb0",
+  "tagline": "Growth stocks, picked from Baltimore",
+  "summary": "T. Rowe Price manages mutual funds and retirement accounts from Baltimore. Its founder was an early advocate of growth stock investing.",
+  "business": "A yearly percentage of the money in its funds, much of it retirement savings.",
+  "website": "https://www.troweprice.com",
+  "founded": 1937,
+  "origin": "Thomas Rowe Price Jr.",
+  "knownFor": [
+    "Growth Stock Investing",
+    "Retirement Funds",
+    "Baltimore"
+  ],
+  "rival": "fidelity",
+  "inIndexSince": "2019",
+  "careers": {
+    "jobs": "https://www.troweprice.com/en/us/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1937",
+      "title": "Founded in Baltimore",
+      "text": "Thomas Rowe Price Jr. founds the firm in Baltimore. He becomes best known for developing the growth stock approach to investing.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/T._Rowe_Price"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1950",
+      "title": "Launches the Growth Stock Fund",
+      "text": "He opens it for clients who want to invest on behalf of their children, and charges no sales fee.",
+      "source": {
+        "name": "Encyclopedia.com",
+        "url": "https://encyclopedia.com/books/politics-and-business-magazines/t-rowe-price-associates-inc"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "1986",
+      "title": "Goes Public",
+      "text": "Now running 17 funds, the firm sells shares to the public and starts trading on Nasdaq.",
+      "source": {
+        "name": "T. Rowe Price",
+        "url": "https://troweprice.com/corporate/en/what-sets-us-apart/history.html"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2002",
+      "title": "Launches Target-Date Funds",
+      "text": "It launches four retirement date funds, aimed at 2010, 2020, 2030 and 2040. Twenty years later the lineup has more than 100 products.",
+      "source": {
+        "name": "T. Rowe Price",
+        "url": "https://investors.troweprice.com/static-files/bac08bf8-0ae8-4452-8abc-6c98072c7747"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2021",
+      "title": "Acquires Oak Hill Advisors",
+      "text": "The deal, announced at up to $4.2 billion, takes a stock picker into private lending.",
+      "source": {
+        "name": "S&P Global",
+        "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2021/10/t-rowe-price-to-buy-oak-hill-advisors-for-up-to-4-2b-67318051"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Thomas Rowe Price Jr.",
+      "role": "Founder",
+      "text": "Started the firm in Baltimore in 1937 and is best known for developing the growth stock approach to investing.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/T._Rowe_Price"
+      }
+    },
+    {
+      "name": "Brian Rogers",
+      "role": "Chairman, 2007 to 2019",
+      "text": "Began his career at the firm in 1982, was investment chief from 2004 to 2017 and stayed on as non-executive chairman until he retired in 2019.",
+      "source": {
+        "name": "Lowe’s",
+        "url": "https://corporate.lowes.com/investors/corporate-governance/board-of-directors/brian-c-rogers"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Advisory Fees",
+      "text": "Basis points on assets under management",
+      "kind": "aum"
+    },
+    {
+      "name": "Retirement",
+      "text": "401(k) recordkeeping and target-date funds",
+      "kind": "recordkeep"
+    },
+    {
+      "name": "Private Credit",
+      "text": "Fees through Oak Hill Advisors",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Rob Sharps",
+      "role": "Chair and chief executive",
+      "checked": "2026-12-27",
+      "source": "https://www.troweprice.com/en/about-us/leadership"
+    },
+    {
+      "name": "Jen Dardis",
+      "role": "Finance chief",
+      "checked": "2026-12-27",
+      "source": "https://www.troweprice.com/en/about-us/leadership"
+    },
+    {
+      "name": "Eric Veiel",
+      "role": "President",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://www.troweprice.com/en/dk/press/2026/press-release--t--rowe-price-expands-leadership-team"
+    },
+    {
+      "name": "Michelle Swanenburg",
+      "role": "Head of people",
+      "checked": "2026-12-27",
+      "source": "https://www.troweprice.com/en/about-us/leadership"
+    },
+    {
+      "name": "Dee Sawyer",
+      "role": "Head of global distribution",
+      "checked": "2026-12-27",
+      "source": "https://www.troweprice.com/en/about-us/leadership"
+    },
+    {
+      "name": "Ramon Richards",
+      "role": "Head of technology",
+      "checked": "2026-12-27",
+      "source": "https://www.troweprice.com/en/about-us/leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "December 31",
+      "text": "Four Bond Strategies Add a Portfolio Manager",
+      "outlet": "StockTitan",
+      "url": "https://www.stocktitan.net/news/TROW/t-rowe-price-builds-on-collaborative-investment-approach-with-u7l7kxcexk45.html",
+      "until": "2026-12-31"
+    },
+    {
+      "when": "January 1",
+      "text": "New Managers Join Several Stock Funds",
+      "outlet": "StockTitan",
+      "url": "https://www.stocktitan.net/news/TROW/t-rowe-price-builds-on-collaborative-investment-approach-with-u7l7kxcexk45.html",
+      "until": "2027-01-01"
+    },
+    {
+      "when": "2027",
+      "text": "Steven Krichbaum Heads T. Rowe Price Investment Management",
+      "outlet": "T. Rowe Price",
+      "url": "https://www.troweprice.com/en/us/press/2026/press-release-steph-jackson-retirement",
+      "until": "2027-03-26"
+    }
+  ]
+}

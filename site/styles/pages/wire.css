@@ -1,0 +1,80 @@
+/* The Wire. */
+
+.wire-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+  margin: 24px 0 8px;
+}
+
+.wire-page {
+  max-width: 1180px;
+}
+
+.wire-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 56px;
+  align-items: start;
+
+  @media (max-width: 1000px) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  aside {
+    display: grid;
+    gap: 34px;
+    padding-top: 30px;
+
+    @media (max-width: 1000px) {
+      padding-top: 0;
+    }
+  }
+}
+
+.most-news {
+  li a {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr) auto;
+    gap: 12px;
+    align-items: center;
+    min-height: 46px;
+    border-top: 1px solid var(--line);
+  }
+
+  li a:hover b {
+    text-decoration: underline;
+  }
+
+  b {
+    font-weight: 650;
+    font-size: var(--text-md);
+  }
+
+  small {
+    color: var(--ink-soft);
+    font-size: var(--text-sm);
+  }
+}
+
+#wire-list {
+  ul:first-of-type li:nth-child(n + 4) .feed-detail,
+  ul ~ ul .feed .feed-detail,
+  ul.feed ~ h2 ~ ul .feed-detail {
+    display: none;
+  }
+
+  .feed li {
+    padding-block: 13px;
+  }
+}
+
+.month {
+  margin: 28px 0 4px;
+  font-size: var(--text-4xl);
+  color: var(--ink);
+  margin-top: 20px;
+}

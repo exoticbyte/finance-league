@@ -1,0 +1,133 @@
+/* The row of tabs on a team page. */
+
+.tabs {
+  display: flex;
+  gap: 2px;
+  overflow-x: auto;
+  padding: 0 clamp(8px, 2.6vw, 30px);
+  scrollbar-width: none;
+  top: var(--header-height);
+  z-index: 5;
+  -webkit-overflow-scrolling: touch;
+
+  button {
+    flex: none;
+    padding: 0 16px;
+    color: var(--ink-soft);
+    font-weight: 650;
+    font-size: var(--text-md);
+    border-bottom: 2px solid transparent;
+
+    @media (max-width: 760px) {
+      padding: 0 9px;
+    }
+  }
+
+  button:hover {
+    color: var(--ink);
+  }
+
+  button[aria-selected="true"] {
+    color: var(--ink);
+    border-bottom-color: var(--ink);
+  }
+
+  button:focus-visible {
+    outline-offset: -3px;
+  }
+}
+
+.tab-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: var(--header-height);
+  background: var(--veil);
+  z-index: 5;
+  padding-right: clamp(16px, 3.4vw, 40px);
+
+  @media (max-width: 760px) {
+    position: static;
+    padding: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    display: contents;
+  }
+
+  .tabs {
+    position: static;
+    border: 0;
+    background: none;
+    backdrop-filter: none;
+    margin-bottom: -1px;
+
+    @media (max-width: 760px) {
+      position: sticky;
+      top: 57px;
+      z-index: 9;
+      display: grid;
+      grid-template-columns: repeat(5, auto);
+      justify-content: space-between;
+      padding: 0 8px;
+      background: var(--bg);
+      border-bottom: 1px solid var(--line);
+      margin: 0;
+      overflow: visible;
+    }
+  }
+
+  .tabs button {
+    height: 58px;
+
+    @media (max-width: 760px) {
+      height: 50px;
+    }
+  }
+
+  .team-actions {
+    order: 3;
+
+    @media (max-width: 760px) {
+      display: flex;
+      padding: 14px 16px 6px;
+    }
+  }
+}
+
+.team-actions {
+  display: flex;
+  gap: 8px;
+  flex: none;
+
+  .button {
+    height: 40px;
+    padding: 0 14px;
+
+    @media (max-width: 760px) {
+      flex: 1;
+      height: 44px;
+    }
+  }
+
+  .button.primary {
+    margin: 0;
+    padding: 0 18px;
+    flex: none;
+
+    @media (max-width: 760px) {
+      flex: 1;
+    }
+  }
+}
+
+.bar-team {
+  display: none;
+  align-items: center;
+  gap: 10px;
+  order: -1;
+  padding-left: clamp(16px, 3.4vw, 40px);
+}

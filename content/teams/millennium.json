@@ -1,0 +1,144 @@
+{
+  "color": "#2a3657",
+  "tagline": "Hundreds of trading teams, one set of risk limits",
+  "summary": "Millennium is a multi-manager hedge fund firm. Hundreds of independent teams invest separately under strict, centrally managed risk limits.",
+  "business": "A share of the profits its many trading teams earn, with costs passed on to investors.",
+  "website": "https://www.mlp.com",
+  "founded": 1989,
+  "origin": "Izzy Englander",
+  "knownFor": [
+    "Independent Trading Teams",
+    "Tight Risk Limits",
+    "Multi-Manager"
+  ],
+  "rival": "citadel",
+  "code": "MILL",
+  "careers": {
+    "jobs": "https://career.mlp.com/careers",
+    "students": "https://www.mlp.com/careers/students/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1989",
+      "title": "Founded With $35 Million",
+      "text": "Izzy Englander starts again with $35 million after his first firm closes amid a partner’s legal trouble. He gives small teams their own money to run and cuts it fast when they lose. Much of the industry now copies the structure.",
+      "isDefining": true,
+      "source": {
+        "name": "Money Crashers",
+        "url": "https://www.moneycrashers.com/largest-hedge-fund-firms/"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2008",
+      "title": "Loses 3% in the Financial Crisis",
+      "text": "It loses about 3 percent in the worst year for hedge funds on record. It has had only one losing year since it began.",
+      "source": {
+        "name": "Institutional Investor",
+        "url": "https://bsporigin.institutionalinvestor.com/article/2btg4ev8ebs6h5yplem0w/premium/izzy-englanders-growth-strategy-for-millennium"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2025",
+      "title": "Sells Its First Outside Stake",
+      "text": "It sells a stake of about 15 percent, its first, at a value near $14 billion.",
+      "source": {
+        "name": "Hedgeweek",
+        "url": "https://hedgeweek.com/news/millennium-sells-2bn-minority-stake-to-diversify-ownership"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Izzy Englander",
+      "role": "Founder",
+      "text": "Grew up in Brooklyn, the son of Polish immigrants, and traded stocks in high school.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel_Englander"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Performance Fees",
+      "text": "A share of trading profits",
+      "kind": "perf"
+    },
+    {
+      "name": "Pass-Through Expenses",
+      "text": "Investors cover the cost of running the platform",
+      "kind": "passthru"
+    }
+  ],
+  "people": [
+    {
+      "name": "Izzy Englander",
+      "role": "Founder, chairman and chief executive",
+      "since": "1989",
+      "checked": "2026-12-28",
+      "source": "https://www.mlp.com/leadership/"
+    },
+    {
+      "name": "Daniel Widawsky",
+      "role": "Finance and administrative chief",
+      "checked": "2026-12-28",
+      "source": "https://www.mlp.com/leadership/"
+    },
+    {
+      "name": "Ajay Nagpal",
+      "role": "President and chief operating officer",
+      "checked": "2026-12-28",
+      "source": "https://www.mlp.com/leadership/"
+    },
+    {
+      "name": "Philip Berlinski",
+      "role": "Co-chief operating officer",
+      "checked": "2026-12-28",
+      "source": "https://www.mlp.com/leadership/"
+    },
+    {
+      "name": "Lena Tamarkin",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://www.mlp.com/leadership/"
+    },
+    {
+      "name": "Vlad Torgovnik",
+      "role": "Chief information officer",
+      "checked": "2026-12-28",
+      "source": "https://www.mlp.com/leadership/"
+    },
+    {
+      "name": "Justin Gmelich",
+      "role": "Co-chief investment officer",
+      "checked": "2026-12-28",
+      "source": "https://www.mlp.com/leadership/"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 2027",
+      "text": "JPMorgan’s Daniel Pinto Joins the Trustee Board",
+      "outlet": "Billionaires.Africa",
+      "url": "https://www.billionaires.africa/2026/12/21/hedge-fund-billionaire-izzy-englander-adds-jpmorgans-daniel-pinto-to-millennium-succession-board/",
+      "until": "2027-01-31"
+    },
+    {
+      "when": "Year-End",
+      "text": "2026 Return, Up 6.6% Through November",
+      "outlet": "Hedgeweek",
+      "url": "https://hedgeweek.com/news/point72-millennium-and-citadel-post-gains-amid-november-market-selloff",
+      "until": "2027-01-20"
+    },
+    {
+      "when": "From 2028",
+      "text": "Trading Physical Gas and Power",
+      "outlet": "Hedgeweek",
+      "url": "https://hedgeweek.com/news/hedgeweekender-two-sigmas-20bn-question-managers-turn-defensive-and-a-big-week-for-family-offices",
+      "until": "2028-01-31"
+    }
+  ]
+}

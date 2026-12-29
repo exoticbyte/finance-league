@@ -1,0 +1,188 @@
+{
+  "color": "#3a7d1e",
+  "tagline": "Peter Lynch’s old firm, still under family control",
+  "summary": "Fidelity manages mutual funds and retirement plans and operates a national brokerage. It is still controlled by the family of its founder.",
+  "business": "Fees on the funds and retirement plans it runs, plus brokerage and interest.",
+  "website": "https://www.fidelity.com",
+  "founded": 1946,
+  "origin": "Edward Johnson II",
+  "knownFor": [
+    "The Magellan Fund",
+    "401(k) Plans",
+    "Zero-Fee Index Funds"
+  ],
+  "rival": "vanguard",
+  "code": "FID",
+  "annualRevenue": {
+    "revenue": 37700,
+    "growth": 15,
+    "yearTo": "December 2025",
+    "source": "https://about.fidelity.com/data-and-insights/2025-annual-report"
+  },
+  "careers": {
+    "jobs": "https://jobs.fidelity.com/en/jobs/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1946",
+      "title": "Founded in Boston",
+      "text": "A Boston lawyer takes over a small fund and starts the company that manages it.",
+      "source": {
+        "name": "Encyclopedia.com",
+        "url": "https://encyclopedia.com/books/politics-and-business-magazines/fidelity-investments-inc"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1977",
+      "title": "Peter Lynch Takes Over Magellan",
+      "text": "The fund has about $18 million. Over the next 13 years he returns 29 percent a year on average, and it grows to more than $14 billion.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peter_Lynch"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1982",
+      "title": "Begins Offering 401(k) Plans",
+      "text": "It starts offering a new kind of retirement account to companies and becomes one of the largest providers of them.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fidelity_Investments"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2014",
+      "title": "Abigail Johnson Named Chief Executive",
+      "text": "The founder’s granddaughter becomes chief executive, taking over from her father.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fidelity_Investments"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2018",
+      "title": "Launches Zero-Fee Index Funds",
+      "text": "It launches index funds that charge nothing at all. It also starts a business that trades and stores cryptocurrency.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fidelity_Investments"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Peter Lynch",
+      "role": "Manager of Magellan",
+      "text": "Told ordinary investors to buy what they know, and stepped down as a fund manager in 1990, at 46.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peter_Lynch"
+      }
+    },
+    {
+      "name": "Ned Johnson",
+      "role": "Chief Executive, 1977 to 2014",
+      "text": "Became chairman and chief executive in 1977. His daughter Abigail took over as chief executive in 2014 and as chairman in 2016.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Edward_Johnson_III"
+      }
+    },
+    {
+      "name": "Abigail Johnson",
+      "role": "Chairman and Chief Executive",
+      "text": "Joined in 1988 as an analyst and portfolio manager, became chief executive in 2014 and chairman in 2016.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abigail_Johnson"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Asset Management",
+      "text": "Basis points on funds and ETFs",
+      "kind": "aum"
+    },
+    {
+      "name": "Workplace",
+      "text": "401(k) and benefits administration",
+      "kind": "recordkeep"
+    },
+    {
+      "name": "Brokerage",
+      "text": "Net interest on client cash, plus trading",
+      "kind": "margin"
+    }
+  ],
+  "people": [
+    {
+      "name": "Abigail Johnson",
+      "role": "Chairman and chief executive",
+      "since": "2014",
+      "checked": "2026-12-27",
+      "source": "https://about.fidelity.com/data-and-insights/2025-annual-report"
+    },
+    {
+      "name": "Kevin Barry",
+      "role": "Finance chief",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://about.fidelity.com/data-and-insights/2025-annual-report"
+    },
+    {
+      "name": "Bob Adams",
+      "role": "Operations chief",
+      "checked": "2026-12-27",
+      "source": "https://www.sifma.org/people/bob-adams"
+    },
+    {
+      "name": "Jennifer Bennett",
+      "role": "Head of people",
+      "checked": "2026-12-27",
+      "source": "https://www.conferencesforwomen.org/ma/"
+    },
+    {
+      "name": "Sharon Brovelli",
+      "role": "President, workplace investing",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://www.investmentnews.com/ria-news/fidelity-executive-leadership-undergoes-another-shakeup/249168"
+    },
+    {
+      "name": "Bart Grenier",
+      "role": "Head of asset management",
+      "checked": "2026-12-27",
+      "source": "https://institutional.fidelity.com/app/proxy/content?literatureURL=%2F9897772.PDF"
+    }
+  ],
+  "plans": [
+    {
+      "when": "First Quarter of 2027",
+      "text": "Early Morning Stock Trading Starts at 4 a.m.",
+      "outlet": "The Boston Globe",
+      "url": "https://www.bostonglobe.com/2026/12/04/business/23-hours-a-day-trading-stock-exchanges-fidelity/",
+      "until": "2027-03-31"
+    },
+    {
+      "when": "Early 2027",
+      "text": "Target Date Funds With a Guaranteed Income Option",
+      "outlet": "Fidelity",
+      "url": "https://www.businesswire.com/news/home/20260610197394/en/Fidelity-Investments-to-Expand-Target-Date-Lineup-With-Launch-of-Guaranteed-Income-Solution",
+      "until": "2027-04-30"
+    },
+    {
+      "when": "By Summer 2027",
+      "text": "Overnight Stock Trading, 22 Hours a Day",
+      "outlet": "The Boston Globe",
+      "url": "https://www.bostonglobe.com/2026/12/04/business/23-hours-a-day-trading-stock-exchanges-fidelity/",
+      "until": "2027-08-31"
+    }
+  ]
+}

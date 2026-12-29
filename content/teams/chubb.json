@@ -1,0 +1,167 @@
+{
+  "color": "#3a3f47",
+  "tagline": "Insured ships first, then mansions and fine art",
+  "summary": "Chubb is a global property and casualty insurer covering businesses, homes, art and marine risks. ACE acquired the company and adopted its name.",
+  "business": "Premiums on business, home and other property insurance, plus investment income.",
+  "website": "https://www.chubb.com",
+  "founded": 1882,
+  "origin": "Thomas Caldecot Chubb",
+  "knownFor": [
+    "Fine Art and Mansions",
+    "ACE",
+    "Global Commercial Insurance"
+  ],
+  "rival": "aig",
+  "inIndexSince": "2010",
+  "careers": {
+    "jobs": "https://careers.chubb.com/",
+    "students": "https://about.chubb.com/careers/early-careers.html"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1882",
+      "title": "Founded to Insure Ships",
+      "text": "Thomas Caldecot Chubb and his son collect $1,000 each from 100 merchants and begin to insure ships and cargo.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chubb_Limited"
+      }
+    },
+    {
+      "kind": "founding",
+      "year": "1985",
+      "title": "ACE Founded in the Cayman Islands",
+      "text": "When liability insurance becomes impossible to buy, 34 large companies set up their own insurer in the Cayman Islands.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chubb_Limited"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2004",
+      "title": "Evan Greenberg Takes Over ACE",
+      "text": "The son of AIG’s chief takes over ACE after leaving his father’s company.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Evan_G._Greenberg"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2016",
+      "title": "ACE Acquires Chubb and Takes Its Name",
+      "text": "The $29.5 billion deal creates the world’s largest publicly traded property and casualty insurer. The buyer takes the seller’s name.",
+      "isDefining": true,
+      "source": {
+        "name": "Insurance Journal",
+        "url": "https://www.insurancejournal.com/news/national/2016/01/27/396592.htm"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2024",
+      "title": "Berkshire Hathaway Reveals Its Stake",
+      "text": "Berkshire Hathaway reveals that the holding it had been building in secret is Chubb.",
+      "source": {
+        "name": "Insurance Journal",
+        "url": "https://www.insurancejournal.com/news/national/2024/05/16/774362.htm"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Evan Greenberg",
+      "role": "Chairman and Chief Executive",
+      "text": "Traveled the country working odd jobs after high school, then spent 25 years at AIG. He joined ACE, now Chubb, in 2001 and became chief executive in 2004.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Evan_G._Greenberg"
+      }
+    },
+    {
+      "name": "Thomas Caldecot Chubb",
+      "role": "Founder",
+      "text": "Started out insuring ships with his son Percy, who ran the firm after him.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Caldecot_Chubb"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Commercial Lines",
+      "text": "Property and casualty premiums worldwide",
+      "kind": "premium"
+    },
+    {
+      "name": "Personal Lines",
+      "text": "High-net-worth home and specialty cover",
+      "kind": "premium"
+    },
+    {
+      "name": "Investment Income",
+      "text": "Yield on the float",
+      "kind": "float"
+    }
+  ],
+  "people": [
+    {
+      "name": "Evan Greenberg",
+      "role": "Chairman and chief executive",
+      "since": "2004",
+      "checked": "2026-12-27",
+      "source": "https://about.chubb.com/who-we-are/leadership.html"
+    },
+    {
+      "name": "Peter Enns",
+      "role": "Finance chief",
+      "since": "2021",
+      "checked": "2026-12-27",
+      "source": "https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/united-states-securities-and-exchange-commission,-form-10-k-chubb-limited.pdf"
+    },
+    {
+      "name": "John Keogh",
+      "role": "President and chief operating officer",
+      "since": "2020",
+      "checked": "2026-12-27",
+      "source": "https://news.chubb.com/2026-07-20-Chubb-Tempest-Re-Announces-Key-Leadership-Changes"
+    },
+    {
+      "name": "Jo Ann Rabitz",
+      "role": "Head of people",
+      "checked": "2026-12-27",
+      "source": "https://about.chubb.com/who-we-are/leadership/jo-ann-rabitz.html"
+    },
+    {
+      "name": "Juan Luis Ortega",
+      "role": "Head of North America insurance",
+      "checked": "2026-12-27",
+      "source": "https://news.chubb.com/2026-04-09-Chubb-Names-Kevin-Rampe-Global-Head-of-Claims"
+    },
+    {
+      "name": "Seshadri Iyer",
+      "role": "Head of operations and technology",
+      "checked": "2026-12-27",
+      "source": "https://about.chubb.com/who-we-are/leadership.html"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 6",
+      "text": "Grupo ASSA Shareholders Vote on the Sale to Chubb",
+      "outlet": "Latin Times",
+      "url": "https://www.latintimes.com/chubb-buy-assa-seguros-1-2-billion-deal-603368",
+      "until": "2027-01-06"
+    },
+    {
+      "when": "2027",
+      "text": "Closing the $1.2 Billion ASSA Seguros Deal",
+      "outlet": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
+      "until": "2027-12-31"
+    }
+  ]
+}

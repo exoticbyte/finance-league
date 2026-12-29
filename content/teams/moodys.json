@@ -1,0 +1,183 @@
+{
+  "color": "#0a3b7c",
+  "tagline": "John Moody gave bonds their letter grades",
+  "summary": "Moody’s provides credit ratings, research and risk analytics. Founder John Moody introduced letter-grade ratings for bonds.",
+  "business": "Fees companies pay to have their debt rated, plus risk software subscriptions.",
+  "website": "https://www.moodys.com",
+  "founded": 1909,
+  "origin": "John Moody",
+  "knownFor": [
+    "Letter Grades",
+    "Bond Ratings",
+    "Risk Models"
+  ],
+  "rival": "sp-global",
+  "inIndexSince": "1998",
+  "careers": {
+    "jobs": "https://careers.moodys.com/en/search-jobs",
+    "students": "https://careers.moodys.com/en/early-careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1909",
+      "title": "Publishes Its First Bond Ratings",
+      "text": "John Moody publishes letter grades for nearly 1,300 railroad bonds in a new annual manual. The panic of 1907 had forced him to sell his first company.",
+      "isDefining": true,
+      "source": {
+        "name": "Hoover Institution",
+        "url": "https://www.hoover.org/node/356822"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1962",
+      "title": "Acquired by Dun & Bradstreet",
+      "text": "The credit reporting company buys it.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moody%27s_Corporation"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1970",
+      "title": "Begins Charging Bond Issuers",
+      "text": "It begins to charge the companies being rated, not only the investors reading the ratings. The practice is still argued over.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moody%27s_Ratings"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2000",
+      "title": "Spun Off as a Public Company",
+      "text": "Dun & Bradstreet spins it off as a separate company on September 30. Warren Buffett’s Berkshire Hathaway holds about 13.5 percent of it today.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moody%27s_Corporation"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2017",
+      "title": "Settles Over Mortgage Ratings",
+      "text": "It pays $864 million over its ratings of mortgage bonds before the financial crisis.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moody%27s_Corporation"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2021",
+      "title": "Acquires RMS",
+      "text": "The $2 billion purchase of a firm that models hurricanes and earthquakes takes it into measuring every kind of risk.",
+      "source": {
+        "name": "Moody’s",
+        "url": "https://ir.moodys.com/press-releases/news-details/2021/Moodys-to-Acquire-RMS-Leader-in-Climate--Natural-Disaster-Risk/default.aspx"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "John Moody",
+      "role": "Founder",
+      "text": "Sold his first company after the panic of 1907, then came back in 1909 with letter grades for railroad bonds.",
+      "source": {
+        "name": "Hoover Institution",
+        "url": "https://www.hoover.org/node/356822"
+      }
+    },
+    {
+      "name": "Ray McDaniel",
+      "role": "Chief Executive, 2005 to 2020",
+      "text": "Retired at the end of 2020 after nearly 34 years at the company, more than 15 of them as chief executive.",
+      "source": {
+        "name": "Business Wire",
+        "url": "https://www.businesswire.com/news/home/20201022005348/en/Moodys-Announces-Leadership-Succession"
+      }
+    },
+    {
+      "name": "Rob Fauber",
+      "role": "Chief Executive Since 2021",
+      "text": "Joined in 2005, led corporate development and then the ratings business, and became operations chief in 2019.",
+      "source": {
+        "name": "Moody’s",
+        "url": "https://ir.moodys.com/press-releases/news-details/2020/Moodys-Announces-Leadership-Succession/default.aspx"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Moody’s Ratings",
+      "text": "Issuers pay to have debt rated",
+      "kind": "ratings"
+    },
+    {
+      "name": "Moody’s Analytics",
+      "text": "Recurring risk, data and compliance software",
+      "kind": "contract"
+    }
+  ],
+  "people": [
+    {
+      "name": "Rob Fauber",
+      "role": "President and chief executive",
+      "since": "2021",
+      "checked": "2026-12-28",
+      "source": "https://ir.moodys.com/corporate-governance/executive-management/default.aspx"
+    },
+    {
+      "name": "Noémie Heuland",
+      "role": "Finance chief",
+      "since": "2024",
+      "checked": "2026-12-28",
+      "source": "https://www.moodys.com/web/en/us/about-us.html"
+    },
+    {
+      "name": "Maral Kazanjian",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://www.moodys.com/web/en/us/about-us/leadership/maral-kazanjian.html"
+    },
+    {
+      "name": "Michael West",
+      "role": "Chief executive, Moody’s Ratings",
+      "since": "2019",
+      "checked": "2026-12-28",
+      "source": "https://ir.moodys.com/corporate-governance/executive-management/default.aspx"
+    },
+    {
+      "name": "Christina Kosmowski",
+      "role": "Chief executive, Moody’s Analytics",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://ir.moodys.com/press-releases/news-details/2026/Moodys-Corporation-Names-Christina-Kosmowski-as-CEO-of-Moodys-Analytics/default.aspx"
+    },
+    {
+      "name": "Timothy Bhatt",
+      "role": "Chief information officer",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://ir.moodys.com/press-releases/news-details/2026/Moodys-Names-Timothy-Bhatt-as-Chief-Information-Officer/default.aspx"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Awaiting Approval",
+      "text": "Minority Stake in Saudi Rating Agency Tassnief",
+      "outlet": "The National",
+      "url": "https://thenationalnews.com/business/markets/2026/12/07/moodys-to-buy-stake-in-saudi-arabias-first-domestic-credit-rating-agency",
+      "until": "2027-03-24"
+    },
+    {
+      "when": "2027",
+      "text": "Headquarters Moves to Brookfield Place in Manhattan",
+      "outlet": "Bloomberg Government",
+      "url": "https://news.bgov.com/new-york-brief/moodys-to-relocate-headquarters-to-nycs-brookfield-place-1",
+      "until": "2027-12-31"
+    }
+  ]
+}

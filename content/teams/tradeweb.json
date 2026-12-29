@@ -1,0 +1,165 @@
+{
+  "color": "#f28c28",
+  "tagline": "Put Treasury trading online in 1998",
+  "summary": "Tradeweb operates electronic markets for government bonds, mortgages, interest rate swaps and other fixed income products.",
+  "business": "Fees when big investors trade bonds and interest-rate contracts on its platform.",
+  "website": "https://www.tradeweb.com",
+  "founded": 1996,
+  "origin": "Lee Olesky and Jim Toffey",
+  "knownFor": [
+    "Treasury Trading",
+    "Request for Quote",
+    "Portfolio Trading"
+  ],
+  "rival": "marketaxess",
+  "careers": {
+    "jobs": "https://www.tradeweb.com/who-we-are/careers",
+    "students": "https://www.tradeweb.com/who-we-are/tradeweb-summer-internship-program/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1998",
+      "title": "Launches Online Treasury Trading",
+      "text": "Lee Olesky and Jim Toffey, who had the idea while at Credit Suisse First Boston, launch the first online market where many dealers trade U.S. government bonds.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tradeweb"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2004",
+      "title": "Sold to Thomson",
+      "text": "The publisher buys it. The dealers return as owners three years later.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tradeweb"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2019",
+      "title": "Goes Public",
+      "text": "Its public offering raises $1.1 billion, the best-performing of 2019 among those above $1 billion.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tradeweb"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2021",
+      "title": "Acquires Nasdaq’s Treasury Platform",
+      "text": "It buys the electronic platform where dealers trade government bonds with each other.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tradeweb"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2023",
+      "title": "Billy Hult Named Chief Executive",
+      "text": "The president of 14 years becomes chief executive.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tradeweb"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Lee Olesky",
+      "role": "Co-Founder",
+      "text": "Left in 1999 to help start BrokerTec, a rival, then returned in 2002 and was chief executive from 2008 through 2022.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lee_Olesky"
+      }
+    },
+    {
+      "name": "Billy Hult",
+      "role": "Chief Executive",
+      "text": "Joined in 2000, became president in 2008 and chief executive in January 2023.",
+      "source": {
+        "name": "Tradeweb",
+        "url": "https://www.tradeweb.com/48d131/globalassets/newsroom/pr-jan-3-2023/new-leadership-press-release-vf.pdf"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Variable Fees",
+      "text": "Commissions on rates, credit and money markets volume",
+      "kind": "txnfee"
+    },
+    {
+      "name": "Subscriptions",
+      "text": "Fixed fees from dealers",
+      "kind": "contract"
+    },
+    {
+      "name": "Market Data",
+      "text": "Mostly licensed through LSEG",
+      "kind": "data"
+    }
+  ],
+  "people": [
+    {
+      "name": "Billy Hult",
+      "role": "Chief executive",
+      "since": "2023",
+      "checked": "2026-12-28",
+      "source": "https://www.tradeweb.com/who-we-are/leadership/"
+    },
+    {
+      "name": "Sara Furber",
+      "role": "Finance chief",
+      "checked": "2026-12-28",
+      "source": "https://www.tradeweb.com/who-we-are/leadership/"
+    },
+    {
+      "name": "Sandra Buchanan",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://www.tradeweb.com/who-we-are/leadership/"
+    },
+    {
+      "name": "Justin Peterson",
+      "role": "Head of technology",
+      "since": "2020",
+      "checked": "2026-12-28",
+      "source": "https://www.tradeweb.com/who-we-are/leadership/justin-peterson/"
+    },
+    {
+      "name": "Enrico Bruni",
+      "role": "Co-head of global markets",
+      "checked": "2026-12-28",
+      "source": "https://www.tradeweb.com/who-we-are/leadership/"
+    },
+    {
+      "name": "Troy Dixon",
+      "role": "Co-head of global markets",
+      "checked": "2026-12-28",
+      "source": "https://www.tradeweb.com/who-we-are/leadership/"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Q1 2027",
+      "text": "UK’s First Digital Government Bond",
+      "outlet": "StockTitan",
+      "url": "https://www.stocktitan.net/news/TW/tradeweb-to-support-the-uk-s-digital-gilt-instrument-rsab0lzdkex5.html",
+      "until": "2027-04-30"
+    },
+    {
+      "when": "First Half of 2027",
+      "text": "Closing the $1.97 Billion Trumid Purchase",
+      "outlet": "Markets Media",
+      "url": "https://www.marketsmedia.com/tradeweb-to-acquire-trumid/",
+      "until": "2027-06-30"
+    }
+  ]
+}

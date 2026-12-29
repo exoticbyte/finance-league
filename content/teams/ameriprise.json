@@ -1,0 +1,173 @@
+{
+  "color": "#1b365d",
+  "tagline": "Two decades inside American Express, then out on its own",
+  "summary": "Ameriprise provides financial planning and asset management. Founded to help ordinary households save, it was owned by American Express for two decades.",
+  "business": "Fees for financial advice and for managing funds, plus insurance and annuities.",
+  "website": "https://www.ameriprise.com",
+  "founded": 1894,
+  "origin": "John Tappan",
+  "knownFor": [
+    "Columbia Threadneedle",
+    "Financial Planning",
+    "RiverSource"
+  ],
+  "rival": "raymond-james",
+  "inIndexSince": "2005",
+  "careers": {
+    "jobs": "https://www.ameriprise.com/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1894",
+      "title": "Founded as Investors Syndicate",
+      "text": "John Elliott Tappan founds Investors Syndicate in Minneapolis, the company that becomes Ameriprise.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ameriprise_Financial"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "1933",
+      "title": "Pays Every Client Through the Depression",
+      "text": "It pays its certificate holders in full through the Depression.",
+      "source": {
+        "name": "Ameriprise",
+        "url": "https://www.ameriprise.com/about/our-company/history"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1984",
+      "title": "Acquired by American Express",
+      "text": "The card company buys the business, then called IDS Financial Services, from Alleghany Corporation.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ameriprise_Financial"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2005",
+      "title": "Spun Off as Ameriprise",
+      "text": "In September 2005, American Express completes the spin-off of its financial advice division as Ameriprise Financial.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ameriprise_Financial"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2010",
+      "title": "Acquires Columbia Funds",
+      "text": "The purchase of Bank of America’s long-term funds for about $1 billion builds what is now Columbia Threadneedle.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ameriprise_Financial"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "John Tappan",
+      "role": "Founder",
+      "text": "Started Investors Syndicate in 1894, when he was 24. It managed $2,500 by the end of its first year.",
+      "source": {
+        "name": "InvestmentNews",
+        "url": "https://investmentnews.com/companies/ameriprise-financial/263073"
+      }
+    },
+    {
+      "name": "Jim Cracchiolo",
+      "role": "Chairman and Chief Executive Since 2005",
+      "text": "Came from American Express with the spinoff and never left.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/James_Cracchiolo"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Advice and Wealth",
+      "text": "Fees on client assets, plus cash spread",
+      "kind": "aum"
+    },
+    {
+      "name": "Asset Management",
+      "text": "Fees at Columbia Threadneedle",
+      "kind": "aum"
+    },
+    {
+      "name": "Retirement and Protection",
+      "text": "Annuities and life insurance",
+      "kind": "annuity"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jim Cracchiolo",
+      "role": "Chairman and chief executive",
+      "since": "2005",
+      "checked": "2026-12-29",
+      "source": "https://www.sec.gov/Archives/edgar/data/820027/000082002726000011/amp-20251231.htm"
+    },
+    {
+      "name": "Walter Berman",
+      "role": "Finance chief",
+      "since": "2005",
+      "checked": "2026-12-29",
+      "source": "https://www.ameriprise.com/binaries/content/assets/ampmicrosites/annual-reports/2025/2025-amp-ar-with-10-k----final----bookmarked.pdf"
+    },
+    {
+      "name": "Kelli Hunter Petruzillo",
+      "role": "Head of people",
+      "since": "2005",
+      "checked": "2026-12-29",
+      "source": "https://www.ameriprise.com/binaries/content/assets/ampmicrosites/annual-reports/2025/2025-amp-ar-with-10-k----final----bookmarked.pdf"
+    },
+    {
+      "name": "Gerard Smyth",
+      "role": "Head of technology, service and operations",
+      "checked": "2026-12-29",
+      "source": "https://www.ameriprise.com/about/our-company/leadership/index"
+    },
+    {
+      "name": "Bill Truscott",
+      "role": "Chief executive, asset management",
+      "checked": "2026-12-29",
+      "source": "https://www.ameriprise.com/about/our-company/leadership/index"
+    },
+    {
+      "name": "Bill Williams",
+      "role": "President, wealth management adviser group",
+      "checked": "2026-12-29",
+      "source": "https://www.ameriprise.com/about/our-company/leadership/index"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Early 2027",
+      "text": "Huntington Clients’ $28 Billion Finishes Moving Over",
+      "outlet": "SEC filing",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000820027/c55cbd10-9eb2-447a-a8e8-887b2e0c0d9f.pdf",
+      "until": "2027-04-30"
+    },
+    {
+      "when": "Mid-2027",
+      "text": "29 More Huntington Advisers Join the Platform",
+      "outlet": "SEC filing",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000820027/c55cbd10-9eb2-447a-a8e8-887b2e0c0d9f.pdf",
+      "until": "2027-08-31"
+    },
+    {
+      "when": "Through September 2028",
+      "text": "$5.5 Billion Share Buyback",
+      "outlet": "Ameriprise",
+      "url": "https://www.ameriprise.com/newsroom/news-releases/ameriprise-financial-announces-additional-usd5.5-billion-share-repurchase-authorization",
+      "until": "2028-09-30"
+    }
+  ]
+}

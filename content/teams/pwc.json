@@ -1,0 +1,204 @@
+{
+  "color": "#d04a02",
+  "tagline": "Keeper of the Oscar ballots since the 1930s",
+  "summary": "PwC provides audit, tax and advisory services as one of the Big Four. It has tabulated Academy Awards ballots since the 1930s.",
+  "business": "Audit, tax and advice, sold by member firms around the world.",
+  "website": "https://www.pwc.com",
+  "founded": 1849,
+  "origin": "Samuel Price and William Cooper",
+  "knownFor": [
+    "The Oscars Ballots",
+    "Big Four",
+    "Audit"
+  ],
+  "rival": "deloitte",
+  "code": "PWC",
+  "annualRevenue": {
+    "revenue": 60200,
+    "growth": 5.7,
+    "yearTo": "June 2026",
+    "source": "https://www.cpapracticeadvisor.com/2026/12/18/kpmg-sees-6-4-increase-in-global-revenue-in-fy-2026/196445/"
+  },
+  "careers": {
+    "jobs": "https://www.pwc.com/us/en/careers.html",
+    "students": "https://jobs-us.pwc.com/us/en/entry-level"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1849",
+      "title": "Samuel Price Opens in London",
+      "text": "He opens in London, and takes Edwin Waterhouse as a partner in 1865.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PricewaterhouseCoopers"
+      }
+    },
+    {
+      "kind": "founding",
+      "year": "1854",
+      "title": "William Cooper Opens in London",
+      "text": "He starts his own practice across the city, and his three brothers join seven years later. The two firms compete until they merge in 1998.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PricewaterhouseCoopers"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1935",
+      "title": "Begins Counting Oscar Votes",
+      "text": "Price Waterhouse begins counting the votes for the Academy Awards, as the Academy tries to ward off mistrust of its own in-house counting.",
+      "source": {
+        "name": "Christian Science Monitor",
+        "url": "https://www.csmonitor.com/1987/0331/losc.html"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1998",
+      "title": "Merges Into PricewaterhouseCoopers",
+      "text": "The two old rivals merge into what is then the largest professional firm in the world.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Four_accounting_firms"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2002",
+      "title": "Sells Its Consulting Business to IBM",
+      "text": "It sells the business for about $3.5 billion, then starts buying its way back into consulting in 2009.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PwC"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2017",
+      "title": "Hands Over the Wrong Oscar Envelope",
+      "text": "A partner hands over the wrong card and La La Land is announced as best picture. The firm keeps the job.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PricewaterhouseCoopers"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Samuel Lowell Price",
+      "role": "Founder",
+      "text": "Opened his accounting practice in London in 1849 and took on Edwin Waterhouse as a partner in 1865.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PwC"
+      }
+    },
+    {
+      "name": "Edwin Waterhouse",
+      "role": "Partner",
+      "text": "Helped found Price Waterhouse with Samuel Lowell Price and William Hopkins Holyland. His brother Alfred designed London’s Natural History Museum.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Edwin_Waterhouse"
+      }
+    },
+    {
+      "name": "William Cooper",
+      "role": "Founder",
+      "text": "Opened his London practice in 1854. It became Cooper Brothers seven years later, when his three brothers joined.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PwC"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Assurance",
+      "text": "Audits and reporting",
+      "kind": "audit"
+    },
+    {
+      "name": "Advisory",
+      "text": "Consulting and deals",
+      "kind": "consult"
+    },
+    {
+      "name": "Tax and Legal",
+      "text": "Compliance and structuring",
+      "kind": "tax"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mohamed Kande",
+      "role": "Global chairman",
+      "since": "2024",
+      "checked": "2026-12-28",
+      "source": "https://www.pwc.com/gx/en/about/leadership.html"
+    },
+    {
+      "name": "Alison Hoover",
+      "role": "Global operations chief",
+      "checked": "2026-12-28",
+      "source": "https://www.pwc.com/gx/en/about/leadership.html"
+    },
+    {
+      "name": "Marc Borggreven",
+      "role": "Global head of people",
+      "checked": "2026-12-28",
+      "source": "https://www.pwc.com/gx/en/about/leadership.html"
+    },
+    {
+      "name": "Paul Griggs",
+      "role": "U.S. senior partner and chief executive",
+      "checked": "2026-12-28",
+      "source": "https://www.pwc.com/us/en/about-us/leadership.html"
+    },
+    {
+      "name": "Marco Amitrano",
+      "role": "Senior partner, U.K. and Middle East",
+      "checked": "2026-12-28",
+      "source": "https://www.pwc.com/gx/en/about/leadership.html"
+    },
+    {
+      "name": "Wes Bricker",
+      "role": "Global chief risk and regulatory officer",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-announces-fy27-global-leadership-team-appointments.html"
+    },
+    {
+      "name": "James Shira",
+      "role": "Global and U.S. head of technology",
+      "checked": "2026-12-28",
+      "source": "https://www.pwc.com/gx/en/about/leadership.html"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Pending",
+      "text": "PwC International Seeks Appeal in Evergrande Negligence Case",
+      "outlet": "Law.com",
+      "url": "https://www.law.com/international-edition/2026/12/18/pwc-international-vows-further-appeal-bid-in-evergrande-audit-dispute/",
+      "until": "2027-03-28"
+    },
+    {
+      "when": "Under Investigation",
+      "text": "UK Regulator Examines Its WH Smith Audit",
+      "outlet": "Financial Reporting Council",
+      "url": "https://www.frc.org.uk/library/enforcement/enforcement-cases/",
+      "until": "2027-03-26"
+    },
+    {
+      "when": "Under Investigation",
+      "text": "UK Regulator Examines Its Digital 9 Infrastructure Audit",
+      "outlet": "Financial Reporting Council",
+      "url": "https://www.frc.org.uk/library/enforcement/enforcement-cases/",
+      "until": "2027-03-26"
+    }
+  ]
+}

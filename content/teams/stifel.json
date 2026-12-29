@@ -1,0 +1,158 @@
+{
+  "color": "#8b1a2b",
+  "tagline": "More than 20 acquisitions, run from St. Louis",
+  "summary": "Stifel provides wealth management and investment banking. Based in St. Louis, it has acquired dozens of firms since Ron Kruszewski became chief executive in 1997.",
+  "business": "Fees from advising individual investors, plus investment banking and trading.",
+  "website": "https://www.stifel.com",
+  "founded": 1890,
+  "origin": "Founded as Altheimer and Rawlings",
+  "knownFor": [
+    "KBW",
+    "St. Louis",
+    "Mid-Sized Company Banking"
+  ],
+  "rival": "raymond-james",
+  "careers": {
+    "jobs": "https://join.stifel.com/jobs"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1890",
+      "title": "Founded in St. Louis",
+      "text": "It opens in St. Louis as the Altheimer and Rawlings Investment Company. The Stifel name comes later.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stifel"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "1983",
+      "title": "Goes Public",
+      "text": "The firm goes public, and Stifel Financial Corp. is formed as its parent company.",
+      "source": {
+        "name": "Stifel",
+        "url": "https://www.stifel.com/Newsletters/AdGraphics/PDF/SF/Stifel-History-Vertical.pdf"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "1997",
+      "title": "Ron Kruszewski Named Chief Executive",
+      "text": "He takes over a firm with 733 employees and $136 million in yearly revenue, and starts buying. More than 20 deals follow.",
+      "isDefining": true,
+      "source": {
+        "name": "InvestmentNews",
+        "url": "https://www.investmentnews.com/independent-broker-dealers/stifel-flying-lazy-circles-over-b-d-stragglers/49607"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2013",
+      "title": "Acquires KBW",
+      "text": "It buys the leading investment bank to the banking industry, a firm that lost 67 people at the World Trade Center.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Keefe,_Bruyette_%26_Woods"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2025",
+      "title": "Ordered to Pay $132.5 Million",
+      "text": "An arbitration panel in Florida orders it to pay a family $132.5 million over losses on risky notes.",
+      "source": {
+        "name": "InvestmentNews",
+        "url": "https://www.investmentnews.com/practice-management/citing-egregious-conduct-finra-panel-awards-stifel-clients-132-million/259693"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Ron Kruszewski",
+      "role": "Chairman and Chief Executive Since 1997",
+      "text": "Joined the firm as chief executive in 1997 and was named chairman in 2001.",
+      "source": {
+        "name": "SIFMA",
+        "url": "https://www.sifma.org/people/ronald-j-kruszewski"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Global Wealth Management",
+      "text": "Asset-based fees and commissions",
+      "kind": "aum"
+    },
+    {
+      "name": "Institutional Group",
+      "text": "Mid-market advisory, underwriting and trading",
+      "kind": "advfee"
+    },
+    {
+      "name": "Net Interest Income",
+      "text": "Loans through Stifel Bank",
+      "kind": "nii"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ron Kruszewski",
+      "role": "Chairman and chief executive",
+      "since": "1997",
+      "checked": "2026-12-27",
+      "source": "https://www.morningstar.com/news/globe-newswire/9850097/stifel-reports-third-quarter-2026-results"
+    },
+    {
+      "name": "Jim Marischen",
+      "role": "Finance chief",
+      "since": "2018",
+      "checked": "2026-12-27",
+      "source": "https://www.stifel.com/docs/pdf/investorrelations/annualreports/10k2025.pdf"
+    },
+    {
+      "name": "Jim Zemlyak",
+      "role": "President and head of wealth management",
+      "since": "2014",
+      "checked": "2026-12-27",
+      "source": "https://www.stifel.com/docs/pdf/investorrelations/annualreports/10k2025.pdf"
+    },
+    {
+      "name": "David Sliney",
+      "role": "Operations chief",
+      "since": "2018",
+      "checked": "2026-12-27",
+      "source": "https://www.stifel.com/docs/pdf/investorrelations/annualreports/10k2025.pdf"
+    },
+    {
+      "name": "Julie Flynn",
+      "role": "Human resources",
+      "checked": "2026-12-27",
+      "source": "https://www.stifel.com/sustainability/our-associates"
+    },
+    {
+      "name": "Brad Raymond",
+      "role": "Co-head of institutional equities and advisory",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://www.stifel.com/docs/pdf/investorrelations/annualreports/10k2025.pdf"
+    },
+    {
+      "name": "Tom Michaud",
+      "role": "Co-head of institutional equities and advisory",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://www.stifel.com/docs/pdf/investorrelations/annualreports/10k2025.pdf"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Early 2027",
+      "text": "Digital Banking Platform With Meow Takes First Clients",
+      "outlet": "StockTitan",
+      "url": "https://www.stocktitan.net/news/SF/stifel-makes-strategic-investment-in-meow-partners-to-launch-next-irg2vsmn7vlh.html",
+      "until": "2027-04-30"
+    }
+  ]
+}

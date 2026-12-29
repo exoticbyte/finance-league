@@ -1,0 +1,190 @@
+{
+  "color": "#e01933",
+  "tagline": "Wrote America’s first car insurance policy",
+  "summary": "Travelers provides property and casualty insurance to businesses and individuals. It wrote the first U.S. auto insurance policy in 1897.",
+  "business": "Premiums on business, home and car insurance, plus income from investing them.",
+  "website": "https://www.travelers.com",
+  "founded": 1853,
+  "origin": "Founded as St. Paul Fire and Marine",
+  "knownFor": [
+    "The Red Umbrella",
+    "First U.S. Car Policy",
+    "Business Insurance"
+  ],
+  "rival": "chubb",
+  "inIndexSince": "2002",
+  "careers": {
+    "jobs": "https://careers.travelers.com/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1853",
+      "title": "St. Paul Fire and Marine Founded",
+      "text": "St. Paul Fire and Marine is founded in Saint Paul, Minnesota. In 1864 James Batterson’s Travelers, in Hartford, charges banker James Bolter two cents to insure his trip home from the post office.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Travelers_Companies"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1897",
+      "title": "Writes the First U.S. Car Policy",
+      "text": "It covers Gilbert Loomis of Massachusetts, who had built his own car, against hurting somebody with it.",
+      "isDefining": true,
+      "source": {
+        "name": "Agency Checklists",
+        "url": "https://agencychecklists.com/2017/10/17/happy-anniversary-the-first-auto-insurance-policy-was-sold-110-years-ago-this-week-to-a-massachusetts-man-20343/"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1919",
+      "title": "Launches Aviation Insurance",
+      "text": "It introduces a full aviation insurance program, and President Woodrow Wilson is among the first flyers it covers.",
+      "source": {
+        "name": "Encyclopedia.com",
+        "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/travelers-corporation"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2004",
+      "title": "Merges With St. Paul",
+      "text": "The two companies merge.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Travelers_Companies"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2007",
+      "title": "Buys Back the Red Umbrella",
+      "text": "It buys back the red umbrella from Citigroup, which had kept it after a breakup.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Travelers_Companies"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2009",
+      "title": "Joins the Dow Jones Industrial Average",
+      "text": "It joins the Dow Jones Industrial Average, replacing Citigroup.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Travelers_Companies"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "James Batterson",
+      "role": "Founder of Travelers",
+      "text": "A stone contractor who came across accident insurance for travelers on an English train ticket in 1859 and brought the idea home to Hartford.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Travelers_Companies"
+      }
+    },
+    {
+      "name": "Jay Fishman",
+      "role": "Chief Executive, 2004 to 2015",
+      "text": "Led the company from the 2004 merger until he stepped down in December 2015, after he was diagnosed with ALS.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jay_S._Fishman"
+      }
+    },
+    {
+      "name": "Alan Schnitzer",
+      "role": "Chief Executive Since 2015",
+      "text": "Joined in 2007 as chief legal officer and ran the business and international insurance division before taking over in December 2015.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000086312/000104746916010107/a2227255z10-k.htm"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Business Insurance",
+      "text": "Workers’ comp, property and liability",
+      "kind": "premium"
+    },
+    {
+      "name": "Personal Insurance",
+      "text": "Auto and home",
+      "kind": "premium"
+    },
+    {
+      "name": "Investment Income",
+      "text": "Yield on the float",
+      "kind": "float"
+    }
+  ],
+  "people": [
+    {
+      "name": "Alan Schnitzer",
+      "role": "Chairman and chief executive",
+      "since": "2015",
+      "checked": "2026-12-27",
+      "source": "https://fortune.com/company/travelers-cos/earnings/q3-2026/"
+    },
+    {
+      "name": "Dan Frey",
+      "role": "Finance chief",
+      "checked": "2026-12-27",
+      "source": "https://fortune.com/company/travelers-cos/earnings/q3-2026/"
+    },
+    {
+      "name": "Diane Kurtzman",
+      "role": "Head of people",
+      "since": "2020",
+      "checked": "2026-12-27",
+      "source": "https://s26.q4cdn.com/410417801/files/doc_financials/oar/travelersAR2025V2/governance.html"
+    },
+    {
+      "name": "Mojgan Lefebvre",
+      "role": "Head of technology and operations",
+      "checked": "2026-12-27",
+      "source": "https://www.sec.gov/Archives/edgar/data/86312/000110465926040152/tm2611214d1_ars.pdf"
+    },
+    {
+      "name": "Greg Toczydlowski",
+      "role": "President, business insurance",
+      "checked": "2026-12-27",
+      "source": "https://fortune.com/company/travelers-cos/earnings/q3-2026/"
+    },
+    {
+      "name": "Michael Klein",
+      "role": "President, personal insurance",
+      "checked": "2026-12-27",
+      "source": "https://fortune.com/company/travelers-cos/earnings/q3-2026/"
+    },
+    {
+      "name": "Jeff Klenk",
+      "role": "President, bond and specialty insurance",
+      "checked": "2026-12-27",
+      "source": "https://fortune.com/company/travelers-cos/earnings/q3-2026/"
+    }
+  ],
+  "plans": [
+    {
+      "when": "December 31",
+      "text": "Quarterly Dividend of $1.25 a Share",
+      "outlet": "Travelers",
+      "url": "https://s26.q4cdn.com/410417801/files/content_files/3Q26-Press-Release-FINAL.pdf",
+      "until": "2026-12-31"
+    },
+    {
+      "when": "2027",
+      "text": "Sharing Cyber Risk Trims Kept Premiums by $230 Million",
+      "outlet": "Hartford Business Journal",
+      "url": "https://hartfordbusiness.com/article/travelers-to-share-more-cyber-insurance-risk-with-other-insurers/",
+      "until": "2027-12-31"
+    }
+  ]
+}

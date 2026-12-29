@@ -1,0 +1,181 @@
+{
+  "color": "#1a1f71",
+  "tagline": "Mailed 60,000 credit cards to Fresno in 1958",
+  "summary": "Visa operates the largest card network outside China, connecting banks and merchants and earning a fee on each transaction. It does not issue cards or lend.",
+  "business": "A small fee each time a Visa card is used. Banks issue the cards and carry the loans.",
+  "website": "https://www.visa.com",
+  "founded": 1958,
+  "origin": "Bank of America, as BankAmericard",
+  "knownFor": [
+    "VisaNet",
+    "The Fresno Drop",
+    "Olympic Sponsor"
+  ],
+  "rival": "mastercard",
+  "inIndexSince": "2009",
+  "careers": {
+    "jobs": "https://corporate.visa.com/en/jobs/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1958",
+      "title": "Launches as BankAmericard in Fresno",
+      "text": "Bank of America mails 60,000 working credit cards to the people of Fresno, California. Nobody had asked for one. Fraud and unpaid bills follow, and so does an industry.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Visa_Inc."
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1970",
+      "title": "Ownership Moves to Member Banks",
+      "text": "Dee Hock, a bank manager from Seattle, persuades the banks issuing the card to own the system together instead of leaving it to one of them.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Visa_Inc."
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1976",
+      "title": "Renamed Visa",
+      "text": "BankAmericard becomes Visa, picked because it sounds nearly the same in every language.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Visa_Inc."
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2008",
+      "title": "Goes Public",
+      "text": "It raises $17.9 billion in March, the largest initial public offering in U.S. history at that point.",
+      "source": {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/visa-raises-179b-in-largest-ipo-ever"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2016",
+      "title": "Acquires Visa Europe",
+      "text": "Visa buys Visa Europe, a separate company owned by more than 3,700 European banks and payment firms, and brings the two together.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Visa_Inc."
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Dee Hock",
+      "role": "Founder and First Chief Executive",
+      "text": "Persuaded Bank of America to give up control of the card program to its member banks. He resigned in 1984 and worked a ranch in California.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dee_Hock"
+      }
+    },
+    {
+      "name": "Joseph Williams",
+      "role": "Bank of America",
+      "text": "Led the Bank of America group behind the first card and the Fresno launch. He resigned in December 1959 after heavy losses, and the card turned a profit in 1961.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Visa_Inc."
+      }
+    },
+    {
+      "name": "Ryan McInerney",
+      "role": "Chief Executive Since 2023",
+      "text": "Joined Visa in 2013 to run its global business and became chief executive in 2023.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ryan_McInerney"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Service Revenue",
+      "text": "Fees tied to payment volume",
+      "kind": "netfee"
+    },
+    {
+      "name": "Data Processing",
+      "text": "Cents per transaction for authorization and settlement",
+      "kind": "netfee"
+    },
+    {
+      "name": "Cross-Border",
+      "text": "A premium when card and merchant are in different countries",
+      "kind": "xborder"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ryan McInerney",
+      "role": "Chief executive",
+      "since": "2023",
+      "checked": "2026-12-29",
+      "source": "https://annualreport.visa.com/leadership/default.aspx"
+    },
+    {
+      "name": "Chris Suh",
+      "role": "Finance chief",
+      "since": "2023",
+      "checked": "2026-12-29",
+      "source": "https://annualreport.visa.com/leadership/default.aspx"
+    },
+    {
+      "name": "Oliver Jenkyn",
+      "role": "Group president, global markets",
+      "checked": "2026-12-29",
+      "source": "https://annualreport.visa.com/leadership/default.aspx"
+    },
+    {
+      "name": "Kelly Mahon Tullier",
+      "role": "Vice chair and head of people",
+      "checked": "2026-12-29",
+      "source": "https://annualreport.visa.com/leadership/default.aspx"
+    },
+    {
+      "name": "Jack Forestell",
+      "role": "Product and strategy chief",
+      "checked": "2026-12-29",
+      "source": "https://annualreport.visa.com/leadership/default.aspx"
+    },
+    {
+      "name": "Rajat Taneja",
+      "role": "President, technology",
+      "checked": "2026-12-29",
+      "source": "https://annualreport.visa.com/leadership/default.aspx"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 26",
+      "text": "Annual Meeting of Shareholders",
+      "outlet": "Visa",
+      "url": "https://investor.visa.com/events-calendar/",
+      "until": "2027-01-26"
+    },
+    {
+      "when": "By March 31",
+      "text": "Closing the $2.4 Billion BioCatch Purchase",
+      "outlet": "Bloomberg Law",
+      "url": "https://news.bloomberglaw.com/tech-and-telecom-law/visa-to-buy-fraud-prevention-firm-biocatch-for-2-4-billion-1",
+      "until": "2027-03-31"
+    },
+    {
+      "when": "2027",
+      "text": "$38 Billion Swipe-Fee Settlement Ruling",
+      "outlet": "Reuters via GV Wire",
+      "url": "https://gvwire.com/2026/11/16/visa-mastercard-urge-approval-of-38-billion-swipe-fee-settlement/",
+      "until": "2027-05-31"
+    }
+  ]
+}

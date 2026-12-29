@@ -1,0 +1,186 @@
+{
+  "color": "#1b1c1f",
+  "tagline": "Two former Lehman bankers and $400,000",
+  "summary": "Blackstone is the largest alternative asset manager, with leading businesses in private equity and real estate. Two former Lehman Brothers bankers founded it with $400,000.",
+  "business": "Yearly fees on the money it manages, plus a share of profits when investments pay off.",
+  "website": "https://www.blackstone.com",
+  "founded": 1985,
+  "origin": "Stephen Schwarzman and Pete Peterson",
+  "knownFor": [
+    "Real Estate",
+    "The Hilton Deal",
+    "Private Equity"
+  ],
+  "rival": "kkr",
+  "inIndexSince": "2023",
+  "careers": {
+    "jobs": "https://www.blackstone.com/careers/careers-blackstone/",
+    "students": "https://www.blackstone.com/careers/students/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1985",
+      "title": "Founded With $400,000",
+      "text": "Stephen Schwarzman and Pete Peterson leave Lehman Brothers. The name joins their own: schwarz is German for black, petros is Greek for stone.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blackstone_Inc."
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1991",
+      "title": "Enters Real Estate",
+      "text": "It moves into real estate when nobody wants it, and goes on to become the largest owner of commercial property in the world.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blackstone_Inc."
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2007",
+      "title": "Goes Public and Acquires Hilton",
+      "text": "It lists in June, as credit is about to seize up, and closes the $26 billion purchase of Hilton in October.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blackstone_Inc."
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2009",
+      "title": "Restructures Hilton",
+      "text": "The deal is written down by about 70 percent. Blackstone puts in more money, renegotiates the debt and walks away years later with a profit of about $14 billion, the most ever made on a buyout.",
+      "source": {
+        "name": "The Real Deal",
+        "url": "https://therealdeal.com/2018/05/18/blackstones-overall-profit-from-hilton-deal-14b/"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2023",
+      "title": "Joins the S&P 500",
+      "text": "It joins the S&P 500 and passes $1 trillion in assets.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Stephen Schwarzman",
+      "role": "Co-Founder and Chief Executive",
+      "text": "Worked under Pete Peterson at Lehman Brothers before the two started the firm in 1985.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stephen_A._Schwarzman"
+      }
+    },
+    {
+      "name": "Pete Peterson",
+      "role": "Co-Founder",
+      "text": "Commerce secretary under Nixon. In 2010 he signed the Giving Pledge, promising at least half his wealth to charity.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peter_George_Peterson"
+      }
+    },
+    {
+      "name": "Jon Gray",
+      "role": "President",
+      "text": "Joined in 1992, the year he finished college, rose to global head of real estate and led the Hilton buyout.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jonathan_D._Gray"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Management Fees",
+      "text": "A percentage of fee-earning assets",
+      "kind": "aum"
+    },
+    {
+      "name": "Performance Revenue",
+      "text": "Carried interest and incentive fees",
+      "kind": "carry"
+    },
+    {
+      "name": "Credit and Insurance",
+      "text": "Fees on insurers’ assets it manages",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Stephen Schwarzman",
+      "role": "Chairman, chief executive and co-founder",
+      "checked": "2026-12-28",
+      "source": "https://www.blackstone.com/the-firm/our-people/"
+    },
+    {
+      "name": "Michael Chae",
+      "role": "Vice chairman and finance chief",
+      "checked": "2026-12-28",
+      "source": "https://www.blackstone.com/the-firm/our-people/"
+    },
+    {
+      "name": "Jon Gray",
+      "role": "President and operations chief",
+      "checked": "2026-12-28",
+      "source": "https://www.blackstone.com/the-firm/leadership/jonathan-gray/"
+    },
+    {
+      "name": "Paige Ross",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://blackstone.com/?p=6838"
+    },
+    {
+      "name": "Ashley Messig",
+      "role": "Global head of talent",
+      "checked": "2026-12-28",
+      "source": "https://www.blackstone.com/people/ashley-messig/"
+    },
+    {
+      "name": "Vik Sawhney",
+      "role": "Chief administrative officer",
+      "checked": "2026-12-28",
+      "source": "https://www.blackstone.com/?p=42768"
+    },
+    {
+      "name": "John Stecher",
+      "role": "Head of technology",
+      "checked": "2026-12-28",
+      "source": "https://www.blackstone.com/the-firm/our-people/"
+    }
+  ],
+  "plans": [
+    {
+      "when": "First Half of 2027",
+      "text": "Selling Its Merlin Theme Park Stake to Lego’s Owners",
+      "outlet": "Kirkbi",
+      "url": "https://www.kirkbi.com/press-releases/2026/lego-brand-owner-announces-agreement-to-acquire-merlin-entertainments/",
+      "until": "2027-06-30"
+    },
+    {
+      "when": "Awaiting Approval",
+      "text": "Closing Its Investment in India’s IIFL Finance",
+      "outlet": "Business Standard",
+      "url": "https://business-standard.com/companies/news/blackstone-to-proceed-with-iifl-finance-investment-despite-tax-proceedings-126122801148_1.html",
+      "until": "2027-03-28"
+    },
+    {
+      "when": "In Talks",
+      "text": "Leading Bidder for Tepco’s Non-Nuclear Power Assets",
+      "outlet": "Reuters via The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/companies/tepco-foreign-ownership-deal/",
+      "until": "2027-03-24"
+    }
+  ]
+}

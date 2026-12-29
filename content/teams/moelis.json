@@ -1,0 +1,150 @@
+{
+  "color": "#5c1f2f",
+  "tagline": "Bankers who left UBS a year before the crisis",
+  "summary": "Moelis is an independent investment bank that advises on mergers and restructuring. Former UBS bankers founded it in 2007.",
+  "business": "Fees for advising on mergers, restructurings and raising money.",
+  "website": "https://www.moelis.com",
+  "founded": 2007,
+  "origin": "Ken Moelis, Navid Mahmoodzadegan and Jeff Raich",
+  "knownFor": [
+    "Restructuring",
+    "Independent Advice",
+    "Founder-Led"
+  ],
+  "rival": "evercore",
+  "careers": {
+    "jobs": "https://www.moelis.com/careers/explore-opportunities/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "2007",
+      "title": "Founded by Former UBS Bankers",
+      "text": "Ken Moelis walks out of UBS with a group of colleagues and starts his own firm, a year before the financial crisis. Troubled companies need advice, and it has senior bankers to give it.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ken_Moelis"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2014",
+      "title": "Goes Public",
+      "text": "Its shares begin trading on the New York Stock Exchange in April 2014.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moelis_%26_Company"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2020",
+      "title": "Leads on Pandemic Restructurings",
+      "text": "When the pandemic freezes deals, its bankruptcy advisers become the busy ones.",
+      "source": {
+        "name": "Business Wire",
+        "url": "https://www.businesswire.com/news/home/20201026005866/en/"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2025",
+      "title": "Navid Mahmoodzadegan Named Chief Executive",
+      "text": "Navid Mahmoodzadegan, there since the first day, becomes chief executive. Moelis stays as executive chairman.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moelis_%26_Company"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Ken Moelis",
+      "role": "Founder",
+      "text": "Started the firm in July 2007 and became its executive chairman in October 2025.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moelis_%26_Company"
+      }
+    },
+    {
+      "name": "Navid Mahmoodzadegan",
+      "role": "Co-Founder and Chief Executive",
+      "text": "Helped start the firm in 2007, became co-president in 2015 and took over as chief executive in October 2025.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moelis_%26_Company"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "M&A Advisory",
+      "text": "Success fees when deals close",
+      "kind": "advfee"
+    },
+    {
+      "name": "Restructuring",
+      "text": "Advice for distressed companies and creditors",
+      "kind": "restruct"
+    },
+    {
+      "name": "Capital Markets",
+      "text": "Fees for placing debt and equity",
+      "kind": "underwrite"
+    }
+  ],
+  "people": [
+    {
+      "name": "Navid Mahmoodzadegan",
+      "role": "Chief executive and co-founder",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://investors.moelis.com/governance/executive-officer-directors/default.aspx"
+    },
+    {
+      "name": "Chris Callesano",
+      "role": "Finance chief",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://investors.moelis.com/governance/executive-officer-directors/default.aspx"
+    },
+    {
+      "name": "Kate Pilcher Ciafone",
+      "role": "Operations chief and co-founder",
+      "since": "2023",
+      "checked": "2026-12-27",
+      "source": "https://investors.moelis.com/governance/executive-officer-directors/default.aspx"
+    },
+    {
+      "name": "Gina Jowett",
+      "role": "Head of people",
+      "checked": "2026-12-27",
+      "source": "https://www.moelis.com/team/page/4/"
+    },
+    {
+      "name": "Ken Moelis",
+      "role": "Founder and executive chairman",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://investors.moelis.com/governance/executive-officer-directors/default.aspx"
+    },
+    {
+      "name": "Jeff Raich",
+      "role": "Executive vice chairman and co-founder",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://investors.moelis.com/governance/executive-officer-directors/default.aspx"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Into 2027",
+      "text": "11 More Managing Directors Set to Join",
+      "outlet": "Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261105053523/en/Moelis-Company-Reports-Third-Quarter-and-First-Nine-Months-2026-Financial-Results-Declares-Regular-Quarterly-Dividend-of-%240.65-Per-Share",
+      "until": "2027-12-31"
+    }
+  ]
+}

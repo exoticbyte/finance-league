@@ -1,0 +1,187 @@
+{
+  "color": "#6f97c6",
+  "tagline": "Valued Sears on its earnings, and Wall Street followed",
+  "summary": "Goldman Sachs is a global investment bank. It advises on mergers and capital raising, trades for institutional clients, and manages assets for institutions and wealthy families.",
+  "business": "Trading for big investors, fees for advising on deals, and managing money.",
+  "website": "https://www.goldmansachs.com",
+  "founded": 1869,
+  "origin": "Marcus Goldman",
+  "knownFor": [
+    "Making Partner",
+    "Deal Advice",
+    "200 West Street"
+  ],
+  "rival": "morgan-stanley",
+  "inIndexSince": "2002",
+  "careers": {
+    "jobs": "https://www.goldmansachs.com/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1869",
+      "title": "Founded by Marcus Goldman",
+      "text": "Marcus Goldman, an immigrant from Bavaria, buys merchants’ promissory notes in lower Manhattan and carries them in his hatband to sell to banks.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Goldman_Sachs"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1882",
+      "title": "Samuel Sachs Becomes a Partner",
+      "text": "His son-in-law Samuel Sachs becomes his partner.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Goldman_Sachs"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1906",
+      "title": "Takes Sears Public",
+      "text": "With Henry Goldman leading, the firm sells shares in a retailer by valuing its earnings instead of its buildings and equipment. Wall Street adopts the method.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Goldman_Sachs"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "1929",
+      "title": "Loses Heavily in the 1929 Crash",
+      "text": "An investment fund it launched at the top of the market loses almost everything. The firm’s name takes a generation to recover.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Goldman_Sachs"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "1999",
+      "title": "Goes Public",
+      "text": "After 130 years owned by its partners, Goldman goes public.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Goldman_Sachs"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2008",
+      "title": "Becomes a Bank Holding Company",
+      "text": "A week after Lehman fails it turns itself into a bank holding company, and Warren Buffett puts in $5 billion.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Goldman_Sachs"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Sidney Weinberg",
+      "role": "Senior Partner, 1930 to 1969",
+      "text": "Started as a janitor’s assistant and ran the firm until his death in 1969. Franklin Roosevelt and Henry Ford II both turned to him for advice.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sidney_Weinberg"
+      }
+    },
+    {
+      "name": "Gus Levy",
+      "role": "Senior Partner, 1969 to 1976",
+      "text": "Pioneered trading big blocks of stock at the firm with Robert Mnuchin.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gus_Levy"
+      }
+    },
+    {
+      "name": "John Whitehead",
+      "role": "Co-Senior Partner",
+      "text": "Retired from the firm in 1984 as its co-chairman and co-senior partner.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_C._Whitehead"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Investment Banking",
+      "text": "Merger advice and underwriting",
+      "kind": "advfee"
+    },
+    {
+      "name": "FICC and Equities",
+      "text": "Market making and financing for institutions",
+      "kind": "trading"
+    },
+    {
+      "name": "Asset and Wealth Management",
+      "text": "Management and incentive fees",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "David Solomon",
+      "role": "Chairman and chief executive",
+      "since": "2018",
+      "checked": "2026-12-29",
+      "source": "https://www.goldmansachs.com/our-firm/our-people-and-leadership/leadership"
+    },
+    {
+      "name": "Denis Coleman",
+      "role": "Finance chief",
+      "since": "2022",
+      "checked": "2026-12-29",
+      "source": "https://www.sec.gov/Archives/edgar/data/886982/000119312521272995/d173702dex991.htm"
+    },
+    {
+      "name": "John Waldron",
+      "role": "President and operations chief",
+      "since": "2018",
+      "checked": "2026-12-29",
+      "source": "https://goldmansachs.com/our-firm/our-people-and-leadership/leadership/board-of-directors/john-waldron"
+    },
+    {
+      "name": "Jacqueline Arthur",
+      "role": "Head of people",
+      "since": "2023",
+      "checked": "2026-12-29",
+      "source": "https://www.goldmansachs.com/our-firm/our-people-and-leadership/leadership/management-committee/jacqueline-arthur"
+    },
+    {
+      "name": "Marco Argenti",
+      "role": "Chief information officer",
+      "checked": "2026-12-29",
+      "source": "https://www.goldmansachs.com/our-firm/our-people-and-leadership/leadership/management-committee/marco-argenti"
+    },
+    {
+      "name": "Ericka Leslie",
+      "role": "Chief administrative officer",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://www.goldmansachs.com/pressroom/press-releases/2026/goldman-sachs-announces-leadership-updates-may-5-2026"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Pending",
+      "text": "Closing the 81.5% Tmap Mobility Purchase",
+      "outlet": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/business/goldman-sachs-takes-control-of-tmap-mobility/13040110",
+      "until": "2027-03-24"
+    },
+    {
+      "when": "Pending",
+      "text": "KraneShares Funds Need Board and Shareholder Approval",
+      "outlet": "Benzinga",
+      "url": "https://www.benzinga.com/etfs/specialty-etfs/26/12/64417257/goldman-sachs-makes-3rd-etf-acquisition-4-4b-china-etf-is-the-latest-prize",
+      "until": "2027-03-24"
+    }
+  ]
+}

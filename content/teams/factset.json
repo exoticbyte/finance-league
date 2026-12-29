@@ -1,0 +1,165 @@
+{
+  "color": "#0aa1c9",
+  "tagline": "Delivered its first reports by hand",
+  "summary": "FactSet provides financial data, analytics and software to investment professionals, with particular depth in company research.",
+  "business": "Yearly subscriptions from banks and investors who use its data and tools.",
+  "website": "https://www.factset.com",
+  "founded": 1978,
+  "origin": "Howard Wille and Charles Snyder",
+  "knownFor": [
+    "Analyst Workstation",
+    "CUSIP",
+    "Company Financials"
+  ],
+  "rival": "morningstar",
+  "inIndexSince": "2021",
+  "careers": {
+    "jobs": "https://www.factset.com/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1978",
+      "title": "Founded on Hand-Delivered Reports",
+      "text": "Howard Wille and Charles Snyder, who had worked together on Wall Street, start with a four-page company analysis report. Data goes out on paper, often by bike messenger.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/FactSet"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "1996",
+      "title": "Goes Public",
+      "text": "Its shares begin trading on the New York Stock Exchange under the symbol FDS.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/FactSet"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2022",
+      "title": "Acquires CUSIP",
+      "text": "The $1.9 billion purchase gives it the nine-character code that identifies almost every U.S. stock and bond.",
+      "isDefining": true,
+      "source": {
+        "name": "FactSet",
+        "url": "https://www.sec.gov/Archives/edgar/data/1013237/000101323722000058/fds-20220228.htm"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2025",
+      "title": "Sanoke Viswanathan Named Chief Executive",
+      "text": "He arrives from JPMorgan as artificial intelligence starts to change how bankers do research.",
+      "source": {
+        "name": "FactSet",
+        "url": "https://investor.factset.com/node/18341/pdf"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Howard Wille",
+      "role": "Co-Founder",
+      "text": "Ran it until 2000.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/FactSet"
+      }
+    },
+    {
+      "name": "Phil Snow",
+      "role": "Chief Executive, 2015 to 2025",
+      "text": "Joined the company in 1996 and led it for a decade.",
+      "source": {
+        "name": "Dow Jones via MarketScreener",
+        "url": "https://www.marketscreener.com/quote/stock/JPMORGAN-CHASE-CO-37468997/news/FactSet-CEO-Snow-to-Retire-JPMorgan-s-Viswanathan-to-Take-Helm-Update-50143168/"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Subscriptions",
+      "text": "Annual contracts by firm and by seat",
+      "kind": "software"
+    },
+    {
+      "name": "Data Feeds",
+      "text": "Content piped straight into client systems",
+      "kind": "data"
+    },
+    {
+      "name": "CUSIP",
+      "text": "Fees for issuing security identifiers",
+      "kind": "perunit"
+    }
+  ],
+  "people": [
+    {
+      "name": "Sanoke Viswanathan",
+      "role": "Chief executive",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://investor.factset.com/news-releases/news-release-details/factset-announces-appointment-chief-people-workforce"
+    },
+    {
+      "name": "Josh Warren",
+      "role": "Finance chief",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://investor.factset.com/news-releases/news-release-details/factset-announces-chief-financial-officer-transition"
+    },
+    {
+      "name": "Di Hirji",
+      "role": "Head of people",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://investor.factset.com/news-releases/news-release-details/factset-announces-appointment-chief-people-workforce"
+    },
+    {
+      "name": "Bob Stolte",
+      "role": "Head of technology",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://www.barchart.com/story/news/555644/factset-announces-appointments-of-chief-ai-officer-and-chief-technology-officer-to-accelerate-enterprise-ai-and-platform-strategy"
+    },
+    {
+      "name": "Kate Stepp",
+      "role": "Chief artificial intelligence officer",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://www.barchart.com/story/news/555644/factset-announces-appointments-of-chief-ai-officer-and-chief-technology-officer-to-accelerate-enterprise-ai-and-platform-strategy"
+    },
+    {
+      "name": "Kristina Karnovsky",
+      "role": "Co-head of product",
+      "checked": "2026-12-27",
+      "source": "https://www.factset.com/our-company/our-leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Quarter Ending February 2027",
+      "text": "AI Agent Rolls Out to Wealth Clients",
+      "outlet": "The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/12/17/factset-fds-q1-2027-earnings-call-transcript/",
+      "until": "2027-02-28"
+    },
+    {
+      "when": "March 2027",
+      "text": "$500 Million of Debt Comes Due",
+      "outlet": "The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/12/17/factset-fds-q1-2027-earnings-call-transcript/",
+      "until": "2027-03-31"
+    },
+    {
+      "when": "Fiscal 2029",
+      "text": "Target: Adjusted Operating Margin of at Least 36%",
+      "outlet": "FactSet",
+      "url": "https://investor.factset.com/news-releases/news-release-details/factset-hosts-investor-day-2026",
+      "until": "2029-08-31"
+    }
+  ]
+}

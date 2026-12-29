@@ -1,0 +1,183 @@
+{
+  "color": "#002d72",
+  "tagline": "A 1930s law split it from J.P. Morgan",
+  "summary": "Morgan Stanley provides investment banking, trading, and wealth and investment management. It separated from J.P. Morgan after a 1930s law split commercial and investment banking.",
+  "business": "Fees for managing clients’ wealth, plus trading and advising on deals.",
+  "website": "https://www.morganstanley.com",
+  "founded": 1935,
+  "origin": "Henry S. Morgan and Harold Stanley",
+  "knownFor": [
+    "Tech IPOs",
+    "Wealth Management",
+    "1585 Broadway"
+  ],
+  "rival": "goldman-sachs",
+  "inIndexSince": "1993",
+  "careers": {
+    "jobs": "https://www.morganstanley.com/careers/career-opportunities-search"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1935",
+      "title": "Founded as a Split From J.P. Morgan",
+      "text": "The Glass-Steagall Act makes banks choose between lending and underwriting. J.P. Morgan keeps the loans. Henry Morgan and Harold Stanley leave to do the rest.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Morgan_Stanley"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "1986",
+      "title": "Goes Public",
+      "text": "The firm sells shares to the public in March. They rise 26 percent on the first day of trading.",
+      "source": {
+        "name": "Bangor Daily News",
+        "url": "https://www.bangordailynews.com/2015/05/27/business/s-parker-gilbert-who-took-morgan-stanley-public-dies-at-81/"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1997",
+      "title": "Merges With Dean Witter",
+      "text": "A blue-blooded investment bank merges with a brokerage that had grown up inside Sears stores.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_bank_mergers_in_the_United_States"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2008",
+      "title": "Receives $9 Billion From Mitsubishi UFJ",
+      "text": "With markets in free fall, Japan’s Mitsubishi UFJ invests $9 billion. Banks are closed for the holiday, so the money arrives as a paper check.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Morgan_Stanley"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2020",
+      "title": "Acquires E*Trade",
+      "text": "It buys the online broker, then Eaton Vance the next year, and completes its turn from trading house to wealth manager.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Morgan_Stanley"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "James Gorman",
+      "role": "Chief Executive, 2010 to 2023",
+      "text": "Led the merger with Smith Barney’s wealth business in 2009, and announced the purchases of E*Trade and Eaton Vance in 2020.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/James_P._Gorman"
+      }
+    },
+    {
+      "name": "John Mack",
+      "role": "Chief Executive, 2005 to 2009",
+      "text": "Negotiated the $9 billion investment from Japan’s Mitsubishi UFJ that kept the firm from going under in the financial crisis.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_J._Mack"
+      }
+    },
+    {
+      "name": "Mary Meeker",
+      "role": "Internet Analyst",
+      "text": "Co-wrote The Internet Report in 1996, a year after the firm led Netscape’s stock offering.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mary_Meeker"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Wealth Management",
+      "text": "Fees on client assets, plus lending against them",
+      "kind": "aum"
+    },
+    {
+      "name": "Institutional Securities",
+      "text": "Underwriting, advisory and trading",
+      "kind": "trading"
+    },
+    {
+      "name": "Investment Management",
+      "text": "Fees on fund assets",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Ted Pick",
+      "role": "Chairman and chief executive",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://www.morganstanley.com/about-us-governance/operating-committee"
+    },
+    {
+      "name": "Sharon Yeshaya",
+      "role": "Finance chief",
+      "since": "2021",
+      "checked": "2026-12-27",
+      "source": "https://www.morganstanley.com/about-us-governance/operating-committee"
+    },
+    {
+      "name": "Andy Saperstein",
+      "role": "Co-president",
+      "since": "2021",
+      "checked": "2026-12-27",
+      "source": "https://www.morganstanley.com/about-us-governance/operating-committee"
+    },
+    {
+      "name": "Dan Simkowitz",
+      "role": "Co-president",
+      "checked": "2026-12-27",
+      "source": "https://www.morganstanley.com/about-us-governance/operating-committee"
+    },
+    {
+      "name": "Adam Kudelka",
+      "role": "Co-head of people",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://www.morganstanley.com/people-opportunities/return-to-work"
+    },
+    {
+      "name": "Cami Rice",
+      "role": "Co-head of people",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://www.morganstanley.com/people-opportunities/return-to-work"
+    },
+    {
+      "name": "Jed Finn",
+      "role": "Head of wealth management",
+      "checked": "2026-12-27",
+      "source": "https://www.morganstanley.com/about-us-governance/operating-committee"
+    }
+  ],
+  "plans": [
+    {
+      "when": "First Quarter of 2027",
+      "text": "Closing the Purchase of Transfer Agent Vinyl Equity",
+      "outlet": "Banking Dive",
+      "url": "https://www.bankingdive.com/news/morgan-stanley-acquire-vinyl-equity-ipo-wealth/874136/",
+      "until": "2027-03-31"
+    },
+    {
+      "when": "2027",
+      "text": "$1.3 Billion Dallas Expansion",
+      "outlet": "AdvisorHub",
+      "url": "https://www.advisorhub.com/morgan-stanley-shuffles-field-leaders-on-yall-street/",
+      "until": "2027-05-31"
+    }
+  ]
+}

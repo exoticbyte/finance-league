@@ -1,0 +1,167 @@
+{
+  "color": "#0090ba",
+  "tagline": "A screen of quotes where a trading floor would be",
+  "summary": "Nasdaq operates the first electronic stock market, home to Apple, Microsoft and many other technology companies. It also sells market and compliance software.",
+  "business": "Listing and trading fees, index licences, and software that helps banks fight fraud.",
+  "website": "https://www.nasdaq.com",
+  "founded": 1971,
+  "origin": "The National Association of Securities Dealers",
+  "knownFor": [
+    "Nasdaq-100",
+    "Times Square Tower",
+    "The Opening Bell"
+  ],
+  "rival": "ice",
+  "inIndexSince": "2008",
+  "careers": {
+    "jobs": "https://www.nasdaq.com/about/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1971",
+      "title": "Opens as the First Electronic Stock Market",
+      "text": "The dealers’ association opens the first electronic stock market: a screen of price quotes where a trading floor would be.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nasdaq"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1986",
+      "title": "Microsoft Goes Public on Nasdaq",
+      "text": "Microsoft goes public here, after Intel in 1971 and Apple in 1980. The market becomes a major home for technology companies.",
+      "source": {
+        "name": "Chase",
+        "url": "https://www.chase.com/personal/investments/learning-and-insights/article/history-of-nasdaq"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2000",
+      "title": "Loses Nearly 80% After the Dot-Com Peak",
+      "text": "The index peaks in March and loses nearly 80 percent by October 2002. It takes 15 years to get back.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nasdaq_Composite"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2008",
+      "title": "Merges With OMX",
+      "text": "It merges with OMX, which owns the Nordic exchanges and sells market software worldwide.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nasdaq,_Inc."
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2023",
+      "title": "Acquires Adenza",
+      "text": "The $10.5 billion purchase adds risk and compliance software. Nasdaq says it lifts its businesses outside trading from 71 to 77 percent of revenue.",
+      "source": {
+        "name": "Nasdaq",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312523164839/d476077dex991.htm"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Adena Friedman",
+      "role": "Chair and Chief Executive",
+      "text": "Joined as an intern in 1993, left for Carlyle and came back. The first woman to run a global exchange company.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adena_Friedman"
+      }
+    },
+    {
+      "name": "Bob Greifeld",
+      "role": "Chief Executive, 2003 to 2016",
+      "text": "Took over in 2003 after leading the creation of BRASS, one of the first electronic systems for matching stock orders.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Robert_Greifeld"
+      }
+    },
+    {
+      "name": "Bernie Madoff",
+      "role": "Former Chairman",
+      "text": "His trading firm used computers to publish its prices, technology that helped shape Nasdaq. He later admitted running the largest known Ponzi scheme.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bernie_Madoff"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Financial Technology",
+      "text": "Trading, risk and anti-crime software",
+      "kind": "software"
+    },
+    {
+      "name": "Capital Access",
+      "text": "Listings, data and index licensing",
+      "kind": "listing"
+    },
+    {
+      "name": "Market Services",
+      "text": "Net trading fees",
+      "kind": "txnfee"
+    }
+  ],
+  "people": [
+    {
+      "name": "Adena Friedman",
+      "role": "Chair and chief executive",
+      "since": "2017",
+      "checked": "2026-12-28",
+      "source": "https://ir.nasdaq.com/nasdaq-management/adena-friedman"
+    },
+    {
+      "name": "Sarah Youngwood",
+      "role": "Finance chief",
+      "checked": "2026-12-28",
+      "source": "https://ir.nasdaq.com/corporate-governance/nasdaq-inc/officers"
+    },
+    {
+      "name": "Tal Cohen",
+      "role": "President",
+      "checked": "2026-12-28",
+      "source": "https://ir.nasdaq.com/corporate-governance/nasdaq-inc/officers"
+    },
+    {
+      "name": "Nelson Griggs",
+      "role": "President, Capital Access Platforms",
+      "checked": "2026-12-28",
+      "source": "https://ir.nasdaq.com/corporate-governance/nasdaq-inc/officers"
+    },
+    {
+      "name": "Bryan Smith",
+      "role": "Head of people",
+      "since": "2012",
+      "checked": "2026-12-28",
+      "source": "https://ir.nasdaq.com/nasdaq-management/bryan-smith"
+    },
+    {
+      "name": "Brad Peterson",
+      "role": "Head of technology",
+      "checked": "2026-12-28",
+      "source": "https://ir.nasdaq.com/corporate-governance/nasdaq-inc/officers"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Second Quarter of 2027",
+      "text": "Latitude, a Trading Venue for Tokenized Stocks",
+      "outlet": "Nasdaq",
+      "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-launch-issuer-centric-venue-tokenized-equities",
+      "until": "2027-06-30"
+    }
+  ]
+}

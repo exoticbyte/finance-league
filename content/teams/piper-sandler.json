@@ -1,0 +1,148 @@
+{
+  "color": "#00558c",
+  "tagline": "Minneapolis specialists in bank mergers and healthcare",
+  "summary": "Piper Sandler is an investment bank based in Minneapolis. It specializes in financial services and healthcare, and advises on many U.S. community bank mergers.",
+  "business": "Fees for advising on mergers and raising money, plus stock and bond trading.",
+  "website": "https://www.pipersandler.com",
+  "founded": 1895,
+  "origin": "George Lane",
+  "knownFor": [
+    "Bank Mergers",
+    "Healthcare Banking",
+    "Minneapolis"
+  ],
+  "rival": "stifel",
+  "careers": {
+    "jobs": "https://www.pipersandler.com/careers",
+    "students": "https://www.pipersandler.com/careers/students"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1895",
+      "title": "Founded in Minneapolis",
+      "text": "George Lane starts by lending to grain millers and merchants. A 1917 partnership with Piper, Jaffray & Co. gives the firm the name it carries for a century.",
+      "source": {
+        "name": "Piper Sandler",
+        "url": "https://pipersandler.com/who-we-are/history"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1998",
+      "title": "Acquired by U.S. Bancorp",
+      "text": "U.S. Bancorp buys it.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Piper_Sandler_Companies"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2003",
+      "title": "Spun Off as an Independent Company",
+      "text": "The bank spins it off at the end of the year as an independent company.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Piper_Sandler_Companies"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2020",
+      "title": "Merges With Sandler O’Neill",
+      "text": "It joins the leading adviser to small banks, a firm that lost 66 of its 171 people at the World Trade Center on September 11 and rebuilt.",
+      "isDefining": true,
+      "source": {
+        "name": "Bloomberg",
+        "url": "https://www.bloombergquint.com/amp/business/-guts-heart-brains-sandler-o-neill-s-journey-back-from-9-11"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Jimmy Dunne",
+      "role": "Sandler O’Neill",
+      "text": "Helped found Sandler O’Neill in 1988 and reopened it within days of September 11, when it lost 68 of its 171 employees.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sandler_O'Neill_and_Partners"
+      }
+    },
+    {
+      "name": "Chad Abraham",
+      "role": "Chief Executive",
+      "text": "Joined as an investment banking analyst in 1991 and later ran technology banking and capital markets.",
+      "source": {
+        "name": "Piper Sandler",
+        "url": "https://www.pipersandler.com/about/people/chad-abraham"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Advisory",
+      "text": "Bank and healthcare mergers",
+      "kind": "advfee"
+    },
+    {
+      "name": "Corporate Financing",
+      "text": "Equity and debt underwriting",
+      "kind": "underwrite"
+    },
+    {
+      "name": "Public Finance",
+      "text": "Municipal bond underwriting and trading",
+      "kind": "trading"
+    }
+  ],
+  "people": [
+    {
+      "name": "Chad Abraham",
+      "role": "Chairman and chief executive",
+      "checked": "2026-12-28",
+      "source": "https://pipersandler.com/people"
+    },
+    {
+      "name": "Kate Clune",
+      "role": "Finance chief",
+      "since": "2024",
+      "checked": "2026-12-28",
+      "source": "https://pipersandler.com/people"
+    },
+    {
+      "name": "Deb Schoneman",
+      "role": "President",
+      "since": "2018",
+      "checked": "2026-12-28",
+      "source": "https://pipersandler.com/people"
+    },
+    {
+      "name": "Christine Esckilsen",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://pipersandler.com/people"
+    },
+    {
+      "name": "Shawn Quant",
+      "role": "Head of technology and operations",
+      "checked": "2026-12-28",
+      "source": "https://pipersandler.com/people"
+    },
+    {
+      "name": "John Geelan",
+      "role": "General counsel",
+      "checked": "2026-12-28",
+      "source": "https://pipersandler.com/people"
+    }
+  ],
+  "plans": [
+    {
+      "when": "2027",
+      "text": "Moving Its New York City Office",
+      "outlet": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001230245/000123024526000041/pipr-20260930.htm",
+      "until": "2027-09-30"
+    }
+  ]
+}

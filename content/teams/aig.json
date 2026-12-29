@@ -1,0 +1,216 @@
+{
+  "color": "#00a4e4",
+  "tagline": "Born in Shanghai, rescued in 2008, repaid by 2012",
+  "summary": "AIG sells commercial and specialty insurance worldwide. Founded in Shanghai by an American, it received one of the largest government rescues in U.S. history in 2008 and repaid it.",
+  "business": "Premiums on insurance for businesses, plus income from investing them.",
+  "website": "https://www.aig.com",
+  "founded": 1919,
+  "origin": "Cornelius Vander Starr",
+  "knownFor": [
+    "Shanghai Roots",
+    "Commercial Insurance",
+    "The 2008 Rescue"
+  ],
+  "rival": "chubb",
+  "inIndexSince": "1980",
+  "careers": {
+    "jobs": "https://www.aig.com/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1919",
+      "title": "Founded in Shanghai",
+      "text": "Cornelius Vander Starr, who was born in Fort Bragg, California, starts an insurance agency in Shanghai called American Asiatic Underwriters.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cornelius_Vander_Starr"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "1968",
+      "title": "Hank Greenberg Named Successor",
+      "text": "Starr names him his successor. A year later the company sells shares to the public.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/American_International_Group"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2008",
+      "title": "Rescued by the U.S. Government",
+      "text": "A small office in London had guaranteed billions in mortgage bonds. When they fall, the government steps in, eventually committing about $182 billion.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/American_International_Group"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2012",
+      "title": "Repays the Rescue",
+      "text": "The government sells its last shares and counts a profit of about $23 billion.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/American_International_Group"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2022",
+      "title": "Lists Corebridge, Its Life Insurer",
+      "text": "It lists its life insurance arm, raising $1.68 billion in the largest U.S. share sale of the year.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/American_International_Group"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2026",
+      "title": "Eric Andersen Named Chief Executive",
+      "text": "He becomes chief executive after nearly three decades at the broker Aon.",
+      "source": {
+        "name": "Life Insurance International",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/aig-names-former-aon-executive-112550932.html"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Cornelius Vander Starr",
+      "role": "Founder",
+      "text": "Left most of his fortune to a foundation that has given billions to medicine and education.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cornelius_Vander_Starr"
+      }
+    },
+    {
+      "name": "Hank Greenberg",
+      "role": "Chief Executive, 1968 to 2005",
+      "text": "Took part in the Normandy invasion and the liberation of Dachau. He led AIG until March 2005, and New York filed a civil fraud suit two months later.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurice_R._Greenberg"
+      }
+    },
+    {
+      "name": "Peter Zaffino",
+      "role": "Chief Executive, 2021 to 2026",
+      "text": "Joined in 2017 as global operations chief, ran the General Insurance business until 2020 and became chief executive in March 2021.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peter_Zaffino"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "General Insurance",
+      "text": "Commercial property and casualty worldwide",
+      "kind": "premium"
+    },
+    {
+      "name": "Personal",
+      "text": "Accident, health and warranty cover",
+      "kind": "premium"
+    },
+    {
+      "name": "Investment Income",
+      "text": "Yield on the float",
+      "kind": "float"
+    }
+  ],
+  "people": [
+    {
+      "name": "Eric Andersen",
+      "role": "President and chief executive",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://www.nasdaq.com/press-release/aig-completes-its-planned-ceo-transition-plan-2026-04-27"
+    },
+    {
+      "name": "Keith Walsh",
+      "role": "Finance chief",
+      "since": "2024",
+      "checked": "2026-12-29",
+      "source": "https://www.aig.com/home/about/leadership-and-governance/keith-walsh"
+    },
+    {
+      "name": "Melissa Twiningdavis",
+      "role": "Chief operations and administrative officer",
+      "checked": "2026-12-29",
+      "source": "https://www.aig.com/home/about/leadership-and-governance"
+    },
+    {
+      "name": "Kelly Lafnitzegger",
+      "role": "Head of people",
+      "checked": "2026-12-29",
+      "source": "https://www.aig.com/home/about/leadership-and-governance/kelly-lafnitzegger"
+    },
+    {
+      "name": "Jon Hancock",
+      "role": "Chief executive, general insurance",
+      "checked": "2026-12-29",
+      "source": "https://www.aig.com/home/about/leadership-and-governance/jon-hancock"
+    },
+    {
+      "name": "Roshan Navagamuwa",
+      "role": "Chief technology and digital officer",
+      "checked": "2026-12-29",
+      "source": "https://www.aig.com/home/about/leadership-and-governance"
+    },
+    {
+      "name": "Sierra Signorelli",
+      "role": "Next head of the Americas and personal insurance, from January 2027",
+      "checked": "2026-12-29",
+      "source": "https://riskandinsurance.com/aig-names-sierra-signorelli-ceo-americas-and-global-personal-insurance/"
+    }
+  ],
+  "moves": [
+    {
+      "date": "2026-01-06",
+      "kind": "in",
+      "name": "Eric Andersen",
+      "role": "Chief executive",
+      "detail": "Joined as president in February and took the top job from June",
+      "source": "https://www.stocktitan.net/articles/ceo-departures-2026-big-companies-list"
+    },
+    {
+      "date": "2026-01-06",
+      "kind": "out",
+      "name": "Peter Zaffino",
+      "role": "Chief executive",
+      "detail": "Retired from the job mid-year and became executive chair",
+      "source": "https://www.stocktitan.net/articles/ceo-departures-2026-big-companies-list",
+      "to": "Now executive chair"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 1",
+      "text": "Sierra Signorelli Takes Over the Americas",
+      "outlet": "Risk & Insurance",
+      "url": "https://riskandinsurance.com/aig-names-sierra-signorelli-ceo-americas-and-global-personal-insurance/",
+      "until": "2027-01-01"
+    },
+    {
+      "when": "First Quarter of 2027",
+      "text": "Starting to Insure Property From Bermuda",
+      "outlet": "The Insurer",
+      "url": "https://www.theinsurer.com/ti/news/exclusive-aig-to-start-underwriting-property-from-bermuda-in-q1-2027-2026-12-11/",
+      "until": "2027-03-31"
+    },
+    {
+      "when": "First Half of 2027",
+      "text": "Closing the Purchase of Everest’s Chile Business",
+      "outlet": "Zacks",
+      "url": "https://www.zacks.com/stock/news/3048276/should-you-hold-aig-stock-amid-improving-earnings-prospects",
+      "until": "2027-06-30"
+    }
+  ]
+}

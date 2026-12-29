@@ -1,0 +1,145 @@
+{
+  "color": "#00897b",
+  "tagline": "Recruits against Google, not the banks",
+  "summary": "Two Sigma is a quantitative investment firm built on data science and engineering. Its founders both previously worked at D. E. Shaw.",
+  "business": "Fees and a share of profits from trading driven by data and algorithms.",
+  "website": "https://www.twosigma.com",
+  "founded": 2001,
+  "origin": "John Overdeck and David Siegel",
+  "knownFor": [
+    "Data Science",
+    "Machine Learning",
+    "Engineer Heavy"
+  ],
+  "rival": "de-shaw",
+  "code": "TWOS",
+  "careers": {
+    "jobs": "https://careers.twosigma.com/careers/OpenRoles"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "2001",
+      "title": "Founded by John Overdeck and David Siegel",
+      "text": "John Overdeck and David Siegel leave larger firms to find patterns in data that people miss. The name is a pun: a small sigma for volatility, a large one for a sum.",
+      "isDefining": true,
+      "source": {
+        "name": "Money Crashers",
+        "url": "https://www.moneycrashers.com/largest-hedge-fund-firms/"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2016",
+      "title": "Launches the Halite Coding Contest",
+      "text": "It launches Halite, a public contest for people who write code, as it recruits against Google rather than against banks.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Two_Sigma"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2023",
+      "title": "Discloses a Model Breach and Founder Dispute",
+      "text": "It finds that an employee changed models without permission, and tells investors that its founders cannot agree on how to run the firm.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Two_Sigma"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2024",
+      "title": "New Co-Chief Executives Named",
+      "text": "John Overdeck and David Siegel hand daily control to two new co-chief executives, Carter Lyons and Scott Hoffman, and stay on as co-chairmen.",
+      "source": {
+        "name": "Two Sigma",
+        "url": "https://www.twosigma.com/articles/two-sigma-announces-leadership-changes"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "John Overdeck",
+      "role": "Co-Founder",
+      "text": "Won a silver medal at the International Mathematical Olympiad, and worked at Amazon and D. E. Shaw.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Two_Sigma"
+      }
+    },
+    {
+      "name": "David Siegel",
+      "role": "Co-Founder",
+      "text": "Holds a doctorate in computer science from MIT and was chief information officer at D. E. Shaw.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Two_Sigma"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Performance Fees",
+      "text": "A share of returns",
+      "kind": "perf"
+    },
+    {
+      "name": "Management Fees",
+      "text": "A percentage of client assets",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Carter Lyons",
+      "role": "Co-chief executive",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://hedgeweek.com/news/two-sigma-executive-to-exit-amid-ongoing-founders-dispute"
+    },
+    {
+      "name": "Dawn Schoppner",
+      "role": "Finance chief",
+      "checked": "2026-12-27",
+      "source": "https://www.twosigma.com/articles/two-sigma-leaders-advice-for-interns-part-3/"
+    },
+    {
+      "name": "Tim Reynolds",
+      "role": "Operations chief",
+      "checked": "2026-12-27",
+      "source": "https://www.twosigma.com/articles/two-sigma-leaders-advice-for-interns-part-2/"
+    },
+    {
+      "name": "Sarah Fass",
+      "role": "Head of people",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://www.twosigma.com/articles/welcoming-sarah-fass-our-new-chief-people-officer/"
+    },
+    {
+      "name": "John Overdeck",
+      "role": "Co-founder and management committee member",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://hedgeweek.com/news/two-sigma-co-ceo-resigned-due-to-governance-challenges"
+    },
+    {
+      "name": "Seth Platt",
+      "role": "Management committee member, leaving once replaced",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://hedgeweek.com/news/two-sigma-executive-to-exit-amid-ongoing-founders-dispute"
+    }
+  ],
+  "plans": [
+    {
+      "when": "2027",
+      "text": "Possible Stake Sale Valuing the Firm Above $20 Billion",
+      "outlet": "Hedgeweek",
+      "url": "https://hedgeweek.com/news/hedgeweekender-two-sigmas-20bn-question-managers-turn-defensive-and-a-big-week-for-family-offices",
+      "until": "2027-03-23"
+    }
+  ]
+}

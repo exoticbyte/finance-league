@@ -1,0 +1,175 @@
+{
+  "color": "#0b4f8a",
+  "tagline": "The $1,000 purchase that led to owning the NYSE",
+  "summary": "Intercontinental Exchange owns the New York Stock Exchange, operates futures markets and clearing houses, and provides mortgage technology.",
+  "business": "Fees on energy and stock trades, data subscriptions, and mortgage software.",
+  "website": "https://www.ice.com",
+  "founded": 2000,
+  "origin": "Jeff Sprecher",
+  "knownFor": [
+    "New York Stock Exchange",
+    "Brent Crude Futures",
+    "Mortgage Technology"
+  ],
+  "rival": "nasdaq",
+  "inIndexSince": "2007",
+  "careers": {
+    "jobs": "https://www.ice.com/careers",
+    "students": "https://www.ice.com/careers/intern"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1997",
+      "title": "Begins With a $1,000 Purchase",
+      "text": "Jeff Sprecher buys a nearly bankrupt electricity trading platform from Warren Buffett’s energy company for a dollar a share, $1,000 in all. It becomes the start of ICE.",
+      "source": {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/01/16/nyse-owner-jeffery-sprecher-bought-warren-buffetts-struggling-trading-platform-1000-drove-used-car-took-out-office-trash-scaling-98-billion/"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2000",
+      "title": "Launches With Backing From Major Banks",
+      "text": "He gives big banks and oil companies ownership in return for their trading, and Intercontinental Exchange opens.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jeffrey_Sprecher"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2001",
+      "title": "Acquires the London Oil Exchange",
+      "text": "It buys the International Petroleum Exchange, home of Brent crude. By 2005 the trading floor is closed and everything is on screens.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Petroleum_Exchange"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2013",
+      "title": "Acquires the New York Stock Exchange",
+      "text": "A company 13 years old buys an institution founded in 1792.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jeffrey_Sprecher"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2020",
+      "title": "Expands Into Mortgage Technology",
+      "text": "It pays $11 billion for Ellie Mae and in 2023 adds Black Knight, on a bet that home loans will go electronic as markets did.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Intercontinental_Exchange"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2026",
+      "title": "Acquires MarketAxess",
+      "text": "It buys the leading electronic market for corporate bonds for about $6 billion.",
+      "source": {
+        "name": "SEC Filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001571949/000119312526502195/d130585dex991.htm"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Jeff Sprecher",
+      "role": "Founder and Chief Executive",
+      "text": "Bought a small Atlanta power exchange for $1 plus its debts in 1996 and built Intercontinental Exchange from it.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jeffrey_Sprecher"
+      }
+    },
+    {
+      "name": "Lynn Martin",
+      "role": "President, New York Stock Exchange",
+      "text": "Began as a programmer at IBM, worked up through a futures and options exchange, and became president in January 2022.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lynn_Martin_(banker)"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Exchanges",
+      "text": "Transaction, clearing and listing fees",
+      "kind": "txnfee"
+    },
+    {
+      "name": "Fixed Income and Data",
+      "text": "Pricing, indexes and analytics subscriptions",
+      "kind": "software"
+    },
+    {
+      "name": "Mortgage Technology",
+      "text": "Software from application to servicing",
+      "kind": "contract"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jeff Sprecher",
+      "role": "Founder, chairman and chief executive",
+      "checked": "2026-12-28",
+      "source": "https://ir.theice.com/governance/management"
+    },
+    {
+      "name": "Warren Gardiner",
+      "role": "Finance chief",
+      "since": "2021",
+      "checked": "2026-12-28",
+      "source": "https://ir.theice.com/governance/management"
+    },
+    {
+      "name": "Ben Jackson",
+      "role": "President",
+      "checked": "2026-12-28",
+      "source": "https://ir.theice.com/governance/management"
+    },
+    {
+      "name": "Douglas Foley",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://ir.theice.com/governance/management"
+    },
+    {
+      "name": "Mayur Kapani",
+      "role": "Head of technology",
+      "checked": "2026-12-28",
+      "source": "https://ir.theice.com/governance/management"
+    },
+    {
+      "name": "Lynn Martin",
+      "role": "President, NYSE Group",
+      "checked": "2026-12-28",
+      "source": "https://ir.theice.com/governance/management"
+    }
+  ],
+  "plans": [
+    {
+      "when": "First Quarter of 2027",
+      "text": "Hardware Upgrades at the NYSE and NYSE Arca Exchanges",
+      "outlet": "Markets Media",
+      "url": "https://www.marketsmedia.com/u-s-exchanges-handle-record-volumes/",
+      "until": "2027-03-31"
+    },
+    {
+      "when": "Awaiting Approval",
+      "text": "NYSE Venue for Trading Tokenized Stocks",
+      "outlet": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/nyse-moves-closer-tokenized-stock-153000390.html",
+      "until": "2027-03-27"
+    }
+  ]
+}

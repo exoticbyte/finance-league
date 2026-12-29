@@ -1,0 +1,161 @@
+{
+  "color": "#b38b2e",
+  "tagline": "Lehman’s creditors hired it after the collapse",
+  "summary": "Houlihan Lokey is an investment bank focused on mid-sized mergers, restructuring and valuation. It ranks among the most active advisers by number of deals.",
+  "business": "Fees for advising mid-sized companies on sales, restructurings and valuations.",
+  "website": "https://www.hl.com",
+  "founded": 1972,
+  "origin": "Richard Houlihan and O. Kit Lokey",
+  "knownFor": [
+    "Restructuring",
+    "Fairness Opinions",
+    "Mid-Sized Deals"
+  ],
+  "rival": "moelis",
+  "careers": {
+    "jobs": "https://hl.com/careers/",
+    "students": "https://hl.com/careers/early-careers/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1972",
+      "title": "Founded in Los Angeles",
+      "text": "Richard Houlihan opens in Los Angeles to answer one question for company owners. Kit Lokey joins him, and valuation work leads to selling the companies too.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Houlihan_Lokey"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2006",
+      "title": "Sells a 70% Stake to Orix",
+      "text": "Orix of Tokyo buys 70 percent of the firm for $500 million.",
+      "source": {
+        "name": "Los Angeles Business Journal",
+        "url": "https://labusinessjournal.com/?p=61625"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2008",
+      "title": "Advises Lehman Brothers’ Creditors",
+      "text": "It advises the creditors of Lehman Brothers after the investment bank collapses.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Houlihan_Lokey"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2015",
+      "title": "Goes Public",
+      "text": "It completes its public offering on August 13, 2015, and lists on the New York Stock Exchange as HLI.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Houlihan_Lokey"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2021",
+      "title": "Acquires GCA",
+      "text": "The purchase adds technology bankers across Japan and Europe.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Houlihan_Lokey"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "O. Kit Lokey",
+      "role": "Co-Founder",
+      "text": "Left an accounting firm with Richard Houlihan to start the company in Los Angeles in 1972.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Houlihan_Lokey"
+      }
+    },
+    {
+      "name": "Scott Beiser",
+      "role": "Chief Executive, 2003 to 2024",
+      "text": "Led the firm for two decades, then became co-chairman when Scott Adelson took over in 2024.",
+      "source": {
+        "name": "Houlihan Lokey",
+        "url": "https://investors.hl.com/news/press-and-earnings-releases/news-details/2024/Houlihan-Lokey-Announces-Senior-Leadership-Changes/default.aspx"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Corporate Finance",
+      "text": "Mid-market merger and financing fees",
+      "kind": "advfee"
+    },
+    {
+      "name": "Financial Restructuring",
+      "text": "Fees from distressed companies and creditors",
+      "kind": "restruct"
+    },
+    {
+      "name": "Valuation Advisory",
+      "text": "Fairness opinions and portfolio valuations",
+      "kind": "valuation"
+    }
+  ],
+  "people": [
+    {
+      "name": "Scott Adelson",
+      "role": "Chief executive",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://www.sec.gov/Archives/edgar/data/1302215/000130221526000059/hli-20260724.htm"
+    },
+    {
+      "name": "Lindsey Alley",
+      "role": "Finance chief",
+      "since": "2012",
+      "checked": "2026-12-27",
+      "source": "https://www.sec.gov/Archives/edgar/data/1302215/000130221526000059/hli-20260724.htm"
+    },
+    {
+      "name": "Sipi Bhandari",
+      "role": "Chief legal officer",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://hl.com/about-us/newsroom/houlihan-lokey-appoints-prabha-sipi-bhandari-as-chief-legal-officer/"
+    },
+    {
+      "name": "Eric Siegert",
+      "role": "Co-chairman and co-head of financial restructuring",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://www.sec.gov/Archives/edgar/data/1302215/000130221526000059/hli-20260724.htm"
+    },
+    {
+      "name": "Scott Beiser",
+      "role": "Co-chairman",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://www.sec.gov/Archives/edgar/data/1302215/000130221526000059/hli-20260724.htm"
+    },
+    {
+      "name": "Irwin Gold",
+      "role": "Co-chairman",
+      "checked": "2026-12-27",
+      "source": "https://www.sec.gov/Archives/edgar/data/1302215/000130221526000059/hli-20260724.htm"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Due by Year-End",
+      "text": "Daily Bundled-Loan Indexes With Morningstar",
+      "outlet": "Business Wire",
+      "url": "https://www.businesswire.com/news/home/20260624539691/en/Morningstar-Indexes-Houlihan-Lokey-to-Launch-Daily-Valued-Index-Suite-for-the-Collateralized-Loan-Obligation-CLO-Market.",
+      "until": "2026-12-31"
+    }
+  ]
+}

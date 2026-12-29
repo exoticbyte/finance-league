@@ -1,0 +1,214 @@
+{
+  "color": "#00338d",
+  "tagline": "Four founders’ names, many of the biggest bank audits",
+  "summary": "KPMG provides audit, tax and advisory services as one of the Big Four, and audits many of the largest banks. It is named for its founders: Klynveld, Peat, Marwick and Goerdeler.",
+  "business": "Audit, tax and advice, sold by member firms around the world.",
+  "website": "https://www.kpmg.com",
+  "founded": 1870,
+  "origin": "William Barclay Peat, with three other founding firms",
+  "knownFor": [
+    "Bank Audits",
+    "Big Four",
+    "Four Founders"
+  ],
+  "rival": "ey",
+  "code": "KPMG",
+  "annualRevenue": {
+    "revenue": 42100,
+    "growth": 6.4,
+    "yearTo": "September 2026",
+    "source": "https://www.cpapracticeadvisor.com/2026/12/18/kpmg-sees-6-4-increase-in-global-revenue-in-fy-2026/196445/"
+  },
+  "careers": {
+    "jobs": "https://www.kpmguscareers.com/job-search/",
+    "students": "https://www.kpmguscareers.com/early-career/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1870",
+      "title": "William Barclay Peat Joins a London Firm",
+      "text": "He joins a London firm, and leads it from 1891.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/KPMG"
+      }
+    },
+    {
+      "kind": "founding",
+      "year": "1897",
+      "title": "Marwick and Mitchell Open in New York",
+      "text": "James Marwick and Roger Mitchell, who had both studied in Glasgow, open in New York.",
+      "source": {
+        "name": "KPMG",
+        "url": "https://assets.kpmg.com/content/dam/kpmg/pdf/2015/09/History-Who-were-K-P-M-G.pdf"
+      }
+    },
+    {
+      "kind": "founding",
+      "year": "1917",
+      "title": "Piet Klynveld Opens in Amsterdam",
+      "text": "He starts in Amsterdam and builds the largest accounting firm in the Netherlands.",
+      "source": {
+        "name": "KPMG",
+        "url": "https://apps.ng.kpmg.com/careers/kpmg_story.html"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1987",
+      "title": "Merges Into KPMG",
+      "text": "Peat Marwick and Klynveld Main Goerdeler merge, in the largest combination of accounting firms to that point.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Four_accounting_firms"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2005",
+      "title": "Settles a Tax Shelter Case",
+      "text": "It admits that it sold illegal ones and pays $456 million to avoid an indictment that could have ended the U.S. firm.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/KPMG"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2026",
+      "title": "Gary Wingrove Named Global Chairman",
+      "text": "The former head of the Australian firm takes over as global chairman.",
+      "source": {
+        "name": "Accounting Today",
+        "url": "https://www.accountingtoday.com/news/kpmg-names-next-global-chairman-ceo"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Piet Klynveld",
+      "role": "K",
+      "text": "Founded his firm in Amsterdam during the First World War.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/KPMG"
+      }
+    },
+    {
+      "name": "William Barclay Peat",
+      "role": "P",
+      "text": "Joined the firm in 1870 at 17 and became its head in 1891.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/KPMG"
+      }
+    },
+    {
+      "name": "James Marwick",
+      "role": "M",
+      "text": "Started Marwick, Mitchell & Co. in New York in 1897 with Roger Mitchell.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/KPMG"
+      }
+    },
+    {
+      "name": "Reinhard Goerdeler",
+      "role": "G",
+      "text": "Ran Germany’s Deutsche Treuhand-Gesellschaft and became the first chief executive of KMG, the network that merged with Peat Marwick in 1987.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/KPMG"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Audit",
+      "text": "Opinions on financial statements",
+      "kind": "audit"
+    },
+    {
+      "name": "Advisory",
+      "text": "Consulting, deals and risk",
+      "kind": "consult"
+    },
+    {
+      "name": "Tax",
+      "text": "Compliance and planning",
+      "kind": "tax"
+    }
+  ],
+  "people": [
+    {
+      "name": "Gary Wingrove",
+      "role": "Global chairman and chief executive",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://kpmg.com/xx/en/about/governance/leadership.html"
+    },
+    {
+      "name": "Michaela Peisger",
+      "role": "Global finance and administration chief",
+      "checked": "2026-12-28",
+      "source": "https://kpmg.com/xx/en/about/governance/leadership.html"
+    },
+    {
+      "name": "Will Williams",
+      "role": "Global operations chief",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://kpmg.com/xx/en/media/press-releases/2026/06/kpmg-international-announces-global-and-regional-leadership-appointments.html"
+    },
+    {
+      "name": "Colm Gorman",
+      "role": "Global head of people",
+      "checked": "2026-12-28",
+      "source": "https://kpmg.com/xx/en/about/governance/leadership.html"
+    },
+    {
+      "name": "Scott Flynn",
+      "role": "Global head of audit",
+      "checked": "2026-12-28",
+      "source": "https://kpmg.com/xx/en/about/governance/leadership.html"
+    },
+    {
+      "name": "Rob Fisher",
+      "role": "Global head of advisory",
+      "checked": "2026-12-28",
+      "source": "https://kpmg.com/xx/en/about/governance/leadership.html"
+    },
+    {
+      "name": "Tim Walsh",
+      "role": "Chair, Americas",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://kpmg.com/xx/en/media/press-releases/2026/06/kpmg-international-announces-global-and-regional-leadership-appointments.html"
+    }
+  ],
+  "plans": [
+    {
+      "when": "End of February",
+      "text": "Earliest End to Its Australian Government Contract Ban",
+      "outlet": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-10-22/audit-leaks-scandal-kpmg-ban-on-government-work-extends-to-2027/107297484",
+      "until": "2027-02-28"
+    },
+    {
+      "when": "Under Review",
+      "text": "Australian Regulator Weighs Action Over Audit Complaints",
+      "outlet": "Reuters via Devdiscourse",
+      "url": "https://www.devdiscourse.com/article/international/4011616-australian-regulator-finds-more-suspected-audit-misconduct-at-big-four-firms",
+      "until": "2027-03-25"
+    },
+    {
+      "when": "Under Investigation",
+      "text": "UK Regulator Examines Its John Wood Group Audit",
+      "outlet": "Financial Reporting Council",
+      "url": "https://www.frc.org.uk/library/enforcement/enforcement-cases/",
+      "until": "2027-03-26"
+    }
+  ]
+}

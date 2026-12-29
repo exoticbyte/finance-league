@@ -1,0 +1,22 @@
+/* Two teams’ revenue from the same starting point, on Head to Head. */
+
+.index-chart {
+  .quarter-label {
+    font-size: var(--text-xs);
+    font-weight: 650;
+    fill: var(--ink-soft);
+  }
+
+  text.end {
+    font-size: var(--text-3xl);
+    font-stretch: 88%;
+    font-weight: 700;
+    fill: var(--ink);
+  }
+
+  text.team-name {
+    font-size: var(--text-xs);
+    font-weight: 650;
+    fill: var(--ink-soft);
+  }
+}

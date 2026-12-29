@@ -1,0 +1,8 @@
+metric,conference_id,label,better,display_order
+return_on_tangible_equity,bigbanks,Return on Tangible Equity,higher,1
+efficiency_ratio,bigbanks,Efficiency Ratio,lower,2
+cet1_ratio,bigbanks,CET1 Capital,higher,3
+net_interest_margin,bigbanks,Net Interest Margin,none,4
+combined_ratio,insurance,Combined Ratio,lower,1
+underlying_combined_ratio,insurance,Underlying Combined Ratio,lower,2
+premium_growth,insurance,Premium Growth,higher,3

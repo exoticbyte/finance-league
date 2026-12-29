@@ -1,0 +1,155 @@
+{
+  "updated": "2026-12-27",
+  "terms": [
+    {
+      "title": "What This Is",
+      "text": "Finance League is an independent project for learning about finance companies. It has no ties to any company shown."
+    },
+    {
+      "title": "Not Investment Advice",
+      "text": "Nothing here is a recommendation to buy or sell anything. Games use real companies and play money. Don’t base financial decisions on them."
+    },
+    {
+      "title": "Accuracy",
+      "text": "Figures come from company filings and news reports, and can be late, incomplete or wrong. Sources are linked so you can check them. The page is provided as it is, without any promise that it is accurate, available or fit for a purpose."
+    },
+    {
+      "title": "Coins and Leaderboard",
+      "text": "Coins have no cash value and can’t be bought, sold or exchanged. Records are not independently verified. No prizes are offered."
+    },
+    {
+      "title": "Your Account",
+      "text": "You are responsible for your account. Choose a display name that isn’t offensive, isn’t someone else’s and doesn’t contain personal details. Accounts that break these terms can be removed."
+    },
+    {
+      "title": "Names and Marks",
+      "text": "Company names and ticker symbols belong to their owners and are used only to identify them. The crests are drawn for this project."
+    },
+    {
+      "title": "Share Prices",
+      "text": "Prices belong to the companies that supply them. Copying or redistributing them is not allowed."
+    },
+    {
+      "title": "Limits",
+      "text": "To the extent the law allows, the makers are not responsible for losses that come from using the page."
+    },
+    {
+      "title": "Changes",
+      "text": "These terms can change. The date at the top shows the latest version. Using the page after a change means accepting it."
+    }
+  ],
+  "privacy": [
+    {
+      "title": "What Is Collected",
+      "text": "Only what you enter or do in the games: a profile name, crest, coins, trades, written theses, target role, followed teams and progress. No email address, payment details or real name is asked for."
+    },
+    {
+      "title": "Where It’s Kept",
+      "text": "Guests: in this browser only. With a profile: also in the page’s own database, under the account you are already signed in with, so that it follows you to other devices. The page never sees your password."
+    },
+    {
+      "title": "What Others See",
+      "text": "Your profile name, crest, career profit, win rate, number of trades and weeks won appear on the leaderboard to anyone who can open the page. Theses, target role and followed teams stay private."
+    },
+    {
+      "title": "What It’s Used For",
+      "text": "Running the games and showing the leaderboard. It isn’t sold, shared for advertising or used to track you elsewhere. There are no ads."
+    },
+    {
+      "title": "Web Search",
+      "text": "If you run a web search, the request goes to the service that answers it, under its own privacy policy."
+    },
+    {
+      "title": "Links Out",
+      "text": "News, filings and job links open other websites, which have their own policies."
+    },
+    {
+      "title": "Deleting It",
+      "text": "Profile, Edit Profile, Delete Account removes the saved profile and the leaderboard entry. Clearing this site’s data in your browser removes what is stored there."
+    },
+    {
+      "title": "Age",
+      "text": "The page isn’t meant for children under 13."
+    },
+    {
+      "title": "Changes",
+      "text": "The date at the top shows the latest version."
+    }
+  ],
+  "privacyPublic": [
+    {
+      "title": "What Is Collected",
+      "text": "Nothing is sent to the makers of this site. What you enter or do in the games stays in your browser."
+    },
+    {
+      "title": "Where It’s Kept",
+      "text": "In this browser’s own storage, on this device. Private windows forget it."
+    },
+    {
+      "title": "What Others See",
+      "text": "Nothing. There is no shared leaderboard on this site."
+    },
+    {
+      "title": "Services That Load With the Page",
+      "text": "GitHub hosts the page and TradingView supplies the share price panels. Each can see your network address and browser type, under its own privacy policy."
+    },
+    {
+      "title": "Links Out",
+      "text": "News, filings and job links open other websites, which have their own policies."
+    },
+    {
+      "title": "Deleting It",
+      "text": "Profile, Edit Profile, Delete Account removes your profile. Logging out keeps it in this browser, so you can log back in. Clearing this site’s data in your browser removes everything."
+    },
+    {
+      "title": "Age",
+      "text": "The page isn’t meant for children under 13."
+    },
+    {
+      "title": "Changes",
+      "text": "The date at the top shows the latest version."
+    }
+  ],
+  "privacyAccounts": [
+    {
+      "title": "What Is Collected",
+      "text": "With an account: your email address, the name on your Google account if you sign in with Google, your display name and crest, and what you do in the games, including trades, theses, target role and followed teams. Guests are not asked for anything."
+    },
+    {
+      "title": "Where It’s Kept",
+      "text": "Guests: in this browser only. With an account: in a database hosted by Supabase, which also handles sign-in. Passwords are stored in encrypted form and are never visible to us."
+    },
+    {
+      "title": "Who Can See It",
+      "text": "Only you and the owner of Finance League. Accounts can’t read each other’s data."
+    },
+    {
+      "title": "What It’s Used For",
+      "text": "Signing you in and saving your progress across devices. It isn’t sold, used for advertising or used to track you elsewhere."
+    },
+    {
+      "title": "Signing In With Google",
+      "text": "Google confirms who you are and shares your name and email address. Finance League can’t see your Google password or anything else in your Google account."
+    },
+    {
+      "title": "Services That Load With the Page",
+      "text": "GitHub hosts the page and TradingView supplies the share price panels. Each can see your network address and browser type, under its own privacy policy."
+    },
+    {
+      "title": "Links Out",
+      "text": "News, filings and job links open other websites, which have their own policies."
+    },
+    {
+      "title": "Deleting It",
+      "text": "Profile, Edit Profile, Delete Account permanently removes your account and everything saved with it. Clearing this site’s data in your browser removes what is stored there."
+    },
+    {
+      "title": "Age",
+      "text": "The site isn’t meant for children under 13."
+    },
+    {
+      "title": "Changes",
+      "text": "The date at the top shows the latest version."
+    }
+  ]
+}

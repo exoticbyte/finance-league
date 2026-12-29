@@ -1,0 +1,169 @@
+{
+  "color": "#00573f",
+  "tagline": "Chicago families have banked here since 1889",
+  "summary": "Northern Trust provides wealth management, asset servicing and asset management to affluent families and institutions. It is based in Chicago.",
+  "business": "Fees for safekeeping and managing wealth for families and large institutions.",
+  "website": "https://www.northerntrust.com",
+  "founded": 1889,
+  "origin": "Byron Smith",
+  "knownFor": [
+    "Family Offices",
+    "Asset Servicing",
+    "Chicago"
+  ],
+  "rival": "state-street",
+  "inIndexSince": "1998",
+  "revenueNote": "The June 2026 quarter includes a $525 million gain on Visa shares, so September looks like a bigger drop than it was.",
+  "careers": {
+    "jobs": "https://www.northerntrust.com/united-states/about-us/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1889",
+      "title": "Founded in Chicago",
+      "text": "Byron Smith opens a bank in Chicago’s Rookery building to look after family fortunes. Marshall Field and Philip Armour are among the first to put money in.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Northern_Trust"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "1929",
+      "title": "Grows Through the Depression",
+      "text": "While most Chicago-area banks close in the Depression, savers move their money here, and deposits climb from $56 million in 1929 to more than $300 million by 1935.",
+      "isDefining": true,
+      "source": {
+        "name": "Encyclopedia.com",
+        "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/northern-trust-company"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1974",
+      "title": "Expands Into Pension Custody",
+      "text": "A new federal law requires independent custodians for the assets in company pension funds, and the bank’s business grows with it.",
+      "source": {
+        "name": "Encyclopedia of Chicago",
+        "url": "https://encyclopedia.chicagohistory.org/pages/2795.html"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2011",
+      "title": "Acquires Two Fund Services Firms",
+      "text": "It buys Bank of Ireland’s securities services arm and Omnium, a hedge fund administrator, to serve more investment funds.",
+      "source": {
+        "name": "Northern Trust",
+        "url": "https://www.northerntrust.com/documents/annual-reports/northern-trust-annual-report-2011.pdf"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2018",
+      "title": "Mike O’Grady Named Chief Executive",
+      "text": "A former banker at Bank of America becomes chief executive.",
+      "source": {
+        "name": "American Banker",
+        "url": "https://www.americanbanker.com/news/northern-trust-promotes-michael-ogrady-to-ceo"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Byron Smith",
+      "role": "Founder",
+      "text": "Founded the bank in Chicago in 1889 and was its president until 1914.",
+      "source": {
+        "name": "Northern Trust anniversary history",
+        "url": "https://milestonespast.com/wp-content/uploads/2019/08/NorthernTrust_125thAnniversary_Intro-Ch2Excerpt.pdf"
+      }
+    },
+    {
+      "name": "Solomon Smith",
+      "role": "Second President",
+      "text": "The founder’s son. He took over when his father died in March 1914 and was still directing the bank after World War II. He died in 1963.",
+      "source": {
+        "name": "Encyclopedia.com",
+        "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/northern-trust-company"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Asset Servicing",
+      "text": "Custody and administration for institutions",
+      "kind": "custody"
+    },
+    {
+      "name": "Wealth Management",
+      "text": "Fees from affluent families and family offices",
+      "kind": "aum"
+    },
+    {
+      "name": "Net Interest Income",
+      "text": "The spread on client deposits",
+      "kind": "nii"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mike O’Grady",
+      "role": "Chairman and chief executive",
+      "since": "2018",
+      "checked": "2026-12-28",
+      "source": "https://www.northerntrust.com/united-states/pr/2026/northern-trust-announces-chief-financial-officer-transition"
+    },
+    {
+      "name": "Dave Fox",
+      "role": "Finance chief, retiring after March 2027",
+      "since": "2024",
+      "checked": "2026-12-28",
+      "source": "https://www.northerntrust.com/united-states/pr/2026/northern-trust-announces-chief-financial-officer-transition"
+    },
+    {
+      "name": "Pete Cherecwich",
+      "role": "Operations chief",
+      "since": "2024",
+      "checked": "2026-12-28",
+      "source": "https://www.northerntrust.com/about-us/media-resources"
+    },
+    {
+      "name": "Alex Taylor",
+      "role": "Chief administrative officer and head of people",
+      "since": "2024",
+      "checked": "2026-12-28",
+      "source": "https://www.northerntrust.com/united-states/insights-research/corporate/experts/alex-taylor"
+    },
+    {
+      "name": "Jason Tyler",
+      "role": "President, wealth management",
+      "since": "2024",
+      "checked": "2026-12-28",
+      "source": "https://businesswire.com/news/home/20240910151008/en"
+    },
+    {
+      "name": "Mike Hunstad",
+      "role": "President, asset management",
+      "checked": "2026-12-28",
+      "source": "https://www.northerntrust.com/about-us/media-resources"
+    }
+  ],
+  "plans": [
+    {
+      "when": "By March 31",
+      "text": "Finance Chief Dave Fox Retires",
+      "outlet": "Northern Trust",
+      "url": "https://www.northerntrust.com/united-states/pr/2026/northern-trust-announces-chief-financial-officer-transition",
+      "until": "2027-03-31"
+    },
+    {
+      "when": "First Quarter of 2027",
+      "text": "Six Mutual Funds Convert to ETFs",
+      "outlet": "Business Wire",
+      "url": "https://www.businesswire.com/news/home/20260925896750/en/Northern-Trust-Asset-Management-Plans-to-Convert-Six-Mutual-Funds-to-ETFs",
+      "until": "2027-03-31"
+    }
+  ]
+}

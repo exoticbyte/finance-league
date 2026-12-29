@@ -1,0 +1,11 @@
+# The Python here needs nothing installed. This only sets the rules its style is checked against.
+[tool.ruff]
+line-length = 110
+src = ["pipeline"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "C4", "C90"]
+ignore = ["E501"] # the formatter handles length, and breaks everything it can
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10

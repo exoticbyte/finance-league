@@ -1,0 +1,177 @@
+{
+  "color": "#e3001b",
+  "tagline": "Started by the banks shut out of BankAmericard",
+  "summary": "Mastercard operates a global card payment network. It processes transactions for banks and merchants but does not issue cards or lend.",
+  "business": "A small fee each time its cards are used, plus security and data services for banks.",
+  "website": "https://www.mastercard.com",
+  "founded": 1966,
+  "origin": "A group of banks, as the Interbank Card Association",
+  "knownFor": [
+    "Priceless",
+    "The Two Circles",
+    "Champions League Sponsor"
+  ],
+  "rival": "visa",
+  "inIndexSince": "2008",
+  "careers": {
+    "jobs": "https://careers.mastercard.com/us/en",
+    "students": "https://careers.mastercard.com/us/en/early-careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1966",
+      "title": "Founded by a Group of Banks",
+      "text": "Karl Hinke of Marine Midland Bank, which had been refused a BankAmericard license, calls other banks to a meeting in Buffalo, New York. They form what becomes the Interbank Card Association.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mastercard"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1969",
+      "title": "Launches the Master Charge Brand",
+      "text": "The Interbank group launches the Master Charge brand. The name comes from a bank in Louisville, Kentucky, and the two overlapping circles, still the logo, from the Western States Bankcard Association.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mastercard"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1979",
+      "title": "Renamed MasterCard",
+      "text": "The new name signals plans beyond credit cards.",
+      "source": {
+        "name": "Mastercard",
+        "url": "https://sustainability.mastercard.com/timeline-1-1-1/p/4"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1997",
+      "title": "Launches the Priceless Campaign",
+      "text": "The advertising campaign begins with a father and son at a baseball game, and runs for decades around the world.",
+      "source": {
+        "name": "4A’s",
+        "url": "https://www.aaaa.org/timeline-event/mastercard-mccann-erickson-campaign-never-got-old-priceless/"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2006",
+      "title": "Goes Public",
+      "text": "Until now a cooperative owned by more than 25,000 banks and financial firms, it sells 61 million shares at $39 each and lists in New York.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mastercard"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2024",
+      "title": "Acquires Recorded Future",
+      "text": "It pays $2.65 billion for a threat intelligence firm, a sign of how much of the business is now security.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mastercard"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Ajay Banga",
+      "role": "Chief Executive, 2010 to 2020",
+      "text": "Ran Mastercard from July 2010 to December 2020. President of the World Bank since June 2023.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ajay_Banga"
+      }
+    },
+    {
+      "name": "Michael Miebach",
+      "role": "Chief Executive",
+      "text": "Joined in 2010 to run the Middle East and Africa, became chief product officer in 2016 and president in 2020, and has been chief executive since January 2021.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Michael_Miebach"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Payment Network",
+      "text": "Assessments on card spending",
+      "kind": "netfee"
+    },
+    {
+      "name": "Cross-Border",
+      "text": "A premium when a purchase crosses borders",
+      "kind": "xborder"
+    },
+    {
+      "name": "Value-Added Services",
+      "text": "Security, data and consulting for banks and merchants",
+      "kind": "software"
+    }
+  ],
+  "people": [
+    {
+      "name": "Michael Miebach",
+      "role": "Chief executive",
+      "checked": "2026-12-27",
+      "source": "https://www.mastercard.com/us/en/news-and-trends/press/2026/june/mastercard-leadership-updates.html"
+    },
+    {
+      "name": "Ling Hai",
+      "role": "Finance chief",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://www.mastercard.com/us/en/news-and-trends/press/2026/june/mastercard-leadership-updates.html"
+    },
+    {
+      "name": "Susan Muigai",
+      "role": "Head of people",
+      "checked": "2026-12-27",
+      "source": "https://www.mastercard.com/us/en/news-and-trends/press/executive-bios/susan-muigai.html"
+    },
+    {
+      "name": "Jorn Lambert",
+      "role": "Product chief",
+      "checked": "2026-12-27",
+      "source": "https://www.mastercard.com/au/en/news-and-trends/press/2026/june/mastercard-leadership-updates.html"
+    },
+    {
+      "name": "Sachin Mehra",
+      "role": "Chief business officer",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://www.mastercard.com/us/en/news-and-trends/press/2026/june/mastercard-leadership-updates.html"
+    },
+    {
+      "name": "Linda Kirkpatrick",
+      "role": "Chief services officer",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://www.mastercard.com/us/en/news-and-trends/press/2026/june/mastercard-leadership-updates.html"
+    }
+  ],
+  "plans": [
+    {
+      "when": "April 22",
+      "text": "New Zealand Caps Fees on Business Credit Cards",
+      "outlet": "Lexology",
+      "url": "https://www.lexology.com/library/detail.aspx?g=5ee850a1-dc66-4b34-a0f5-a9ff6fc05354",
+      "until": "2027-04-22"
+    },
+    {
+      "when": "2027",
+      "text": "$38 Billion Swipe-Fee Settlement Ruling",
+      "outlet": "Reuters via GV Wire",
+      "url": "https://gvwire.com/2026/11/16/visa-mastercard-urge-approval-of-38-billion-swipe-fee-settlement/",
+      "until": "2027-05-31"
+    }
+  ]
+}

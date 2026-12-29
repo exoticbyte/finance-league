@@ -1,0 +1,183 @@
+{
+  "color": "#00a596",
+  "tagline": "Weighs education and work history, not just a score",
+  "summary": "Upstart operates a lending marketplace. Its machine learning models assess borrowers for partner banks and credit unions using data beyond the credit score.",
+  "business": "Fees from lenders that use its software to approve and price loans.",
+  "website": "https://www.upstart.com",
+  "founded": 2012,
+  "origin": "Dave Girouard, Anna Counselman and Paul Gu",
+  "knownFor": [
+    "Credit Models Beyond the Score",
+    "Bank Partners",
+    "Personal Loans"
+  ],
+  "rival": "sofi",
+  "careers": {
+    "jobs": "https://careers.upstart.com/jobs/search"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "2012",
+      "title": "Founded by a Former Google Executive",
+      "text": "Dave Girouard, who had run Google’s business software, lets investors fund young people in return for a share of their future income.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2012/08/08/former-google-executive-dave-girouard-launches-crowdfunding-service-upstart-raises-1-75m/"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2014",
+      "title": "Switches to Personal Loans",
+      "text": "It drops its first product, a share of a person’s future income, for personal loans. Its software weighs education and work history along with credit scores.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Upstart_Holdings"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2020",
+      "title": "Goes Public",
+      "text": "Its shares begin trading on the Nasdaq on December 16, 2020, after an offering priced at $20 a share.",
+      "source": {
+        "name": "Business Wire",
+        "url": "https://www.businesswire.com/news/home/20201218005678/en/Upstart-Announces-Closing-of-Initial-Public-Offering-and-Full-Exercise-of-the-Underwriters-Option-to-Purchase-Additional-Shares"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2022",
+      "title": "Revenue Falls as Funding Dries Up",
+      "text": "Interest rates climb, the investors who fund its loans grow cautious and fourth-quarter revenue falls 52% from a year earlier.",
+      "source": {
+        "name": "The Motley Fool",
+        "url": "https://www.fool.com/investing/2023/04/11/is-it-time-to-sell-upstart-or-is-it-worth-risks/"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2026",
+      "title": "Paul Gu Named Chief Executive",
+      "text": "The co-founder and technology chief becomes chief executive in May. Dave Girouard, who had led it from the start, stays on as executive chairman.",
+      "source": {
+        "name": "FinTech Futures",
+        "url": "https://www.fintechfutures.com/lendtech/paul-gu-to-succeed-dave-girouard-as-upstart-ceo"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Dave Girouard",
+      "role": "Co-Founder",
+      "text": "Built Google’s business apps before starting a lender.",
+      "source": {
+        "name": "IPOScoop",
+        "url": "https://www.iposcoop.com/ipo/upstart-holdings-inc"
+      }
+    },
+    {
+      "name": "Paul Gu",
+      "role": "Co-Founder and Chief Executive",
+      "text": "Dropped out of Yale in 2010 to join the first class of Thiel Fellows, co-founded Upstart in 2012 and became chief executive on May 1, 2026.",
+      "source": {
+        "name": "Fintech One-on-One",
+        "url": "https://fintechoneonone.com/upstart-building-bank-from-scratch-ceo-paul-gu/"
+      }
+    },
+    {
+      "name": "Anna Counselman",
+      "role": "Co-Founder",
+      "text": "Managed business customer programs and Gmail consumer operations at Google before helping start Upstart.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Upstart_Holdings"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Platform Fees",
+      "text": "Lenders pay for every loan the model originates",
+      "kind": "origination"
+    },
+    {
+      "name": "Servicing Fees",
+      "text": "Paid over the life of the loan",
+      "kind": "servicing"
+    },
+    {
+      "name": "Interest Income",
+      "text": "Yield on loans held on its own books",
+      "kind": "cardint"
+    }
+  ],
+  "people": [
+    {
+      "name": "Paul Gu",
+      "role": "Chief executive and co-founder",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://ir.upstart.com/news-releases/news-release-details/upstart-announces-leadership-evolution"
+    },
+    {
+      "name": "Andrea Blankmeyer",
+      "role": "Finance chief",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://ir.upstart.com/news-releases/news-release-details/upstart-announces-leadership-evolution"
+    },
+    {
+      "name": "Sanjay Datta",
+      "role": "President of capital and enterprise",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://finance.yahoo.com/quote/UPST/profile/"
+    },
+    {
+      "name": "Becca Kidder",
+      "role": "Head of people",
+      "checked": "2026-12-27",
+      "source": "https://careers.upstart.com/blogs/upstartblog"
+    },
+    {
+      "name": "Grant Schneider",
+      "role": "Head of technology",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://ir.upstart.com/news-releases/news-release-details/upstart-announces-leadership-evolution"
+    },
+    {
+      "name": "Scott Darling",
+      "role": "Chief legal officer",
+      "since": "2022",
+      "checked": "2026-12-27",
+      "source": "https://finance.yahoo.com/quote/UPST/profile/"
+    },
+    {
+      "name": "Dave Girouard",
+      "role": "Executive chairman and co-founder",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://ir.upstart.com/news-releases/news-release-details/upstart-announces-leadership-evolution"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Early 2027",
+      "text": "Planned Opening of Upstart Bank, Pending Approvals",
+      "outlet": "American Banker",
+      "url": "https://americanbanker.com/news/who-loses-when-upstart-becomes-its-own-lender",
+      "until": "2027-04-30"
+    },
+    {
+      "when": "Pending",
+      "text": "Deposit Insurance Decision for Upstart Bank",
+      "outlet": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001647639/000164763926000084/upst-20260930.htm",
+      "until": "2027-03-26"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "color": "#1c4f7c",
+  "tagline": "Dams, toll roads, ports and data centers",
+  "summary": "Brookfield invests in infrastructure, renewable power, real estate and credit. Its assets include hydroelectric dams, toll roads, ports and data centers.",
+  "business": "Fees for managing money in long-lasting assets like power plants and data centers.",
+  "website": "https://www.brookfield.com",
+  "founded": 1899,
+  "origin": "Started as a tram and power company in Brazil",
+  "knownFor": [
+    "Hydropower",
+    "Toll Roads and Ports",
+    "Oaktree"
+  ],
+  "rival": "blackstone",
+  "revenueNote": "Brookfield finished buying Oaktree in July 2026, and its share of investment profits jumped too. Both push this number up.",
+  "careers": {
+    "jobs": "https://www.brookfield.com/careers/career-opportunities"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1899",
+      "title": "Founded as a Streetcar Company in Brazil",
+      "text": "Canadian and American investors build tramways and power lines in Brazil under William Mackenzie and Frederick Stark Pearson.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brookfield_Corporation"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1969",
+      "title": "Renamed Brascan",
+      "text": "The company takes a name made from Brazil and Canada. It sells the utilities a decade later and brings the money home.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brookfield_Corporation"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2002",
+      "title": "Bruce Flatt Named Chief Executive",
+      "text": "At 36 he takes over a tangle of mines, timber and property, and spends two decades turning it into an investor in things people cannot do without.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brookfield_Corporation"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2019",
+      "title": "Acquires Most of Oaktree",
+      "text": "It buys most of the credit firm run by Howard Marks for about $4.7 billion.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brookfield_Corporation"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2022",
+      "title": "Lists Its Asset Management Business",
+      "text": "The money management business lists on its own.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brookfield_Corporation"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2026",
+      "title": "Connor Teskey Named Chief Executive",
+      "text": "The head of its renewable power business becomes chief executive of the asset manager. Bruce Flatt stays on as chairman.",
+      "source": {
+        "name": "Dow Jones",
+        "url": "https://www.marketscreener.com/news/brookfield-asset-management-names-connor-teskey-ceo-ce7e5adadd88f62c"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Bruce Flatt",
+      "role": "Chairman",
+      "text": "Born in Winnipeg, he joined Brookfield in 1990 and became chief executive in 2002. He is sometimes called Canada’s Warren Buffett.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bruce_Flatt"
+      }
+    },
+    {
+      "name": "Howard Marks",
+      "role": "Co-Founder of Oaktree",
+      "text": "Writes investing memos that Warren Buffett says are the first thing he opens in his mail.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Howard_Marks_(investor)"
+      }
+    },
+    {
+      "name": "Mark Carney",
+      "role": "Former Chair",
+      "text": "Ran two central banks before Brookfield, and became prime minister of Canada after it.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mark_Carney"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Management Fees",
+      "text": "A percentage of fee-bearing capital",
+      "kind": "aum"
+    },
+    {
+      "name": "Carried Interest",
+      "text": "A share of profits when assets are sold",
+      "kind": "carry"
+    },
+    {
+      "name": "Credit",
+      "text": "Fees through Oaktree",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Connor Teskey",
+      "role": "Chief executive",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://brookfield.com/about-us/leadership"
+    },
+    {
+      "name": "Hadley Peer Marshall",
+      "role": "Finance chief",
+      "checked": "2026-12-29",
+      "source": "https://brookfield.com/about-us/leadership"
+    },
+    {
+      "name": "Bruce Flatt",
+      "role": "Chairman",
+      "checked": "2026-12-29",
+      "source": "https://bam.brookfield.com/sites/brookfield-bam-v2/files/BAM-IR-Master/Events/2025/bam-q4-2025-transcript.pdf"
+    },
+    {
+      "name": "Sam Pollock",
+      "role": "Chief executive, infrastructure",
+      "checked": "2026-12-29",
+      "source": "https://brookfield.com/about-us/leadership"
+    },
+    {
+      "name": "Anuj Ranjan",
+      "role": "Chief executive, private equity",
+      "checked": "2026-12-29",
+      "source": "https://brookfield.com/about-us/leadership"
+    },
+    {
+      "name": "Lowell Baron",
+      "role": "Chief executive, real estate",
+      "checked": "2026-12-29",
+      "source": "https://brookfield.com/about-us/leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Q1 2027",
+      "text": "Closing the A$3.1 Billion Rail Sale",
+      "outlet": "Brookfield",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426552/0/en/brookfield-agrees-to-sell-arc-infrastructure-to-the-state-of-western-australia.html",
+      "until": "2027-04-30"
+    },
+    {
+      "when": "Q1 2027",
+      "text": "Closing the $1.7 Billion PGP Glass Purchase",
+      "outlet": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001937926/000117184326007625/exh_991.htm",
+      "until": "2027-04-30"
+    },
+    {
+      "when": "Q1 2027",
+      "text": "Closing the $2.8 Billion Reliance Worldwide Purchase",
+      "outlet": "Davis Polk",
+      "url": "https://www.davispolk.com/experience/brookfield-2-8-billion-acquisition-reliance-worldwide",
+      "until": "2027-04-30"
+    }
+  ]
+}

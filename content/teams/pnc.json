@@ -1,0 +1,190 @@
+{
+  "color": "#f07a22",
+  "tagline": "Pittsburgh’s bank, and an early owner of BlackRock",
+  "summary": "PNC is one of the largest U.S. regional banks, based in Pittsburgh. It expanded through acquisitions and was formed by the merger of Pittsburgh National and Provident National.",
+  "business": "Interest on loans to companies and households, plus fees for managing their cash.",
+  "website": "https://www.pnc.com",
+  "founded": 1845,
+  "origin": "Founded in Pittsburgh as a savings and trust company",
+  "knownFor": [
+    "Early Owner of BlackRock",
+    "National City Deal",
+    "Pittsburgh"
+  ],
+  "rival": "us-bancorp",
+  "inIndexSince": "1988",
+  "careers": {
+    "jobs": "https://careers.pnc.com/global/en",
+    "students": "https://careers.pnc.com/global/en/c/students-graduates-jobs"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1845",
+      "title": "Founded in Pittsburgh",
+      "text": "It begins as the Pittsburgh Trust and Savings Company on April 10, 1845. The city’s slow recovery from its Great Fire holds back full operations until January 1852.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PNC_Financial_Services"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1983",
+      "title": "Merges Into PNC",
+      "text": "Pittsburgh National and Provident National of Philadelphia combine. Both owned the letters, so the new company keeps them.",
+      "source": {
+        "name": "PNC",
+        "url": "https://www.pnc.com/en/about-pnc/company-profile/legacy-project/corporate-history.html"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1995",
+      "title": "Acquires BlackRock",
+      "text": "It buys a firm called BlackRock for $240 million. It says it will sell its whole stake 25 years later, when BlackRock is the world’s largest asset manager.",
+      "source": {
+        "name": "InvestmentNews",
+        "url": "https://www.investmentnews.com/ria-news/blackrock-says-pnc-to-sell-stake-plans-11-billion-buyback/192736"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2008",
+      "title": "Acquires National City",
+      "text": "With help from the government’s rescue program, it buys a larger rival from Cleveland for a fraction of what it had been worth, and doubles in size.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_bank_mergers_in_the_United_States"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2021",
+      "title": "Acquires BBVA USA",
+      "text": "The money from BlackRock pays for the U.S. arm of Spain’s BBVA and turns a regional bank into a national one.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_bank_mergers_in_the_United_States"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2026",
+      "title": "Acquires FirstBank",
+      "text": "The purchase makes it one of the largest banks in Colorado.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_bank_mergers_in_the_United_States"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Jim Rohr",
+      "role": "Chief Executive, 2000 to 2013",
+      "text": "Led the bank when it bought National City for $5.2 billion in stock in October 2008, during the financial crisis.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PNC_Financial_Services"
+      }
+    },
+    {
+      "name": "Bill Demchak",
+      "role": "Chief Executive Since 2013",
+      "text": "Joined as finance chief in 2002 and became chief executive in 2013. In 2020 he sold the bank’s 22% stake in BlackRock, raising about $14.4 billion.",
+      "source": {
+        "name": "Euromoney",
+        "url": "https://www.euromoney.com/article/27bjsstsqxhkmh1znxg5g/banking/pnc-covid-19-and-the-rise-of-a-national-champion/"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Net Interest Income",
+      "text": "The spread on commercial and household loans",
+      "kind": "nii"
+    },
+    {
+      "name": "Treasury Management",
+      "text": "Fees for running corporate cash and payments",
+      "kind": "custody"
+    },
+    {
+      "name": "Asset Management",
+      "text": "Fees on institutional and private client assets",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Bill Demchak",
+      "role": "Chairman and chief executive",
+      "since": "2013",
+      "checked": "2026-12-28",
+      "source": "https://www.pnc.com/en/about-pnc/company-profile/leadership-team.html"
+    },
+    {
+      "name": "Rob Reilly",
+      "role": "Finance chief, until March 2027",
+      "since": "2013",
+      "checked": "2026-12-28",
+      "source": "https://finance.yahoo.com/markets/stocks/articles/pnc-announces-chief-financial-officer-212400305.html"
+    },
+    {
+      "name": "Alex Overstrom",
+      "role": "Head of retail banking, next finance chief from March 2027",
+      "checked": "2026-12-28",
+      "source": "https://finance.yahoo.com/markets/stocks/articles/pnc-announces-chief-financial-officer-212400305.html"
+    },
+    {
+      "name": "Mark Wiedman",
+      "role": "President",
+      "since": "2025",
+      "checked": "2026-12-28",
+      "source": "https://investor.pnc.com/news-events/financial-press-releases/detail/703/pnc-elects-mark-wiedman-to-board-of-directors"
+    },
+    {
+      "name": "Vicki Henn",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://www.pnc.com/en/about-pnc/company-profile/leadership-team.html"
+    },
+    {
+      "name": "Deborah Guild",
+      "role": "Head of technology",
+      "checked": "2026-12-28",
+      "source": "https://www.pnc.com/en/about-pnc/company-profile/leadership-team.html"
+    },
+    {
+      "name": "Michael Thomas",
+      "role": "Head of corporate and institutional banking",
+      "checked": "2026-12-28",
+      "source": "https://www.pnc.com/en/about-pnc/company-profile/leadership-team.html"
+    }
+  ],
+  "plans": [
+    {
+      "when": "March 1",
+      "text": "Alex Overstrom Becomes Finance Chief",
+      "outlet": "Banking Dive",
+      "url": "https://www.bankingdive.com/news/pnc-branch-expansion-southeast-cfo-transition-reilly-overstrom/874005/",
+      "until": "2027-03-01"
+    },
+    {
+      "when": "2027",
+      "text": "Opening 60 New Branches a Year Begins",
+      "outlet": "Nasdaq",
+      "url": "https://www.nasdaq.com/articles/will-pnc-financials-expanding-branch-network-fuel-long-term-growth",
+      "until": "2027-12-31"
+    },
+    {
+      "when": "Underway",
+      "text": "$210 Million Fund for 17 Affordable Housing Projects",
+      "outlet": "PNC",
+      "url": "https://pnc.mediaroom.com/2026-12-15-17-Affordable-Housing-Developments-to-Benefit-from-210-Million-Investment",
+      "until": "2027-03-25"
+    }
+  ]
+}

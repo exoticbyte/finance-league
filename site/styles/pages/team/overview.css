@@ -1,0 +1,94 @@
+/* The Overview tab. */
+
+.read {
+  font-size: var(--text-2xl);
+  line-height: 1.55;
+  max-width: 62ch;
+  margin-bottom: 16px;
+}
+
+.yearly-revenue {
+  p {
+    color: var(--ink-soft);
+    font-size: var(--text-md);
+  }
+
+  .display {
+    font-size: clamp(42.6px, 5.3vw, 73px);
+    margin: 4px 0 14px;
+    color: var(--ink);
+  }
+
+  h2 {
+    margin: 0 0 10px;
+    font-size: var(--text-xl);
+    font-weight: 700;
+  }
+}
+
+.conference-section {
+  margin-top: 30px;
+}
+
+.about {
+  margin-top: 32px;
+
+  > p:not(.links) {
+    font-size: var(--text-xl);
+    line-height: 1.55;
+    max-width: 66ch;
+    margin: 0 0 16px;
+  }
+
+  .key-values dd {
+    text-align: right;
+    max-width: 34ch;
+  }
+
+  .key-values {
+    margin-bottom: 18px;
+  }
+
+  .key-values div:last-child {
+    padding-bottom: 12px;
+  }
+}
+
+.what-counts {
+  margin-top: 24px;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface-1);
+
+  .heading {
+    margin: 0 0 12px;
+  }
+
+  dl {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 20px;
+  }
+
+  dt {
+    font-size: var(--text-sm);
+    color: var(--ink-soft);
+    margin-bottom: 3px;
+  }
+
+  dd {
+    font-weight: 650;
+    font-size: var(--text-lg);
+    line-height: 1.3;
+  }
+
+  dd.display {
+    font-size: var(--text-5xl);
+    line-height: 1;
+  }
+
+  .tags {
+    margin: 14px 0 0;
+  }
+}

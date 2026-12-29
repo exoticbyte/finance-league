@@ -1,0 +1,159 @@
+{
+  "color": "#0c5132",
+  "tagline": "Buys into boutique investment firms and lets them run",
+  "summary": "Affiliated Managers Group buys equity stakes in independent investment firms. The firms keep running their own business and AMG receives a share of the results.",
+  "business": "Its share of the fees earned by the investment firms it part-owns.",
+  "website": "https://www.amg.com",
+  "founded": 1993,
+  "origin": "William Nutt",
+  "knownFor": [
+    "The Affiliate Model",
+    "Boutique Managers",
+    "AQR Stake"
+  ],
+  "rival": "invesco",
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1993",
+      "title": "Founded to Buy Stakes in Investment Firms",
+      "text": "William Nutt starts it near Boston for founders of investment firms who want to cash out without giving up control. AMG buys a stake and leaves them to run it.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Affiliated_Managers_Group"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "1997",
+      "title": "Goes Public",
+      "text": "It goes public on the New York Stock Exchange in November 1997.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Affiliated_Managers_Group"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2004",
+      "title": "Invests in AQR",
+      "text": "It buys a stake in Cliff Asness’s quantitative firm, which manages about $12 billion, more than half of it in hedge funds.",
+      "source": {
+        "name": "AMG",
+        "url": "https://www.sec.gov/Archives/edgar/data/1004434/000110465904037480/a04-13875_1ex99d2.htm"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2025",
+      "title": "Expands Into Private Markets",
+      "text": "It commits more than $1 billion in a year to new partners in private markets and hedge fund strategies, including NorthBridge and Verition.",
+      "source": {
+        "name": "AMG",
+        "url": "https://www.sec.gov/Archives/edgar/data/1004434/000162828026007464/amgq42025ex991.htm"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "William Nutt",
+      "role": "Founder",
+      "text": "Founded the firm in Boston in December 1993 with backing from TA Associates.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Affiliated_Managers_Group"
+      }
+    },
+    {
+      "name": "Sean Healey",
+      "role": "Chief Executive, 2005 to 2018",
+      "text": "Stepped down in 2018 after an ALS diagnosis. An ALS research center at Massachusetts General Hospital carries his name.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Affiliated_Managers_Group"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Affiliate Fees",
+      "text": "A contractual share of partner firms’ revenue or earnings",
+      "kind": "affiliate"
+    },
+    {
+      "name": "Performance Fees",
+      "text": "Upside in strong years, mostly from alternatives",
+      "kind": "perf"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jay Horgen",
+      "role": "President and chief executive",
+      "since": "2019",
+      "checked": "2026-12-29",
+      "source": "https://amg.com/about-amg/leadership/"
+    },
+    {
+      "name": "Dava Ritchea",
+      "role": "Finance chief, until January 2027",
+      "since": "2024",
+      "checked": "2026-12-29",
+      "source": "https://amg.com/about-amg/leadership/"
+    },
+    {
+      "name": "Jeffrey Parker",
+      "role": "Next finance chief, from January 2027",
+      "checked": "2026-12-29",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001004434/000119312526502119/d174936dex991.htm"
+    },
+    {
+      "name": "Keitha Kinne",
+      "role": "Head of platform and operations",
+      "checked": "2026-12-29",
+      "source": "https://amg.com/about-amg/leadership/"
+    },
+    {
+      "name": "Ann Imes",
+      "role": "Head of people",
+      "checked": "2026-12-29",
+      "source": "https://amg.com/about-amg/leadership/"
+    },
+    {
+      "name": "Stephen Pruell",
+      "role": "Chief information officer",
+      "checked": "2026-12-29",
+      "source": "https://amg.com/about-amg/leadership/"
+    },
+    {
+      "name": "Kavita Padiyar",
+      "role": "General counsel",
+      "checked": "2026-12-29",
+      "source": "https://amg.com/about-amg/leadership/"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 4",
+      "text": "Jeffrey Parker Becomes Finance Chief",
+      "outlet": "AMG",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001004434/000119312526502119/d174936dex991.htm",
+      "until": "2027-01-04"
+    },
+    {
+      "when": "March 2027",
+      "text": "Former Finance Chief Dava Ritchea Leaves",
+      "outlet": "AMG",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001004434/000119312526502119/d174936dex991.htm",
+      "until": "2027-03-31"
+    },
+    {
+      "when": "First Half of 2027",
+      "text": "Sale of Its EIG Stake for About $217.5 Million",
+      "outlet": "GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420678/0/en/eig-to-be-acquired-by-hrtg.html",
+      "until": "2027-06-30"
+    }
+  ]
+}

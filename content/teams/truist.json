@@ -1,0 +1,210 @@
+{
+  "color": "#4f2d7f",
+  "tagline": "BB&T plus SunTrust",
+  "summary": "Truist is a large regional bank serving the Southeast and Mid-Atlantic. It was formed in 2019 by the merger of BB&T and SunTrust.",
+  "business": "Interest on loans across the Southeast, plus fees from wealth management and investment banking.",
+  "website": "https://www.truist.com",
+  "founded": 1872,
+  "origin": "Alpheus Branch and Thomas Hadley, as Branch and Company",
+  "knownFor": [
+    "BB&T",
+    "SunTrust",
+    "Truist Park"
+  ],
+  "rival": "pnc",
+  "inIndexSince": "1997",
+  "revenueNote": "The September 2026 quarter includes a $1.4 billion loss on bonds sold to rebuild its portfolio. That loss is most of the drop.",
+  "careers": {
+    "jobs": "https://careers.truist.com/us/en/search-results"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1872",
+      "title": "BB&T Founded in North Carolina",
+      "text": "Alpheus Branch and Thomas Jefferson Hadley found a merchant bank, Branch and Hadley, in their hometown of Wilson, North Carolina, serving mostly local farmers. It becomes BB&T.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Truist_Financial"
+      }
+    },
+    {
+      "kind": "founding",
+      "year": "1891",
+      "title": "SunTrust’s Ancestor Founded in Atlanta",
+      "text": "SunTrust’s ancestor opens in Atlanta. In 1919 it helps take Coca-Cola public and is paid partly in stock, which it holds for the better part of a century.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/SunTrust_Banks"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2019",
+      "title": "BB&T and SunTrust Merge",
+      "text": "BB&T and SunTrust combine in the largest U.S. bank merger since the financial crisis, and choose a name neither had used.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_bank_mergers_in_the_United_States"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2024",
+      "title": "Sells Its Insurance Brokerage",
+      "text": "It sells the rest of its insurance brokerage, one of the largest in the country, and uses the money to strengthen the bank.",
+      "source": {
+        "name": "Truist",
+        "url": "https://media.truist.com/2024-05-07-Truist-completes-sale-of-Truist-Insurance-Holdings-and-executes-strategic-balance-sheet-repositioning"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2026",
+      "title": "Mike Lyons Named Chief Executive",
+      "text": "Mike Lyons, previously of Fiserv and PNC, succeeds Bill Rogers as chief executive.",
+      "source": {
+        "name": "Banking Dive",
+        "url": "https://bankingdive.com/news/truist-ceo-lyons-rogers-fiserv/822878/"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "John Allison",
+      "role": "Built BB&T",
+      "text": "BB&T’s chief executive until 2008. He helped bring about its merger with Southern National in 1995.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/BB%26T"
+      }
+    },
+    {
+      "name": "Kelly King",
+      "role": "Led the Merger",
+      "text": "Began his banking career in 1972, led BB&T from 2009 and became Truist’s first chief executive when the merger closed in 2019.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kelly_King"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Net Interest Income",
+      "text": "The spread on home, auto and commercial loans",
+      "kind": "nii"
+    },
+    {
+      "name": "Deposit and Card Fees",
+      "text": "Account charges and interchange",
+      "kind": "interch"
+    },
+    {
+      "name": "Wealth and Investment Banking",
+      "text": "Advisory fees and underwriting",
+      "kind": "underwrite"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mike Lyons",
+      "role": "President and chief executive",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://media.truist.com/executive-management-committee"
+    },
+    {
+      "name": "Mike Maguire",
+      "role": "Finance chief",
+      "checked": "2026-12-27",
+      "source": "https://media.truist.com/executive-management-committee"
+    },
+    {
+      "name": "Steve Boland",
+      "role": "Interim head of people",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://www.bankingdive.com/news/truist-hr-chief-to-exit/886460/"
+    },
+    {
+      "name": "Steve Hagerman",
+      "role": "Head of technology and operations",
+      "checked": "2026-12-27",
+      "source": "https://media.truist.com/executive-management-committee"
+    },
+    {
+      "name": "Shimna Sameer",
+      "role": "Head of consumer banking",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://www.bankingdive.com/news/truist-lyons-wilson-consumer-banking-leadership-shakeup-earnings/833247/"
+    },
+    {
+      "name": "Kristin Lesher",
+      "role": "Head of wholesale banking",
+      "checked": "2026-12-27",
+      "source": "https://media.truist.com/executive-management-committee"
+    },
+    {
+      "name": "Bill Rogers",
+      "role": "Executive chair",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://media.truist.com/2026-06-15-Truist-announces-Michael-P-Lyons-as-incoming-CEO"
+    }
+  ],
+  "moves": [
+    {
+      "date": "2026-12-21",
+      "kind": "out",
+      "name": "Kim Moore-Wright",
+      "role": "Head of people",
+      "detail": "Leaving the bank. Steve Boland, who used to be at Bank of America, fills in for now",
+      "source": "https://www.bankingdive.com/news/truist-hr-chief-to-exit/886460/",
+      "to": "Leaving"
+    },
+    {
+      "date": "2026-06-15",
+      "kind": "in",
+      "name": "Mike Lyons",
+      "role": "Chief executive",
+      "detail": "Came over from Fiserv, where he was chief executive, and started September 1",
+      "source": "https://www.stocktitan.net/articles/ceo-departures-2026-big-companies-list",
+      "from": "fiserv"
+    },
+    {
+      "date": "2026-06-15",
+      "kind": "out",
+      "name": "Bill Rogers",
+      "role": "Chief executive",
+      "detail": "Retired from the top job September 1. He stays as executive chair into 2027",
+      "source": "https://www.stocktitan.net/articles/ceo-departures-2026-big-companies-list",
+      "to": "Now executive chair"
+    }
+  ],
+  "plans": [
+    {
+      "when": "By Year-End",
+      "text": "Closing the $7.7 Billion LightStream Loan Sale to Carlyle",
+      "outlet": "Investing.com",
+      "url": "https://za.investing.com/news/stock-market-news/truist-q3-2026-slides-strategic-reset-drives-146-adjusted-rotce-93CH-4508869",
+      "until": "2026-12-31"
+    },
+    {
+      "when": "January 14",
+      "text": "Only Truist-Approved AI Agents Allowed; None Approved Yet",
+      "outlet": "Truist",
+      "url": "https://www.truist.com/digital-banking/service-agreement-updates",
+      "until": "2027-01-14"
+    },
+    {
+      "when": "End of 2027",
+      "text": "Exit From $7.5 Billion Insurance Lending Business",
+      "outlet": "Banking Dive",
+      "url": "https://www.bankingdive.com/news/truist-bank-cuts-ceo-lyons-strategic-review-afco/876785/",
+      "until": "2027-12-31"
+    }
+  ]
+}

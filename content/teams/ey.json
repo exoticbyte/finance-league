@@ -1,0 +1,194 @@
+{
+  "color": "#ffe600",
+  "tagline": "Called off its own breakup in 2023",
+  "summary": "EY provides audit, tax, consulting and transaction services as one of the Big Four. In 2023 it abandoned a plan to separate its audit and consulting businesses.",
+  "business": "Audit, tax, consulting and deal advice, sold by member firms around the world.",
+  "website": "https://www.ey.com",
+  "founded": 1849,
+  "origin": "Harding & Pullein, with Ernst and Young joining later",
+  "knownFor": [
+    "Entrepreneur of the Year",
+    "Big Four",
+    "Audit"
+  ],
+  "rival": "kpmg",
+  "code": "EY",
+  "annualRevenue": {
+    "revenue": 57000,
+    "growth": 7.0,
+    "yearTo": "June 2026",
+    "source": "https://www.cpapracticeadvisor.com/2026/12/18/kpmg-sees-6-4-increase-in-global-revenue-in-fy-2026/196445/"
+  },
+  "careers": {
+    "jobs": "https://www.ey.com/en_us/careers",
+    "students": "https://www.ey.com/en_us/careers/students-and-entry-level-professionals"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1849",
+      "title": "Harding & Pullein Founded in London",
+      "text": "Its oldest ancestor opens in London. Frederick Whinney joins and gives a later version of the firm his name.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ernst_%26_Young"
+      }
+    },
+    {
+      "kind": "founding",
+      "year": "1903",
+      "title": "Ernst & Ernst Founded in Cleveland",
+      "text": "Brothers Alwin and Theodore Ernst open in Cleveland. Alwin believes accounting can help leaders make better decisions.",
+      "source": {
+        "name": "Statue of Liberty–Ellis Island Foundation",
+        "url": "https://www.statueofliberty.org/?p=99260"
+      }
+    },
+    {
+      "kind": "founding",
+      "year": "1906",
+      "title": "Arthur Young Founded in Chicago",
+      "text": "Arthur Young, a Scot trained in law, founds Arthur Young & Company in Chicago with his brother Stanley.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arthur_Young_%28accountant%29"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1989",
+      "title": "Merges Into Ernst & Young",
+      "text": "The two firms merge. Their founders never met, and died within days of each other in 1948.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Four_accounting_firms"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2023",
+      "title": "Abandons Its Plan to Split",
+      "text": "A plan to split audit from consulting, the biggest shake-up in the profession for decades, collapses when the U.S. partners object.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ernst_%26_Young"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2024",
+      "title": "Janet Truncale Named Global CEO",
+      "text": "She becomes the first woman to lead one of the Big Four worldwide.",
+      "source": {
+        "name": "Fortune",
+        "url": "https://fortune.com/ranking/most-powerful-women/2024/janet-truncale"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Alwin Ernst",
+      "role": "Co-Founder",
+      "text": "Started Ernst & Ernst in Cleveland in 1903 with his brother, Theodore.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ernst_%26_Young"
+      }
+    },
+    {
+      "name": "Arthur Young",
+      "role": "Founder",
+      "text": "A Scottish accountant who set up his firm in Chicago in 1906.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ernst_%26_Young"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Assurance",
+      "text": "Audits and reporting",
+      "kind": "audit"
+    },
+    {
+      "name": "Consulting",
+      "text": "Technology, risk and operations",
+      "kind": "consult"
+    },
+    {
+      "name": "Tax and Strategy",
+      "text": "Compliance, planning and transactions",
+      "kind": "tax"
+    }
+  ],
+  "people": [
+    {
+      "name": "Janet Truncale",
+      "role": "Global chair and chief executive",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://www.ey.com/en_pt/about-us/global-executive"
+    },
+    {
+      "name": "Trent Henry",
+      "role": "Global head of people",
+      "checked": "2026-12-27",
+      "source": "https://www.ey.com/en_pt/about-us/global-executive"
+    },
+    {
+      "name": "Jad Shimaly",
+      "role": "Global managing partner, client service",
+      "checked": "2026-12-27",
+      "source": "https://www.ey.com/en_pt/about-us/global-executive"
+    },
+    {
+      "name": "Raj Sharma",
+      "role": "Global managing partner, growth and innovation",
+      "checked": "2026-12-27",
+      "source": "https://www.ey.com/en_pt/about-us/global-executive"
+    },
+    {
+      "name": "Anthony Caterino",
+      "role": "Global managing partner, business enablement",
+      "checked": "2026-12-27",
+      "source": "https://www.ey.com/en_pt/about-us/global-executive"
+    },
+    {
+      "name": "Julie Boland",
+      "role": "Managing partner, Americas",
+      "checked": "2026-12-27",
+      "source": "https://www.ey.com/en_pt/about-us/global-executive"
+    },
+    {
+      "name": "Harsha Basnayake",
+      "role": "Global managing partner, business administration and risk",
+      "checked": "2026-12-27",
+      "source": "https://www.ey.com/en_pt/about-us/global-executive"
+    }
+  ],
+  "plans": [
+    {
+      "when": "2027",
+      "text": "OneEdge Training Reaches Every Region",
+      "outlet": "PR Newswire",
+      "url": "https://prnewswire.com/in/news-releases/ey-parthenon-announces-oneedge-a-next-generation-ai-powered-platform-connecting-strategy-transactions-and-transformation-to-unlock-new-sources-of-competitive-advantage-for-clients-302973568.html",
+      "until": "2027-05-31"
+    },
+    {
+      "when": "Under Investigation",
+      "text": "UK Regulator Examines Its Shell Audit",
+      "outlet": "Financial Reporting Council",
+      "url": "https://www.frc.org.uk/library/enforcement/enforcement-cases/",
+      "until": "2027-03-26"
+    },
+    {
+      "when": "Under Investigation",
+      "text": "UK Regulator Examines Its Post Office Audits",
+      "outlet": "Financial Reporting Council",
+      "url": "https://www.frc.org.uk/library/enforcement/enforcement-cases/",
+      "until": "2027-03-26"
+    }
+  ]
+}

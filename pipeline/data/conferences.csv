@@ -1,0 +1,13 @@
+conference_id,name,division
+bigbanks,Commercial Banks,Banking and Payments
+banks,Investment Banks,Banking and Payments
+payments,Payments,Banking and Payments
+fintech,Fintech,Banking and Payments
+assets,Asset Managers,Investing
+wealth,Wealth and Brokerage,Investing
+private,Private Equity and Credit,Investing
+hedge,Hedge Funds,Investing
+exchanges,Exchanges and Trading,Markets and Services
+data,Ratings and Research,Markets and Services
+insurance,Insurance,Markets and Services
+accounting,Accounting,Markets and Services

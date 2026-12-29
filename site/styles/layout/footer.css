@@ -1,0 +1,58 @@
+/* The footer. */
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 26px clamp(16px, 3vw, 36px) 34px;
+  color: var(--ink-faint);
+  font-size: var(--text-sm);
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding-block: 20px 22px;
+  display: flex;
+  align-items: center;
+  gap: 8px 28px;
+
+  @media (max-width: 760px) {
+    display: grid;
+    padding-bottom: calc(92px + env(safe-area-inset-bottom));
+  }
+
+  a {
+    color: var(--ink-soft);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 18px;
+
+    @media (max-width: 760px) {
+      flex-wrap: wrap;
+    }
+  }
+}
+
+.footer-row {
+  flex-wrap: wrap;
+  gap: 32px 64px;
+  justify-content: space-between;
+  display: contents;
+}
+
+.footer-brand {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+
+  .display {
+    color: var(--ink);
+    margin: 2px 0 6px;
+    font-size: var(--text-2xl);
+  }
+
+  svg {
+    width: 22px;
+    height: 26px;
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "color": "#1ec677",
+  "tagline": "Early paychecks and no monthly fees",
+  "summary": "Chime offers mobile checking and savings accounts with no monthly fees. Partner banks hold customer deposits.",
+  "business": "A share of the fee merchants pay when members use their Chime cards.",
+  "website": "https://www.chime.com",
+  "founded": 2012,
+  "origin": "Chris Britt and Ryan King",
+  "knownFor": [
+    "SpotMe",
+    "Early Direct Deposit",
+    "No Monthly Fees"
+  ],
+  "rival": "sofi",
+  "careers": {
+    "jobs": "https://careers.chime.com/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "2012",
+      "title": "Founded in San Francisco",
+      "text": "Chris Britt and Ryan King start it in San Francisco for people who pay the most to use a bank: those with the least money in it.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chime_(company)"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2014",
+      "title": "Launches Early Paycheck Access",
+      "text": "The service opens to the public in April. Handing over paychecks early becomes one of the things that drives its growth.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chime_(company)"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2019",
+      "title": "Launches SpotMe Overdraft Coverage",
+      "text": "It starts covering small overdrafts at no charge, on the fee big banks collect billions from.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chime_(company)"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2025",
+      "title": "Goes Public",
+      "text": "It goes public on Nasdaq on June 12, 2025, raising $864 million.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chime_(company)"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Chris Britt",
+      "role": "Co-Founder and Chief Executive",
+      "text": "Was product chief at the prepaid card company Green Dot and held senior jobs at Visa and ComScore.",
+      "source": {
+        "name": "Chime",
+        "url": "https://investors.chime.com/corporate-governance/management-team"
+      }
+    },
+    {
+      "name": "Ryan King",
+      "role": "Co-Founder",
+      "text": "Has overseen the company’s product and technology teams in several roles.",
+      "source": {
+        "name": "Chime",
+        "url": "https://investors.chime.com/corporate-governance/management-team"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Interchange",
+      "text": "A cut of member card spending, paid by merchants",
+      "kind": "interch"
+    },
+    {
+      "name": "Liquidity Products",
+      "text": "Fees on instant advances",
+      "kind": "liquidity"
+    }
+  ],
+  "people": [
+    {
+      "name": "Chris Britt",
+      "role": "Chief executive and co-founder",
+      "checked": "2026-12-27",
+      "source": "https://investors.chime.com/corporate-governance/management-team"
+    },
+    {
+      "name": "Mark Troughton",
+      "role": "President and interim finance chief",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://investors.chime.com/corporate-governance/management-team"
+    },
+    {
+      "name": "Adam Meister",
+      "role": "Next finance chief, from January 20, 2027",
+      "checked": "2026-12-27",
+      "source": "https://www.chime.com/newsroom/chime-appoints-adam-meister-chief-financial-officer/"
+    },
+    {
+      "name": "Janelle Sallenave",
+      "role": "Operations chief",
+      "since": "2025",
+      "checked": "2026-12-27",
+      "source": "https://investors.chime.com/corporate-governance/management-team"
+    },
+    {
+      "name": "Sarah Wagener",
+      "role": "Head of people",
+      "since": "2024",
+      "checked": "2026-12-27",
+      "source": "https://www.chime.com/newsroom/how-chimes-people-team-is-using-ai-to-transform-support-hiring-and-growth/"
+    },
+    {
+      "name": "Jeff Currier",
+      "role": "Head of technology",
+      "checked": "2026-12-27",
+      "source": "https://investors.chime.com/corporate-governance/management-team"
+    },
+    {
+      "name": "Vineet Mehra",
+      "role": "Growth chief",
+      "checked": "2026-12-27",
+      "source": "https://investors.chime.com/corporate-governance/management-team"
+    },
+    {
+      "name": "Ryan King",
+      "role": "Co-founder",
+      "checked": "2026-12-27",
+      "source": "https://investors.chime.com/corporate-governance/management-team"
+    }
+  ],
+  "moves": [
+    {
+      "date": "2026-12-17",
+      "kind": "in",
+      "name": "Adam Meister",
+      "role": "Finance chief",
+      "detail": "Ran finance for Intuit’s consumer business",
+      "source": "https://www.fintechfutures.com/job-cuts-new-hires/chime-names-intuits-adam-meister-as-new-cfo",
+      "starts": "2027-01-20",
+      "from": "Intuit"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 20",
+      "text": "Adam Meister Becomes Finance Chief",
+      "outlet": "Chime",
+      "url": "https://www.chime.com/newsroom/chime-appoints-adam-meister-chief-financial-officer/",
+      "until": "2027-01-20"
+    },
+    {
+      "when": "First Half of 2027",
+      "text": "Closing the $590 Million Stride Bank Purchase",
+      "outlet": "Chime",
+      "url": "https://investors.chime.com/node/8081/pdf",
+      "until": "2027-06-30"
+    }
+  ]
+}

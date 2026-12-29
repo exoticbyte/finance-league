@@ -1,0 +1,179 @@
+{
+  "color": "#3d5afe",
+  "tagline": "Home of QQQ",
+  "summary": "Invesco is a global asset manager best known for QQQ, the fund that tracks the Nasdaq-100 and ranks among the most heavily traded in the world.",
+  "business": "A yearly percentage of the money in its funds and ETFs.",
+  "website": "https://www.invesco.com",
+  "founded": 1978,
+  "origin": "Spun out of a bank in Atlanta",
+  "knownFor": [
+    "QQQ",
+    "PowerShares",
+    "Atlanta"
+  ],
+  "rival": "state-street",
+  "inIndexSince": "2008",
+  "careers": {
+    "jobs": "https://careers.invesco.com/job-search-results/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1978",
+      "title": "Founded in Atlanta",
+      "text": "Charles Brady and a group of colleagues buy the money management arm of Citizens & Southern National Bank.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Invesco"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1997",
+      "title": "Merges With AIM",
+      "text": "A $1.6 billion merger with the Houston fund company makes it a force in mutual funds.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Invesco"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2006",
+      "title": "Acquires PowerShares",
+      "text": "It buys a small maker of exchange-traded funds. The next year PowerShares takes over a fund that tracks the Nasdaq-100. It is now called QQQ.",
+      "isDefining": true,
+      "source": {
+        "name": "PowerShares",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001209466/000104746907000048/a2175424zn-csrs.txt"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2019",
+      "title": "Acquires OppenheimerFunds",
+      "text": "MassMutual hands over its fund business and takes a stake of about 15.7 percent, making it a major shareholder.",
+      "source": {
+        "name": "Invesco",
+        "url": "https://www.sec.gov/Archives/edgar/data/914208/000091420819000260/ex99-105242019.htm"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2025",
+      "title": "Restructures QQQ",
+      "text": "Shareholders approve a new structure that finally lets the firm earn a full profit from its most famous fund.",
+      "source": {
+        "name": "ETF.com",
+        "url": "https://www.etf.com/sections/features/invesco-wins-approval-convert-qqq-standard-etf"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Charles Brady",
+      "role": "Founder",
+      "text": "Launched the firm in Atlanta in 1978 with eight partners and was chairman until he retired in 2005.",
+      "source": {
+        "name": "Institutional Investor",
+        "url": "https://www.institutionalinvestor.com/article/2btfktdtiq6ijmlegfo5c/home/mr-fix-it"
+      }
+    },
+    {
+      "name": "Marty Flanagan",
+      "role": "Chief Executive, 2005 to 2023",
+      "text": "Came from Franklin Templeton’s parent, where he was co-chief executive, and led Invesco until June 2023.",
+      "source": {
+        "name": "Invesco",
+        "url": "https://www.invesco.com/au/en/our-people/marty-flanagan.html"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Management Fees",
+      "text": "Basis points on assets under management",
+      "kind": "aum"
+    },
+    {
+      "name": "ETFs",
+      "text": "QQQ and a deep shelf of index products",
+      "kind": "aum"
+    },
+    {
+      "name": "China Joint Venture",
+      "text": "Its share of Invesco Great Wall",
+      "kind": "jv"
+    }
+  ],
+  "people": [
+    {
+      "name": "Andrew Schlossberg",
+      "role": "President and chief executive",
+      "since": "2023",
+      "checked": "2026-12-28",
+      "source": "https://invesco.com/corporate/en/our-people/andrew-schlossberg.html"
+    },
+    {
+      "name": "Allison Dukes",
+      "role": "Finance chief",
+      "checked": "2026-12-28",
+      "source": "https://invesco.com/corporate/en/about-us/our-leadership.html"
+    },
+    {
+      "name": "Shannon Johnston",
+      "role": "Head of technology and operations",
+      "since": "2024",
+      "checked": "2026-12-28",
+      "source": "https://invesco.com/corporate/en/about-us/our-leadership.html"
+    },
+    {
+      "name": "Alan Smith",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://invesco.com/corporate/en/about-us/our-leadership.html"
+    },
+    {
+      "name": "Stephanie Butcher",
+      "role": "Co-head of investments",
+      "checked": "2026-12-28",
+      "source": "https://invesco.com/corporate/en/about-us/our-leadership.html"
+    },
+    {
+      "name": "Doug Sharp",
+      "role": "Head of the Americas and EMEA",
+      "checked": "2026-12-28",
+      "source": "https://invesco.com/corporate/en/about-us/our-leadership.html"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Argus Research",
+      "url": "https://finance.yahoo.com/research/reports/ARGUS_3591_AnalystReport_1627457070000/"
+    },
+    {
+      "name": "Companies History",
+      "url": "https://www.companieshistory.com/?p=36091"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Invesco"
+    }
+  ],
+  "plans": [
+    {
+      "when": "February 2027",
+      "text": "Votes on Merging Two UK Income Trusts",
+      "outlet": "Trustnet",
+      "url": "https://www.trustnet.com/news/13490173/invesco-and-blackrock-income-trusts-set-to-merge",
+      "until": "2027-02-28"
+    },
+    {
+      "when": "First Quarter of 2027",
+      "text": "Income Trust Combines With BlackRock’s UK Trust",
+      "outlet": "Scottish Financial News",
+      "url": "https://www.scottishfinancialnews.com/articles/blackrock-income-and-growth-investment-trust-to-combine-with-invesco-global-equity-trust",
+      "until": "2027-03-31"
+    }
+  ]
+}

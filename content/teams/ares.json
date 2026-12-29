@@ -1,0 +1,174 @@
+{
+  "color": "#1a7fd4",
+  "tagline": "Started by an Apollo co-founder to back company loans",
+  "summary": "Ares is one of the largest direct lenders to mid-sized companies, providing financing as an alternative to banks. It also invests in real estate and private equity.",
+  "business": "Yearly fees on the money it manages, most of it lent directly to companies.",
+  "website": "https://www.ares.com",
+  "founded": 1997,
+  "origin": "Tony Ressler and partners",
+  "knownFor": [
+    "Direct Lending",
+    "Ares Capital",
+    "Los Angeles"
+  ],
+  "rival": "apollo",
+  "inIndexSince": "2025",
+  "careers": {
+    "jobs": "https://www.ares.com/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1997",
+      "title": "Founded in Los Angeles",
+      "text": "Tony Ressler, a co-founder of Apollo, starts it with colleagues to invest in company loans.",
+      "source": {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/billionaires/profiles/antony-p-ressler/"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2004",
+      "title": "Lists Ares Capital",
+      "text": "It lists a fund that lends to mid-sized companies. When banks pull back after 2008 it becomes the largest of its kind.",
+      "isDefining": true,
+      "source": {
+        "name": "Ares Capital annual report",
+        "url": "https://www.sec.gov/Archives/edgar/data/1287750/000128775020000008/arccq4-201910k.htm"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2014",
+      "title": "Goes Public",
+      "text": "Its shares begin trading in May 2014.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ares_Management"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2025",
+      "title": "Acquires GCP International",
+      "text": "The purchase of a global owner of warehouses and data centers takes its assets past half a trillion dollars.",
+      "source": {
+        "name": "Ares",
+        "url": "https://www.sec.gov/Archives/edgar/data/1176948/000162828025009215/exhibit991blossomclosingpr.htm"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2025",
+      "title": "Joins the S&P 500",
+      "text": "It joins the index in December.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Tony Ressler",
+      "role": "Co-Founder",
+      "text": "Helped start Apollo in 1990 and Ares in 1997. He has been an owner of the Atlanta Hawks since 2015.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tony_Ressler"
+      }
+    },
+    {
+      "name": "Mike Arougheti",
+      "role": "Co-Founder and Chief Executive",
+      "text": "Joined in 2004 from Royal Bank of Canada’s principal finance group, and is a co-owner of the Baltimore Orioles.",
+      "source": {
+        "name": "Ares",
+        "url": "https://www.ares.com/who-we-are/our-people/michael-arougheti"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Management Fees",
+      "text": "A percentage of assets, led by direct lending",
+      "kind": "aum"
+    },
+    {
+      "name": "Performance Income",
+      "text": "Incentive fees when loans pay off",
+      "kind": "perf"
+    },
+    {
+      "name": "Real Assets",
+      "text": "Fees on logistics and other property",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Mike Arougheti",
+      "role": "Chief executive and co-founder",
+      "checked": "2026-12-29",
+      "source": "https://www.ares.com/us/who-we-are/our-people"
+    },
+    {
+      "name": "Jarrod Phillips",
+      "role": "Finance chief",
+      "since": "2021",
+      "checked": "2026-12-29",
+      "source": "https://www.ares.com/us/who-we-are/our-people"
+    },
+    {
+      "name": "Peter Ogilvie",
+      "role": "Operations chief",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://www.ares.com/us/who-we-are/our-people"
+    },
+    {
+      "name": "Jessica Dosen",
+      "role": "Head of people",
+      "checked": "2026-12-29",
+      "source": "https://www.ares.com/us/who-we-are/our-people"
+    },
+    {
+      "name": "Kipp deVeer",
+      "role": "Co-president",
+      "since": "2025",
+      "checked": "2026-12-29",
+      "source": "https://www.ares.com/us/who-we-are/our-people"
+    },
+    {
+      "name": "Blair Jacobson",
+      "role": "Co-president",
+      "since": "2025",
+      "checked": "2026-12-29",
+      "source": "https://www.ares.com/us/who-we-are/our-people"
+    }
+  ],
+  "plans": [
+    {
+      "when": "February 6",
+      "text": "XPLR’s Window to Seek Better Offers Closes",
+      "outlet": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001603145/000110465926140786/tm2632419d1_8k.htm",
+      "until": "2027-02-06"
+    },
+    {
+      "when": "First Half of 2027",
+      "text": "Ares Capital Closes Its $2.6 Billion MidCap Financial Deal",
+      "outlet": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1278752/000119312526432622/d115048d8k.htm",
+      "until": "2027-06-30"
+    },
+    {
+      "when": "Second Quarter of 2027",
+      "text": "Closing the $11-a-Unit XPLR Infrastructure Purchase",
+      "outlet": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "until": "2027-06-30"
+    }
+  ]
+}

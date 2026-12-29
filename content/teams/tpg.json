@@ -1,0 +1,185 @@
+{
+  "color": "#e65c00",
+  "tagline": "Made its name rescuing Continental Airlines",
+  "summary": "TPG invests in private equity, growth companies and impact strategies. Originally Texas Pacific Group, it made its name with the turnaround of Continental Airlines.",
+  "business": "Yearly fees on its funds, plus a share of profits when investments pay off.",
+  "website": "https://www.tpg.com",
+  "founded": 1992,
+  "origin": "David Bonderman and Jim Coulter",
+  "knownFor": [
+    "Continental Airlines",
+    "The Rise Fund",
+    "Growth Investing"
+  ],
+  "rival": "carlyle",
+  "revenueNote": "TPG’s reported revenue swings with performance fees.",
+  "careers": {
+    "jobs": "https://www.tpg.com/careers/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1992",
+      "title": "Founded by David Bonderman and Jim Coulter",
+      "text": "David Bonderman and Jim Coulter leave the Texas billionaire Robert Bass, for whom they had been investing, to work for themselves.",
+      "source": {
+        "name": "Markets Media",
+        "url": "https://www.marketsmedia.com/remembering-david-bonderman"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1993",
+      "title": "Rescues Continental Airlines",
+      "text": "They round up $66 million to take over an airline in its second bankruptcy, and make a ninefold profit when they sell their stake.",
+      "isDefining": true,
+      "source": {
+        "name": "BNN Bloomberg",
+        "url": "https://bnnbloomberg.ca/business/2024/12/11/david-bonderman-buyout-dealmaker-who-co-founded-tpg-dies-at-82"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2008",
+      "title": "Loses $1.35 Billion on Washington Mutual",
+      "text": "TPG leads a $7 billion investment in the bank in April. In September the government takes it over, and TPG loses $1.35 billion.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/TPG_Inc."
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2016",
+      "title": "Launches the Rise Impact Fund",
+      "text": "It launches a fund for investments meant to do social good, with U2’s Bono and Jeff Skoll as partners.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/TPG_Inc."
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2022",
+      "title": "Goes Public",
+      "text": "It goes public on Nasdaq on January 13, 2022, at a value of about $9 billion.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/TPG_Inc."
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2023",
+      "title": "Acquires Angelo Gordon",
+      "text": "It agrees in May to buy the investment firm Angelo Gordon for $2.7 billion in cash and stock.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/TPG_Inc."
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "David Bonderman",
+      "role": "Co-Founder",
+      "text": "The Rolling Stones played at his 60th birthday party in 2002. He co-owned the Seattle Kraken until his death in 2024.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/David_Bonderman"
+      }
+    },
+    {
+      "name": "Jim Coulter",
+      "role": "Co-Founder",
+      "text": "Helped start the firm, first called Texas Pacific Group. He studied at Dartmouth and Stanford.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/James_Coulter_(financier)"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Management Fees",
+      "text": "A percentage of fee-earning assets",
+      "kind": "aum"
+    },
+    {
+      "name": "Carried Interest",
+      "text": "A share of profits on exits",
+      "kind": "carry"
+    },
+    {
+      "name": "Credit",
+      "text": "Fees through Angelo Gordon",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jon Winkelried",
+      "role": "Chief executive",
+      "since": "2021",
+      "checked": "2026-12-27",
+      "source": "https://www.tpg.com/our-leadership/"
+    },
+    {
+      "name": "Axel André",
+      "role": "Finance chief",
+      "since": "2026",
+      "checked": "2026-12-27",
+      "source": "https://www.tpg.com/our-leadership/"
+    },
+    {
+      "name": "Anilu Vazquez-Ubarri",
+      "role": "Operations chief",
+      "since": "2023",
+      "checked": "2026-12-27",
+      "source": "https://www.tpg.com/our-leadership/"
+    },
+    {
+      "name": "Anna Edwin",
+      "role": "Global head of people",
+      "since": "2023",
+      "checked": "2026-12-27",
+      "source": "https://www.tpg.com/news-and-insights/people-perspectives-building-culture-talent-for-the-long-term"
+    },
+    {
+      "name": "Jim Coulter",
+      "role": "Executive chairman and co-founder",
+      "since": "2021",
+      "checked": "2026-12-27",
+      "source": "https://www.tpg.com/our-leadership/"
+    },
+    {
+      "name": "Jennifer Chu",
+      "role": "Chief legal officer",
+      "checked": "2026-12-27",
+      "source": "https://www.tpg.com/our-leadership/"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Q1 2027",
+      "text": "Closing the ParetoHealth Majority Stake Purchase",
+      "outlet": "Latham & Watkins",
+      "url": "https://www.lw.com/en/news/2026/12/latham-watkins-advises-on-financing-in-connection-with-tpg-cpp-investments-acquisition-paretohealth",
+      "until": "2027-04-30"
+    },
+    {
+      "when": "First Half of 2027",
+      "text": "Closing the $6 Billion BILL Purchase With Corpay",
+      "outlet": "BILL",
+      "url": "https://investor.bill.com/news/news-details/2026/BILL-Agrees-to-be-Acquired-by-TPG-in-Partnership-with-Corpay/default.aspx",
+      "until": "2027-06-30"
+    },
+    {
+      "when": "2027",
+      "text": "Possible Listing for Its Malaysian Hospitals",
+      "outlet": "Private Equity Wire",
+      "url": "https://privateequitywire.com/news/ihh-abandons-pursuit-of-tpgs-7bn-malaysian-hospital-business",
+      "until": "2027-05-31"
+    }
+  ]
+}

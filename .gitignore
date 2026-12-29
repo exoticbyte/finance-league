@@ -1,0 +1,13 @@
+# Installed by npm install
+node_modules/
+
+# Made by npm run data and npm run build
+build/
+dist/
+
+# Left behind by tests
+test-results/
+__pycache__/
+.ruff_cache/
+
+.DS_Store

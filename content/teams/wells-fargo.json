@@ -1,0 +1,193 @@
+{
+  "color": "#d71e28",
+  "tagline": "Ran the stagecoaches after the Gold Rush",
+  "summary": "Wells Fargo is one of the largest U.S. banks, with major businesses in consumer, home and commercial lending. It was founded during the Gold Rush.",
+  "business": "Interest on home, car and business loans, plus fees from cards and wealth management.",
+  "website": "https://www.wellsfargo.com",
+  "founded": 1852,
+  "origin": "Henry Wells and William Fargo",
+  "knownFor": [
+    "The Stagecoach",
+    "Gold Rush Roots",
+    "Home and Business Lending"
+  ],
+  "rival": "bank-of-america",
+  "inIndexSince": "1976",
+  "careers": {
+    "jobs": "https://www.wellsfargojobs.com/en/",
+    "students": "https://www.wellsfargojobs.com/en/early-careers/"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1852",
+      "title": "Founded in the Gold Rush",
+      "text": "Henry Wells and William Fargo, two founders of American Express, form Wells Fargo to bring express and banking services to California. It ships gold and carries mail and supplies.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wells_Fargo"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1866",
+      "title": "Takes Over the Overland Stagecoach Lines",
+      "text": "Wells Fargo takes over most of the long-distance stagecoach lines in the western United States. Its hold on the business lasts until the transcontinental railroad is finished in 1869.",
+      "source": {
+        "name": "Wells Fargo",
+        "url": "https://history.wf.com/?p=1395"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1998",
+      "title": "Acquired by Norwest",
+      "text": "Minneapolis-based Norwest buys Wells Fargo, keeps the famous name and moves to San Francisco.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_bank_mergers_in_the_United_States"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2008",
+      "title": "Acquires Wachovia",
+      "text": "It outbids Citigroup for a collapsing Wachovia and becomes a coast-to-coast bank in a single deal.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_bank_mergers_in_the_United_States"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2016",
+      "title": "Fake Accounts Scandal",
+      "text": "Employees under heavy sales quotas had opened millions of accounts customers never asked for. The chief executive leaves, and in 2018 the Federal Reserve caps how large the bank can grow.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wells_Fargo"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2025",
+      "title": "Growth Cap Lifted",
+      "text": "After seven years the Federal Reserve lifts its limit on growth.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wells_Fargo"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Henry Wells",
+      "role": "Co-Founder",
+      "text": "Also co-founded American Express, and later a women’s college in New York.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Henry_Wells"
+      }
+    },
+    {
+      "name": "William Fargo",
+      "role": "Co-Founder",
+      "text": "Ran American Express for years and served as mayor of Buffalo.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/William_Fargo"
+      }
+    },
+    {
+      "name": "Charlie Scharf",
+      "role": "Chief Executive Since 2019",
+      "text": "A former head of Visa, hired in 2019 from Bank of New York Mellon, where he was chief executive.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charles_Scharf"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Net Interest Income",
+      "text": "The spread on home, auto, card and commercial loans",
+      "kind": "nii"
+    },
+    {
+      "name": "Deposit and Card Fees",
+      "text": "Account charges, interchange and wires",
+      "kind": "interch"
+    },
+    {
+      "name": "Wealth and Markets",
+      "text": "Advisory fees, trading and underwriting",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Charlie Scharf",
+      "role": "Chairman and chief executive",
+      "since": "2019",
+      "checked": "2026-12-28",
+      "source": "https://www.wellsfargo.com/about/corporate/governance/"
+    },
+    {
+      "name": "Mike Santomassimo",
+      "role": "Finance chief",
+      "since": "2020",
+      "checked": "2026-12-28",
+      "source": "https://www.wellsfargo.com/about/corporate/governance/santomassimo/"
+    },
+    {
+      "name": "Scott Powell",
+      "role": "Operations chief, becoming risk chief in January 2027",
+      "since": "2019",
+      "checked": "2026-12-28",
+      "source": "https://americanbanker.com/news/latest-leadership-shuffle-shows-wells-fargo-is-in-new-phase"
+    },
+    {
+      "name": "Bei Ling",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://www.wellsfargo.com/about/corporate/governance/"
+    },
+    {
+      "name": "Bridget Engle",
+      "role": "Head of technology",
+      "checked": "2026-12-28",
+      "source": "https://www.wellsfargo.com/about/corporate/governance/"
+    },
+    {
+      "name": "Kleber Santos",
+      "role": "Chief executive, consumer banking and lending",
+      "checked": "2026-12-28",
+      "source": "https://www.wellsfargo.com/about/corporate/governance/"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 2027",
+      "text": "Scott Powell Becomes Chief Risk Officer",
+      "outlet": "American Banker",
+      "url": "https://americanbanker.com/news/latest-leadership-shuffle-shows-wells-fargo-is-in-new-phase",
+      "until": "2027-01-31"
+    },
+    {
+      "when": "Early 2027",
+      "text": "JPMorgan’s Allison Beer Joins as Operations Chief, Reports Say",
+      "outlet": "American Banker",
+      "url": "https://www.americanbanker.com/external-article/wells-fargo-poaches-jpmorgan-s-credit-card-boss-as-new-coo",
+      "until": "2027-04-30"
+    },
+    {
+      "when": "First Half of 2027",
+      "text": "Joint Dollar Stablecoin Expected to Launch",
+      "outlet": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/wells-fargo-eyes-stablecoin-launch-131800446.html",
+      "until": "2027-06-30"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "color": "#ff4c00",
+  "tagline": "Takes the order, runs the card, pays the kitchen",
+  "summary": "Toast provides point-of-sale, payment, payroll and lending products for restaurants.",
+  "business": "A cut of the card payments restaurants take, plus software subscriptions.",
+  "website": "https://www.toasttab.com",
+  "founded": 2012,
+  "origin": "Aman Narang, Steve Fredette and Jonathan Grimm",
+  "knownFor": [
+    "Handheld Ordering",
+    "Restaurant Payroll",
+    "Boston"
+  ],
+  "rival": "block",
+  "careers": {
+    "jobs": "https://careers.toasttab.com/jobs/search"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "2012",
+      "title": "Founded in Cambridge",
+      "text": "Aman Narang, Steve Fredette and Jonathan Grimm, colleagues at a Boston software company, build an app for paying a restaurant tab by phone.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Toast,_Inc."
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2013",
+      "title": "Launches Its Restaurant System",
+      "text": "The founders keep running into the outdated register software many restaurants use. They set their first app aside and launch a better register.",
+      "source": {
+        "name": "MIT News",
+        "url": "https://news.mit.edu/2019/toast-restaurants-0310"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2020",
+      "title": "Cuts Half Its Staff in the Pandemic",
+      "text": "The pandemic shuts restaurants, and Toast lets go of half its staff in April.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Toast,_Inc."
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2021",
+      "title": "Goes Public",
+      "text": "It goes public on the New York Stock Exchange on September 22, 2021. Shares are first offered at $40, and the company is worth roughly $20 billion.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Toast,_Inc."
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2024",
+      "title": "Aman Narang Named Chief Executive",
+      "text": "Narang becomes chief executive.",
+      "source": {
+        "name": "Toast",
+        "url": "https://pos.toasttab.com/news/toast-announces-leadership-transition"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Aman Narang",
+      "role": "Co-Founder and Chief Executive",
+      "text": "Helped start the company in his basement in 2011 and became chief executive in January 2024.",
+      "source": {
+        "name": "Toast",
+        "url": "https://pos.toasttab.com/news/toast-announces-leadership-transition"
+      }
+    },
+    {
+      "name": "Chris Comparato",
+      "role": "Chief Executive, 2015 to 2023",
+      "text": "Joined in 2015 and led the company until co-founder Aman Narang took over in January 2024.",
+      "source": {
+        "name": "Toast",
+        "url": "https://pos.toasttab.com/news/toast-announces-leadership-transition"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Payments",
+      "text": "Net take on restaurant card volume",
+      "kind": "takerate"
+    },
+    {
+      "name": "Subscriptions",
+      "text": "Monthly software fees by location",
+      "kind": "software"
+    },
+    {
+      "name": "Toast Capital",
+      "text": "Fees on restaurant loans",
+      "kind": "origination"
+    }
+  ],
+  "people": [
+    {
+      "name": "Aman Narang",
+      "role": "Chief executive and co-founder",
+      "since": "2024",
+      "checked": "2026-12-29",
+      "source": "https://pos.toasttab.com/leadership/aman-narang"
+    },
+    {
+      "name": "Elena Gomez",
+      "role": "President and finance chief, until December 31, 2026",
+      "since": "2021",
+      "checked": "2026-12-29",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001650164/000165016426000214/tost-20261028.htm"
+    },
+    {
+      "name": "Michael Senno",
+      "role": "Next finance chief, from January 2027",
+      "checked": "2026-12-29",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001650164/000165016426000214/tost-20260930xexhibit991.htm"
+    },
+    {
+      "name": "Pete Sauerborn",
+      "role": "Operations chief",
+      "since": "2025",
+      "checked": "2026-12-29",
+      "source": "https://pos.toasttab.com/leadership/pete-sauerborn"
+    },
+    {
+      "name": "Mike Gutner",
+      "role": "Head of people",
+      "since": "2024",
+      "checked": "2026-12-29",
+      "source": "https://pos.toasttab.com/leadership/mike-gutner"
+    },
+    {
+      "name": "Mike Miller",
+      "role": "Product chief, and operations chief of international",
+      "checked": "2026-12-29",
+      "source": "https://pos.toasttab.com/leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 1",
+      "text": "Michael Senno Becomes Finance Chief",
+      "outlet": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1650164/000165016426000214/tost-20260930xexhibit991.htm",
+      "until": "2027-01-01"
+    },
+    {
+      "when": "February",
+      "text": "Full Forecast for 2027 Due With Quarterly Results",
+      "outlet": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/toast-tost-said-q3-earnings-111402530.html",
+      "until": "2027-02-28"
+    },
+    {
+      "when": "2027",
+      "text": "Court Fight Over the FTC’s Pricing Lawsuit",
+      "outlet": "Toast",
+      "url": "https://pos.toasttab.com/news/toast-responds-ftc-lawsuit",
+      "until": "2027-03-27"
+    }
+  ]
+}

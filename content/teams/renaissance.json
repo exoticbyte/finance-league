@@ -1,0 +1,157 @@
+{
+  "color": "#6b1d1d",
+  "tagline": "Its Medallion fund is open to employees only",
+  "summary": "Renaissance Technologies is a quantitative investment firm. Its Medallion fund, open only to employees, has one of the strongest long-term records in the industry.",
+  "business": "Fees and a share of profits from trading run by mathematical models.",
+  "website": "https://www.rentec.com",
+  "founded": 1982,
+  "origin": "Jim Simons",
+  "knownFor": [
+    "The Medallion Fund",
+    "Scientists Over Traders",
+    "East Setauket"
+  ],
+  "rival": "de-shaw",
+  "code": "RENA",
+  "careers": {
+    "jobs": "https://www.rentec.com/Careers.action?jobs=true"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1982",
+      "title": "Founded by Mathematician Jim Simons",
+      "text": "Jim Simons, who had broken codes during the Cold War and won a top prize in geometry, leaves mathematics to trade currencies.",
+      "source": {
+        "name": "Money Crashers",
+        "url": "https://www.moneycrashers.com/largest-hedge-fund-firms/"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1988",
+      "title": "Launches the Medallion Fund",
+      "text": "He names a fund for the medals he and a colleague had won, and hands the decisions to a computer.",
+      "isDefining": true,
+      "source": {
+        "name": "Money Crashers",
+        "url": "https://www.moneycrashers.com/largest-hedge-fund-firms/"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "1993",
+      "title": "Closes Medallion to New Investors",
+      "text": "The fund stops taking new money. In time it is open only to people who work there. Over three decades it averages about 66 percent a year before fees.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Renaissance_Technologies"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2010",
+      "title": "Peter Brown and Bob Mercer Take Over",
+      "text": "Peter Brown and Bob Mercer, who had taught computers to recognize speech, take over.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peter_Fitzhugh_Brown"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2024",
+      "title": "Jim Simons Dies at 86",
+      "text": "He had given away billions, much of it to basic science.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jim_Simons"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Jim Simons",
+      "role": "Founder",
+      "text": "Chaired the mathematics department at Stony Brook for a decade, and hired specialists from outside finance.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Renaissance_Technologies"
+      }
+    },
+    {
+      "name": "Peter Brown",
+      "role": "Co-Chief Executive",
+      "text": "Joined in 1993 after almost a decade at IBM, where he worked on speech recognition software. He now shares the top job with David Lippe.",
+      "source": {
+        "name": "InvestmentNews",
+        "url": "https://www.investmentnews.com/companies/renaissance-technologies/264910"
+      }
+    },
+    {
+      "name": "Elwyn Berlekamp",
+      "role": "Rebuilt Medallion",
+      "text": "A Berkeley professor who led a six-month overhaul of the fund’s trading system in 1989, then sold his share to Simons in 1990.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Renaissance_Technologies"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Performance Fees",
+      "text": "A share of returns",
+      "kind": "perf"
+    },
+    {
+      "name": "Management Fees",
+      "text": "On the funds open to outside money",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Peter Brown",
+      "role": "Chairman and co-chief executive",
+      "since": "2010",
+      "checked": "2026-12-29",
+      "source": "https://www.investmentnews.com/companies/renaissance-technologies/264910"
+    },
+    {
+      "name": "David Lippe",
+      "role": "Co-chief executive",
+      "since": "2024",
+      "checked": "2026-12-29",
+      "source": "https://marketsgroup.org/news/Renaissance-Technologies-Names-David-Lippe-as-Co-CEO"
+    },
+    {
+      "name": "Brian Felczak",
+      "role": "Finance chief",
+      "since": "2022",
+      "checked": "2026-12-29",
+      "source": "https://www.hedgethink.com/top-hedge-funds/renaissance-technologies/"
+    },
+    {
+      "name": "Anne Small",
+      "role": "General counsel",
+      "since": "2020",
+      "checked": "2026-12-29",
+      "source": "https://www.hedgethink.com/top-hedge-funds/renaissance-technologies/"
+    },
+    {
+      "name": "Edward Hubner",
+      "role": "Head of risk control",
+      "since": "2020",
+      "checked": "2026-12-29",
+      "source": "https://www.hedgethink.com/top-hedge-funds/renaissance-technologies/"
+    },
+    {
+      "name": "James Mammen",
+      "role": "Head of institutional funds",
+      "since": "2024",
+      "checked": "2026-12-29",
+      "source": "https://marketsgroup.org/news/Renaissance-Technologies-Names-David-Lippe-as-Co-CEO"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "color": "#ff6600",
+  "tagline": "Clover at the counter, bank systems behind it",
+  "summary": "Fiserv provides core processing technology to banks and credit unions, and payment systems to merchants through Clover.",
+  "business": "Processing card payments for merchants, including Clover, and running software for banks.",
+  "website": "https://www.fiserv.com",
+  "founded": 1984,
+  "origin": "George Dalton and Leslie Muma",
+  "knownFor": [
+    "Clover",
+    "Core Banking",
+    "Fiserv Forum"
+  ],
+  "rival": "fis",
+  "inIndexSince": "2001",
+  "careers": {
+    "jobs": "https://careers.fiserv.com/us/en"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1984",
+      "title": "Founded From Two Data Processors",
+      "text": "George Dalton of Milwaukee and Leslie Muma of Tampa combine their data processing companies, which serve small banks and savings institutions.",
+      "source": {
+        "name": "Fiserv",
+        "url": "https://fiserv.gcs-web.com/static-files/bd94e6d5-2eb4-4d36-8eb1-3dc76fd39d69"
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "1986",
+      "title": "Goes Public",
+      "text": "The offering pays for a long run of purchases. By the end of the 1990s it has bought more than 70 companies.",
+      "source": {
+        "name": "FundingUniverse",
+        "url": "https://www.fundinguniverse.com/company-histories/fiserv-inc-history"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2019",
+      "title": "Acquires First Data and Clover",
+      "text": "The $22 billion deal brings Clover, the checkout system used by small and medium-sized businesses.",
+      "isDefining": true,
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/883980/000119312519010302/d680169dex992.htm"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2025",
+      "title": "Shares Fall Over 40% in One Day",
+      "text": "It cuts its forecast in October, and the stock loses more than 40 percent in a day, the worst in its history.",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://www.aol.com/articles/fiserv-stock-plunges-ceo-launches-160116360.html"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2026",
+      "title": "Takis Georgakopoulos Named Chief Executive",
+      "text": "The former head of payments at JPMorgan becomes chief executive.",
+      "source": {
+        "name": "Fiserv",
+        "url": "https://investors.fiserv.com/node/52666/pdf"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "George Dalton",
+      "role": "Co-Founder",
+      "text": "Merged his data processing company with Leslie Muma’s in 1984 and led the combined company until 1999.",
+      "source": {
+        "name": "FundingUniverse",
+        "url": "https://www.fundinguniverse.com/company-histories/fiserv-inc-history/"
+      }
+    },
+    {
+      "name": "Leslie Muma",
+      "role": "Co-Founder",
+      "text": "President of the company from its start in 1984. He succeeded George Dalton as chief executive in March 1999.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000798354/000095013199001925/0000950131-99-001925.txt/seq-5"
+      }
+    },
+    {
+      "name": "Frank Bisignano",
+      "role": "Chief Executive, 2020 to 2025",
+      "text": "Brought First Data into the deal, then left to run the Social Security Administration.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Frank_Bisignano"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Merchant Solutions",
+      "text": "Payment processing and Clover subscriptions",
+      "kind": "takerate"
+    },
+    {
+      "name": "Financial Solutions",
+      "text": "Core account software for banks and credit unions",
+      "kind": "contract"
+    },
+    {
+      "name": "Card Issuing",
+      "text": "Debit and credit processing",
+      "kind": "processing"
+    }
+  ],
+  "people": [
+    {
+      "name": "Takis Georgakopoulos",
+      "role": "Chief executive",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://investors.fiserv.com/node/52666/pdf"
+    },
+    {
+      "name": "Paul Todd",
+      "role": "Finance chief",
+      "since": "2025",
+      "checked": "2026-12-28",
+      "source": "https://investors.fiserv.com/node/51056/pdf"
+    },
+    {
+      "name": "Jennifer Manchester",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://www.fiserv.com/en/about-fiserv/executive-leadership/"
+    },
+    {
+      "name": "David Thompson",
+      "role": "Head of technology",
+      "checked": "2026-12-28",
+      "source": "https://www.fiserv.com/en/about-fiserv/executive-leadership/"
+    },
+    {
+      "name": "Andrew Gelb",
+      "role": "Co-head of financial solutions",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000798354/000119312526297448/d110419d8k.htm"
+    },
+    {
+      "name": "Srini Krish",
+      "role": "Co-head of financial solutions",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000798354/000119312526297448/d110419d8k.htm"
+    }
+  ],
+  "moves": [
+    {
+      "date": "2026-06-15",
+      "kind": "out",
+      "name": "Mike Lyons",
+      "role": "Chief executive",
+      "detail": "Left to run Truist",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000798354/000119312526270336/d153349dex991.htm",
+      "to": "truist"
+    },
+    {
+      "date": "2026-06-15",
+      "kind": "up",
+      "name": "Takis Georgakopoulos",
+      "role": "Chief executive",
+      "detail": "Promoted from within. He ran payments at JPMorgan before joining in 2024",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000798354/000119312526270336/d153349dex991.htm"
+    }
+  ],
+  "plans": [
+    {
+      "when": "Early 2027",
+      "text": "Release Timing for Its Quantum Security Service",
+      "outlet": "Digital Transactions",
+      "url": "https://www.digitaltransactions.net/processing-giant-fiserv-readies-for-the-post-quantum-age/",
+      "until": "2027-04-30"
+    },
+    {
+      "when": "2027",
+      "text": "Clover Credit Card on the American Express Network",
+      "outlet": "Business Wire",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-16-american-express-and-fiserv-expand-global-strategic-partnership-to-bring-increased-value-and-payments-capabilities-to-businesses",
+      "until": "2027-12-31"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Fiserv",
+      "url": "https://investors.fiserv.com/newsroom/detail/2662/terms-of-use.html"
+    },
+    {
+      "name": "Fiserv leadership",
+      "url": "https://investors.fiserv.com/node/52666/pdf"
+    }
+  ]
+}

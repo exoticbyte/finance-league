@@ -1,0 +1,174 @@
+{
+  "color": "#2347c8",
+  "tagline": "Owl Rock and Dyal, merged in 2021",
+  "summary": "Blue Owl invests in private credit, minority stakes in fund managers, and real estate. It was formed by the merger of Owl Rock and Dyal Capital.",
+  "business": "Yearly fees on long-lasting funds that lend, own property and buy stakes in other managers.",
+  "website": "https://www.blueowl.com",
+  "founded": 2021,
+  "origin": "Doug Ostrover, Marc Lipschultz and Michael Rees",
+  "knownFor": [
+    "Direct Lending",
+    "Stakes in Fund Managers",
+    "Data Centers"
+  ],
+  "rival": "ares",
+  "careers": {
+    "jobs": "https://www.blueowl.com/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "2016",
+      "title": "Owl Rock Founded",
+      "text": "Doug Ostrover, Marc Lipschultz and Craig Packer leave Blackstone, KKR and Goldman Sachs to lend to private companies.",
+      "source": {
+        "name": "Bloomberg",
+        "url": "https://www.bloombergquint.com/business/wall-street-s-very-own-unicorn-emerges-in-private-credit-frenzy"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2021",
+      "title": "Merges With Dyal and Goes Public",
+      "text": "Owl Rock joins Dyal, which buys stakes in other investment managers, and lists the result as Blue Owl. By the end of the year it adds the property firm Oak Street.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blue_Owl_Capital"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2025",
+      "title": "Enters Data Centers",
+      "text": "The purchase of IPI Partners takes it into the buildings behind artificial intelligence, and into some of the largest projects in the country.",
+      "source": {
+        "name": "Data Center Frontier",
+        "url": "https://www.datacenterfrontier.com/site-selection/article/55262957/blue-owl-swoops-in-as-major-backer-of-new-high-profile-sustainable-us-data-center-construction"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2025",
+      "title": "Drops a Fund Merger After Investor Pushback",
+      "text": "It drops a plan to merge two of its lending funds after investors object, and becomes a test case for private credit.",
+      "source": {
+        "name": "Semafor",
+        "url": "https://www.semafor.com/article/11/20/2025/blue-owls-nixed-fund-merger-shows-the-risks-for-managers-chasing-retail-money"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Doug Ostrover",
+      "role": "Co-Founder and Co-Chief Executive",
+      "text": "The O in GSO, the credit firm he helped start in 2005, which became part of Blackstone.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GSO_Capital_Partners"
+      }
+    },
+    {
+      "name": "Marc Lipschultz",
+      "role": "Co-Founder and Co-Chief Executive",
+      "text": "Spent two decades at KKR.",
+      "source": {
+        "name": "SEC filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/1655888/000165588824000008/obdc-20231231.htm"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Management Fees",
+      "text": "Mostly permanent capital, so revenue holds steady",
+      "kind": "aum"
+    },
+    {
+      "name": "Direct Lending",
+      "text": "Fees on loans to private companies",
+      "kind": "aum"
+    },
+    {
+      "name": "Real Assets",
+      "text": "Net lease and data center funds",
+      "kind": "aum"
+    }
+  ],
+  "people": [
+    {
+      "name": "Doug Ostrover",
+      "role": "Chairman, co-chief executive and co-founder",
+      "since": "2021",
+      "checked": "2026-12-28",
+      "source": "https://www.sec.gov/Archives/edgar/data/1823945/000182394526000017/owl-20260417.htm"
+    },
+    {
+      "name": "Marc Lipschultz",
+      "role": "Co-chief executive and co-founder",
+      "since": "2021",
+      "checked": "2026-12-28",
+      "source": "https://www.sec.gov/Archives/edgar/data/1823945/000182394526000017/owl-20260417.htm"
+    },
+    {
+      "name": "Alan Kirshenbaum",
+      "role": "Finance chief",
+      "since": "2021",
+      "checked": "2026-12-28",
+      "source": "https://www.sec.gov/Archives/edgar/data/1823945/000182394526000017/owl-20260417.htm"
+    },
+    {
+      "name": "Andrew Polland",
+      "role": "Operations chief",
+      "checked": "2026-12-28",
+      "source": "https://www.blueowl.com/our-team/andrew-polland"
+    },
+    {
+      "name": "Craig Packer",
+      "role": "Co-president",
+      "checked": "2026-12-28",
+      "source": "https://www.blueowl.com/our-team"
+    },
+    {
+      "name": "Michael Rees",
+      "role": "Co-president",
+      "checked": "2026-12-28",
+      "source": "https://www.blueowl.com/our-team"
+    },
+    {
+      "name": "Marc Zahr",
+      "role": "Co-president",
+      "checked": "2026-12-28",
+      "source": "https://www.blueowl.com/our-team"
+    },
+    {
+      "name": "Tracy Poulter Hart",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://www.blueowl.com/our-team?page=38"
+    }
+  ],
+  "plans": [
+    {
+      "when": "December 31",
+      "text": "Credit Income Fund’s 5% Share Buyback Offer Ends",
+      "outlet": "SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1812554/000162828026075980/exhibit99a1b-ocicschedulet.htm",
+      "until": "2026-12-31"
+    },
+    {
+      "when": "First Half of 2027",
+      "text": "First Closing of Its Credit Secondaries Fund",
+      "outlet": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/blue-owl-owl-q3-2026-204359759.html",
+      "until": "2027-06-30"
+    },
+    {
+      "when": "2027",
+      "text": "Raising a Second European Net Lease Fund",
+      "outlet": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/blue-owl-owl-q3-2026-204359759.html",
+      "until": "2027-12-31"
+    }
+  ]
+}

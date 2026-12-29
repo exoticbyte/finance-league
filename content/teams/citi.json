@@ -1,0 +1,192 @@
+{
+  "color": "#0a8bd6",
+  "tagline": "First U.S. national bank with a branch abroad",
+  "summary": "Citi is the most international of the large U.S. banks. Its services business moves money across borders for multinational companies and governments.",
+  "business": "Moving and holding cash for multinational companies, trading, and interest on credit cards.",
+  "website": "https://www.citigroup.com",
+  "founded": 1812,
+  "origin": "A group of New York merchants, as the City Bank of New York",
+  "knownFor": [
+    "Global Payments Network",
+    "Citi Red Arc",
+    "Banking Governments"
+  ],
+  "rival": "jpmorgan",
+  "inIndexSince": "1988",
+  "careers": {
+    "jobs": "https://jobs.citi.com/",
+    "students": "https://jobs.citi.com/early-careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1812",
+      "title": "Founded as City Bank of New York",
+      "text": "New York merchants open it two days before the War of 1812 begins. It will help pay for that war.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Citigroup"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1914",
+      "title": "Opens the First Foreign Branch of a U.S. National Bank",
+      "text": "It opens a branch in Buenos Aires, the first foreign branch of any U.S. national bank, and starts building the network that still sets it apart.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Citigroup"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1977",
+      "title": "Rolls Out Cash Machines Across New York",
+      "text": "Citibank puts cash machines across New York at a time when banks close at three. When a blizzard shuts the city the next winter, the machines keep working.",
+      "isDefining": true,
+      "source": {
+        "name": "PYMNTS",
+        "url": "https://www.pymnts.com/in-depth/2015/why-atms-love-blizzards/"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1998",
+      "title": "Merges With Travelers",
+      "text": "Citicorp and Travelers Group agree to the biggest merger the financial industry has seen. The law forbids it. A year later Congress changes the law.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Citigroup"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2008",
+      "title": "Receives a Government Rescue",
+      "text": "Mortgage losses nearly sink it. The government puts in $45 billion and ends up owning about a third of it, and Citi spends the next decade shrinking.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Citigroup"
+      }
+    },
+    {
+      "kind": "leader",
+      "year": "2021",
+      "title": "Jane Fraser Named Chief Executive",
+      "text": "She becomes the first woman to lead one of the four largest U.S. banks and starts selling consumer businesses overseas to focus on corporate clients.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Citigroup"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Walter Wriston",
+      "role": "Ran It 1967 to 1984",
+      "text": "Introduced cash machines and pushed into credit cards harder than any other bank of the time.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Walter_Wriston"
+      }
+    },
+    {
+      "name": "Sandy Weill",
+      "role": "Built Citigroup",
+      "text": "Built Travelers Group by buying brokers and insurers, merged it with Citicorp in 1998 and ran the combined company until 2003.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sanford_I._Weill"
+      }
+    },
+    {
+      "name": "Jane Fraser",
+      "role": "Chair and Chief Executive",
+      "text": "A former McKinsey partner who ran the bank’s Latin America business.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jane_Fraser_(executive)"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Services",
+      "text": "Treasury, trade finance and custody for multinationals",
+      "kind": "custody"
+    },
+    {
+      "name": "Markets",
+      "text": "Rates, currencies and equities trading",
+      "kind": "trading"
+    },
+    {
+      "name": "U.S. Cards",
+      "text": "Interest and fees on branded and retail cards",
+      "kind": "cardint"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jane Fraser",
+      "role": "Chair and chief executive",
+      "since": "2021",
+      "checked": "2026-12-29",
+      "source": "https://www.citigroup.com/global/about-us/leadership"
+    },
+    {
+      "name": "Gonzalo Luchetti",
+      "role": "Finance chief",
+      "since": "2026",
+      "checked": "2026-12-29",
+      "source": "https://www.citigroup.com/global/about-us/leadership/gonzalo-luchetti"
+    },
+    {
+      "name": "Anand Selvakesari",
+      "role": "Operations chief",
+      "checked": "2026-12-29",
+      "source": "https://www.citigroup.com/global/about-us/leadership"
+    },
+    {
+      "name": "Sara Wechter",
+      "role": "Head of people",
+      "checked": "2026-12-29",
+      "source": "https://www.citigroup.com/global/about-us/leadership"
+    },
+    {
+      "name": "Tim Ryan",
+      "role": "Head of technology and business enablement",
+      "checked": "2026-12-29",
+      "source": "https://www.citigroup.com/global/about-us/leadership"
+    },
+    {
+      "name": "Vis Raghavan",
+      "role": "Head of banking and executive vice chair",
+      "checked": "2026-12-29",
+      "source": "https://www.citigroup.com/global/about-us/leadership"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January",
+      "text": "Judge Asked to Approve Municipal Bond Settlement",
+      "outlet": "Reuters via Mahoning Matters",
+      "url": "https://www.mahoningmatters.com/news/business/article318568418.html",
+      "until": "2027-02-28"
+    },
+    {
+      "when": "April 2027",
+      "text": "Jennifer Taylor Takes Over as Compliance Chief",
+      "outlet": "Banking Dive",
+      "url": "https://www.bankingdive.com/news/citi-compliance-chief-leaving-tom-anderson-jennifer-taylor/886062/",
+      "until": "2027-04-30"
+    },
+    {
+      "when": "No Date Yet",
+      "text": "Opening a Full-Service Branch in Saudi Arabia",
+      "outlet": "The National",
+      "url": "https://www.thenationalnews.com/business/banking/2026/12/23/citi-receives-approval-to-open-full-service-banking-branch-in-saudi-arabia/",
+      "until": "2027-03-25"
+    }
+  ]
+}

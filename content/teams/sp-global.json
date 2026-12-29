@@ -1,0 +1,187 @@
+{
+  "color": "#d6002a",
+  "tagline": "Railroad data in 1860, the S&P 500 in 1957",
+  "summary": "S&P Global provides credit ratings, market data, commodity prices and indexes, including the S&P 500.",
+  "business": "Fees for rating debt, licences for indexes like the S&P 500, and data subscriptions.",
+  "website": "https://www.spglobal.com",
+  "founded": 1860,
+  "origin": "Henry Varnum Poor",
+  "knownFor": [
+    "S&P 500",
+    "AAA Ratings",
+    "Commodity Prices"
+  ],
+  "rival": "moodys",
+  "inIndexSince": "1957",
+  "revenueNote": "S&P Global spun off its car data business in July 2026. Every quarter here leaves it out. The last two came in level, and a tie isn’t a win.",
+  "careers": {
+    "jobs": "https://careers.spglobal.com/jobs"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "1860",
+      "title": "Henry Poor Publishes Railroad Data",
+      "text": "Henry Varnum Poor thinks investors are being misled about America’s railroads and publishes a book of facts about them.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S%26P_Global_Ratings"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1941",
+      "title": "Merges Into Standard & Poor’s",
+      "text": "Poor’s merges with Standard Statistics, which had been grading bonds since the 1920s.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S%26P_Global_Ratings"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "1957",
+      "title": "Launches the S&P 500",
+      "text": "On March 4, 1957, the index is expanded to 500 companies, the size it has today, and renamed for it.",
+      "isDefining": true,
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S%26P_500"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "1966",
+      "title": "Acquired by McGraw-Hill",
+      "text": "The publisher buys the ratings firm. In 2013 it sells its education business and keeps the ratings.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S%26P_Global"
+      }
+    },
+    {
+      "kind": "crisis",
+      "year": "2015",
+      "title": "Settles Over Mortgage Ratings",
+      "text": "It pays $1.5 billion to settle claims that it inflated ratings on mortgage bonds before 2008.",
+      "source": {
+        "name": "Reuters",
+        "url": "https://uk.news.yahoo.com/p-reaches-1-5-bln-145812465.html"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2022",
+      "title": "Merges With IHS Markit",
+      "text": "The $44 billion merger, agreed in late 2020, adds another large provider of data and analytics.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S%26P_Global"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2026",
+      "title": "Spins Off Its Car Data Business",
+      "text": "It spins off its car data business, the owner of Carfax.",
+      "source": {
+        "name": "Nasdaq",
+        "url": "https://nasdaq.com/articles/why-sp-global-stock-zoomed-almost-8-higher-today"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Henry Varnum Poor",
+      "role": "Founder",
+      "text": "A lawyer who edited the American Railroad Journal, and later became the first secretary of the Union Pacific Railroad.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Henry_Varnum_Poor"
+      }
+    },
+    {
+      "name": "Martina Cheung",
+      "role": "Chief Executive Since 2024",
+      "text": "Joined in 2010 and ran both the ratings and the data divisions first.",
+      "source": {
+        "name": "Business Information Industry Association",
+        "url": "https://www.biia.com/sp-global-martina-l-cheung-appointed-president-and-chief-executive-officer/"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Ratings",
+      "text": "Issuers pay to have debt rated",
+      "kind": "ratings"
+    },
+    {
+      "name": "Market Intelligence and Energy",
+      "text": "Data and research subscriptions",
+      "kind": "data"
+    },
+    {
+      "name": "Indices",
+      "text": "Asset-based fees on S&P 500 funds",
+      "kind": "indexlic"
+    }
+  ],
+  "people": [
+    {
+      "name": "Martina Cheung",
+      "role": "President and chief executive",
+      "since": "2024",
+      "checked": "2026-12-28",
+      "source": "https://www.spglobal.com/en/who-we-are/about-sp-global/our-people/our-leadership"
+    },
+    {
+      "name": "Eric Aboaf",
+      "role": "Finance chief",
+      "since": "2025",
+      "checked": "2026-12-28",
+      "source": "https://www.spglobal.com/en/who-we-are/about-sp-global/our-people/our-leadership"
+    },
+    {
+      "name": "Girish Ganesan",
+      "role": "Head of people",
+      "checked": "2026-12-28",
+      "source": "https://www.spglobal.com/en/who-we-are/about-sp-global/our-people/our-leadership"
+    },
+    {
+      "name": "Yann Le Pallec",
+      "role": "President, S&P Global Ratings",
+      "checked": "2026-12-28",
+      "source": "https://www.spglobal.com/en/who-we-are/about-sp-global/our-people/our-leadership"
+    },
+    {
+      "name": "Catherine Clay",
+      "role": "Chief executive, S&P Dow Jones Indices",
+      "checked": "2026-12-28",
+      "source": "https://www.spglobal.com/en/who-we-are/about-sp-global/our-people/our-leadership"
+    },
+    {
+      "name": "Firdaus Bhathena",
+      "role": "Chief technology and transformation officer",
+      "since": "2026",
+      "checked": "2026-12-28",
+      "source": "https://investor.spglobal.com/news-releases/news-details/2026/SP-Global-Names-Firdaus-Bhathena-as-Chief-Technology--Transformation-Officer-to-Lead-Next-Phase-of-Growth-and-Innovation/default.aspx"
+    }
+  ],
+  "plans": [
+    {
+      "when": "January 4",
+      "text": "Flex Spinoff Axiom Solutions Joins the S&P 500",
+      "outlet": "S&P Global",
+      "url": "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices",
+      "until": "2027-01-04"
+    },
+    {
+      "when": "Under Review",
+      "text": "Possible Separation of Capital IQ",
+      "outlet": "S&P Global",
+      "url": "https://press.spglobal.com/2026-10-27-S-P-Global-Reports-Third-Quarter-Results-Announces-Strategic-Review-for-Capital-IQ-and-Associated-Data-Businesses",
+      "until": "2027-03-23"
+    }
+  ]
+}

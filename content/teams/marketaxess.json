@@ -1,0 +1,156 @@
+{
+  "color": "#c42740",
+  "tagline": "Took corporate bond trading off the phone",
+  "summary": "MarketAxess operates an electronic trading platform for corporate bonds, connecting investors with dozens of dealers at once.",
+  "business": "Fees when big investors trade corporate bonds on its platform.",
+  "website": "https://www.marketaxess.com",
+  "founded": 2000,
+  "origin": "Rick McVey",
+  "knownFor": [
+    "Open Trading",
+    "Corporate Bonds",
+    "Electronic Credit"
+  ],
+  "rival": "tradeweb",
+  "soldTo": {
+    "name": "Intercontinental Exchange",
+    "lastTraded": "2026-12-17",
+    "isDone": true
+  },
+  "careers": {
+    "jobs": "https://content.marketaxess.com/careers"
+  },
+  "story": [
+    {
+      "kind": "founding",
+      "year": "2000",
+      "title": "Founded Inside J.P. Morgan",
+      "text": "Rick McVey wins backing from inside the bank for an electronic market in corporate bonds, then trading almost entirely by phone.",
+      "source": {
+        "name": "MarketsWiki",
+        "url": "https://www.marketswiki.com/wiki/MarketAxess_Holdings_Inc."
+      }
+    },
+    {
+      "kind": "listing",
+      "year": "2004",
+      "title": "Goes Public",
+      "text": "Its shares begin trading in November 2004.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MarketAxess"
+      }
+    },
+    {
+      "kind": "breakthrough",
+      "year": "2012",
+      "title": "Launches Open Trading",
+      "text": "Investors can now trade anonymously with each other as well as with dealers. In the turmoil of early 2020, it keeps buyers and sellers connected.",
+      "isDefining": true,
+      "source": {
+        "name": "WatersTechnology",
+        "url": "https://www.waterstechnology.com/node/7671691"
+      }
+    },
+    {
+      "kind": "milestone",
+      "year": "2019",
+      "title": "Joins the S&P 500",
+      "text": "It joins the index at the height of its growth.",
+      "source": {
+        "name": "MarketsWiki",
+        "url": "https://www.marketswiki.com/wiki/MarketAxess"
+      }
+    },
+    {
+      "kind": "deal",
+      "year": "2026",
+      "title": "Acquired by Intercontinental Exchange",
+      "text": "Intercontinental Exchange completes its purchase on December 18 at $167 a share, about $6 billion.",
+      "source": {
+        "name": "SEC Filing",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001571949/000119312526502195/d130585dex991.htm"
+      }
+    }
+  ],
+  "figures": [
+    {
+      "name": "Rick McVey",
+      "role": "Founder",
+      "text": "Proposed the idea in 1999 inside J.P. Morgan’s Lab Morgan program and launched it as an independent company in 2000.",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MarketAxess"
+      }
+    },
+    {
+      "name": "Chris Concannon",
+      "role": "Chief Executive, 2023 to 2026",
+      "text": "Ran the exchange operator Bats and was president of Cboe before joining MarketAxess as president in 2019.",
+      "source": {
+        "name": "CME Group",
+        "url": "https://www.cmegroup.com/media-room/featured-content/files/terry-duffy-named-to-tabbforum-40-top-innovators-in-financial-markets.pdf"
+      }
+    }
+  ],
+  "income": [
+    {
+      "name": "Commissions",
+      "text": "A charge on each bond traded, led by corporate credit",
+      "kind": "txnfee"
+    },
+    {
+      "name": "Information Services",
+      "text": "Bond pricing and analytics",
+      "kind": "data"
+    },
+    {
+      "name": "Post-Trade",
+      "text": "Reporting and matching",
+      "kind": "processing"
+    }
+  ],
+  "people": [
+    {
+      "name": "Chris Edmonds",
+      "role": "President",
+      "since": "2026",
+      "checked": "2026-12-26",
+      "source": "https://www.sec.gov/Archives/edgar/data/1278021/000119312526502190/d192178d8k.htm"
+    },
+    {
+      "name": "Warren Gardiner",
+      "role": "Vice president, and finance chief of parent ICE",
+      "since": "2026",
+      "checked": "2026-12-26",
+      "source": "https://www.sec.gov/Archives/edgar/data/1278021/000119312526502190/d192178d8k.htm"
+    },
+    {
+      "name": "Doug Foley",
+      "role": "Vice president, and head of people at parent ICE",
+      "since": "2026",
+      "checked": "2026-12-26",
+      "source": "https://www.sec.gov/Archives/edgar/data/1278021/000119312526502190/d192178d8k.htm"
+    },
+    {
+      "name": "Scott Pintoff",
+      "role": "General counsel",
+      "checked": "2026-12-26",
+      "source": "https://www.sec.gov/Archives/edgar/data/1278021/000119312526502190/d192178d8k.htm"
+    },
+    {
+      "name": "Andrew Surdykowski",
+      "role": "Secretary and sole director",
+      "since": "2026",
+      "checked": "2026-12-26",
+      "source": "https://www.sec.gov/Archives/edgar/data/1278021/000119312526502190/d192178d8k.htm"
+    },
+    {
+      "name": "Martin Hunter",
+      "role": "Treasurer",
+      "since": "2026",
+      "checked": "2026-12-26",
+      "source": "https://www.sec.gov/Archives/edgar/data/1278021/000119312526502190/d192178d8k.htm"
+    }
+  ]
+}

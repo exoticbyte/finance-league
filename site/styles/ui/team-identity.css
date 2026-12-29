@@ -1,0 +1,31 @@
+/* A team’s crest, name and number, for the bar that appears on scrolling. */
+
+.identity-text {
+  min-width: 0;
+  display: block;
+  line-height: 1.2;
+  text-align: left;
+
+  b {
+    display: block;
+    font-size: var(--text-lg);
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  small {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: var(--text-sm);
+    color: var(--ink-soft);
+    font-weight: 650;
+    white-space: nowrap;
+  }
+
+  em {
+    font-style: normal;
+  }
+}
