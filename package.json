@@ -24,7 +24,7 @@
     "@axe-core/playwright": "^4.14.1",
     "@electric-sql/pglite": "^0.6.4",
     "@eslint/js": "^10.0.1",
-    "@fontsource-variable/special-gothic": "^5.3.1",
+    "@fontsource-variable/special-gothic": "^6.0.0",
     "@playwright/test": "^1.66.1",
     "@supabase/auth-js": "^2.121.0",
     "esbuild": "^0.28.2",
